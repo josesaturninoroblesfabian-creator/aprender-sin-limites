@@ -22,7 +22,7 @@ const EXPLORER_PROMPTS := {
 	"Zoología": ["Piensa en dos animales. ¿En qué se parecen y en qué son diferentes?", preload("res://assets/audio/guides/child-voices/zoology.wav")],
 }
 const BOOKS := {
-	"Anatomía": [["Atlas visual de anatomía", "atlas-visual"], ["Prometheus · Aparato locomotor", "prometheus"]],
+	"Anatomía": [["Prometheus · Aparato locomotor", "prometheus"], ["Atlas visual de anatomía", "atlas-visual"]],
 	"Astronomía": [["100 conceptos básicos de astronomía", "astronomia-100-conceptos"], ["El libro de la astronomía", "libro-astronomia"]],
 	"Zoología": [["Zoología para gestión ambiental", "zoologia"]],
 	"Historia Universal": [["El alba de la civilización", "alba-civilizacion"], ["Atlas de la historia universal", "atlas-historia-universal"]],

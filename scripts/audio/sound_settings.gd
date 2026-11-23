@@ -5,11 +5,16 @@ const AndeanMusic = preload("res://scripts/audio/andean_music.gd")
 const SETTINGS := "user://ajustes_sonido.cfg"
 const LABELS := {"Master": "Volumen general", "Voice": "Voces y narración", "Music": "Música de fondo", "Effects": "Efectos de sonido"}
 const DEFAULTS := {"Master": 100, "Voice": 100, "Music": 25, "Effects": 80}
-const TRACKS := ["Camino de la sierra", "Amanecer andino"]
+const TRACKS := ["Camino de la sierra", "Amanecer andino", "Breath on the Summit", "Breath of the High Peaks"]
+const FILE_TRACKS := [
+	"res://assets/audio/Breath_on_the_Summit.mp3",
+	"res://assets/audio/Breath_of_the_High_Peaks.mp3",
+]
+const DEFAULT_TRACK := 2
 
 var levels := DEFAULTS.duplicate()
 var silenced := false
-var track := 0
+var track := DEFAULT_TRACK
 var _background: AudioStreamPlayer
 var _preview: AudioStreamPlayer
 var _streams: Dictionary = {}
@@ -31,7 +36,7 @@ func _ready() -> void:
 		if value is float or value is int:
 			levels[bus] = clampi(int(value), 0, 100)
 	silenced = config.get_value("audio", "silenced", false) == true
-	var saved_track: Variant = config.get_value("audio", "track", 0)
+	var saved_track: Variant = config.get_value("audio", "track", DEFAULT_TRACK)
 	if saved_track is int:
 		track = clampi(saved_track, 0, TRACKS.size() - 1)
 	_background = AudioStreamPlayer.new()
@@ -58,7 +63,16 @@ func start_background() -> void:
 
 func _play_track() -> void:
 	if not _streams.has(track):
-		_streams[track] = AndeanMusic.make_track(track)
+		if track >= 2:
+			var file_track_index := track - 2
+			var file_stream := load(FILE_TRACKS[file_track_index]) as AudioStreamMP3
+			if file_stream == null:
+				push_warning("No se pudo cargar la música: " + TRACKS[track])
+				return
+			file_stream.loop = true
+			_streams[track] = file_stream
+		else:
+			_streams[track] = AndeanMusic.make_track(track)
 	_background.stream = _streams[track]
 	_background.play()
 

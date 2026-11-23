@@ -6,6 +6,7 @@ signal book_opened
 const UI = preload("res://scripts/math/math_ui.gd")
 const Backdrop = preload("res://scripts/ui/encyclopedia_backdrop.gd")
 const LIBRARY := "user://anatomy"
+const BOOK_BUTTON_COLORS := [Color("#078577"), Color("#9a4bb5"), Color("#d46b14"), Color("#2878b8"), Color("#b83d67")]
 var subject: String
 var catalog: Array
 var prompt: String
@@ -42,7 +43,7 @@ func _ready() -> void:
 	margin.add_child(column)
 	var header := HBoxContainer.new()
 	column.add_child(header)
-	var back := _button("← Volver", back_requested, header)
+	var back := _button("← Volver", back_requested, header, Color("#087d80"))
 	title = UI.text(_shelf_title(), 30, Color.WHITE)
 	title.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	header.add_child(title)
@@ -61,14 +62,15 @@ func _build_shelf(parent: Control) -> void:
 	prompt_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	introduction.add_child(prompt_label)
 	if repeat_prompt.is_valid():
-		_button("Escuchar a la guía", repeat_prompt, introduction)
+		_button("Escuchar a la guía", repeat_prompt, introduction, Color("#8547b5"))
 	shelf_status = UI.text("Elige un libro para empezar a leer.", 21, Color.WHITE)
 	shelf.add_child(shelf_status)
 	var books := HBoxContainer.new()
 	books.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	books.add_theme_constant_override("separation", 16)
 	shelf.add_child(books)
-	for book in catalog:
+	for book_index in catalog.size():
+		var book: Array = catalog[book_index]
 		var card := VBoxContainer.new()
 		card.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		books.add_child(card)
@@ -82,11 +84,10 @@ func _build_shelf(parent: Control) -> void:
 			cover.texture = _page_texture(source, 1)
 			source.close()
 		card.add_child(cover)
-		var button := _button(book[0], _open_book.bind(book[0], book[1]), card)
+		var button := _button(book[0], _open_book.bind(book[0], book[1]), card, BOOK_BUTTON_COLORS[book_index % BOOK_BUTTON_COLORS.size()])
 		button.disabled = not available
 		if not available:
-			card.add_child(UI.text("Añade el paquete de este libro a la carpeta local.", 18, Color.WHITE))
-	_button("Abrir carpeta de libros", _open_local_folder, shelf)
+			card.add_child(UI.text("Este libro todavía no está disponible.", 18, Color.WHITE))
 
 func _build_reader(parent: Control) -> void:
 	reader = VBoxContainer.new()
@@ -96,8 +97,8 @@ func _build_reader(parent: Control) -> void:
 	var toolbar := HFlowContainer.new()
 	toolbar.add_theme_constant_override("h_separation", 8)
 	reader.add_child(toolbar)
-	previous = _button("← Anterior", _step.bind(-1), toolbar)
-	next = _button("Siguiente →", _step.bind(1), toolbar)
+	previous = _button("← Anterior", _step.bind(-1), toolbar, Color("#078577"))
+	next = _button("Siguiente →", _step.bind(1), toolbar, Color("#2878b8"))
 	page_count = UI.text("", 20, Color.WHITE)
 	page_count.autowrap_mode = TextServer.AUTOWRAP_OFF
 	page_count.custom_minimum_size.x = 110
@@ -112,10 +113,10 @@ func _build_reader(parent: Control) -> void:
 	page_input.add_theme_font_size_override("font_size", 22)
 	page_input.text_submitted.connect(_jump)
 	toolbar.add_child(page_input)
-	search = _button("Buscar página", func(): _jump(page_input.text), toolbar)
-	_button("−", _change_zoom.bind(-0.35), toolbar).tooltip_text = "Alejar página"
-	_button("+", _change_zoom.bind(0.35), toolbar).tooltip_text = "Ampliar página"
-	_button("Ajustar", _fit_page, toolbar).tooltip_text = "Ver toda la página"
+	search = _button("Buscar página", func(): _jump(page_input.text), toolbar, Color("#cf6415"))
+	_button("−", _change_zoom.bind(-0.35), toolbar, Color("#ba3f62")).tooltip_text = "Alejar página"
+	_button("+", _change_zoom.bind(0.35), toolbar, Color("#7c4ab1")).tooltip_text = "Ampliar página"
+	_button("Ajustar", _fit_page, toolbar, Color("#087d80")).tooltip_text = "Ver toda la página"
 	status = UI.text("La portada cuenta como página 1.", 17, Color("#d5e5f8"))
 	reader.add_child(status)
 	scroll = ScrollContainer.new()
@@ -133,19 +134,14 @@ func _build_reader(parent: Control) -> void:
 	center.add_child(picture)
 	reader.hide()
 
-func _button(label: String, action: Callable, parent: Control) -> Button:
-	var button := UI.button(label, UI.BLUE, 19)
+func _button(label: String, action: Callable, parent: Control, color: Color = UI.BLUE) -> Button:
+	var button := UI.button(label, color, 19)
 	button.pressed.connect(action)
 	parent.add_child(button)
 	return button
 
 func _pack_path(id: String) -> String:
 	return LIBRARY.path_join(id + ".zip")
-
-func _open_local_folder() -> void:
-	var path := ProjectSettings.globalize_path(LIBRARY)
-	DirAccess.make_dir_recursive_absolute(path)
-	OS.shell_open(path)
 
 func _open_book(book_name: String, id: String) -> void:
 	var source := ZIPReader.new()
@@ -203,10 +199,16 @@ func _go_to(number: int) -> void:
 	previous.disabled = true
 	next.disabled = true
 	search.disabled = true
+	var direction := 1.0 if number > current else -1.0
+	var center_x := picture.position.x
+	var slide_distance := clampf(scroll.size.x * 0.32, 120.0, 300.0)
 	transition = create_tween()
-	transition.tween_property(picture, "scale:x", 0.06, 0.13).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN)
-	transition.tween_callback(_show_page.bind(number, texture))
-	transition.tween_property(picture, "scale:x", 1.0, 0.17).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_OUT)
+	transition.tween_property(picture, "position:x", center_x - direction * slide_distance, 0.18).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN)
+	transition.tween_callback(func():
+		_show_page(number, texture)
+		picture.position.x = center_x + direction * slide_distance
+	)
+	transition.tween_property(picture, "position:x", center_x, 0.24).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
 	transition.tween_callback(_update_buttons)
 
 func _show_page(number: int, texture: ImageTexture) -> void:
