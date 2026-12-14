@@ -1,0 +1,3604 @@
+{
+  "titulo": "Historia universal I. El alba de la civilización",
+  "idioma": "es",
+  "fuentes": [
+    {
+      "historia_1": [
+        "OpenStax · World History, volumen 1",
+        "https://openstax.org/details/books/world-history-volume-1"
+      ],
+      "historia_2": [
+        "OpenStax · World History, volumen 2",
+        "https://openstax.org/details/books/world-history-volume-2"
+      ],
+      "origenes": [
+        "Smithsonian · Evidencias de evolución humana",
+        "https://humanorigins.si.edu/evidence"
+      ],
+      "chavin": [
+        "UNESCO · Chavín",
+        "https://whc.unesco.org/en/list/330/"
+      ],
+      "caral": [
+        "UNESCO · Caral-Supe",
+        "https://whc.unesco.org/en/list/1269/"
+      ],
+      "caminos": [
+        "UNESCO · Qhapaq Ñan",
+        "https://whc.unesco.org/en/list/1459/"
+      ],
+      "holocausto": [
+        "USHMM · Introducción al Holocausto",
+        "https://encyclopedia.ushmm.org/content/es/article/introduction-to-the-holocaust"
+      ]
+    },
+    {
+      "autor": "Carl Grimberg",
+      "archivo": "Historia universal, tomo I. El alba de la civilización",
+      "nota": "Adaptación infantil. Las referencias corresponden a las páginas del visor PDF desde 1."
+    }
+  ],
+  "fichas": [
+    {
+      "id": "historia_01_133",
+      "tema": "Cronología",
+      "titulo": "Cronología antigua",
+      "alias": [
+        "línea del tiempo",
+        "fechas",
+        "cronología"
+      ],
+      "preguntas": [
+        "¿Cómo se cuentan los años antes de Cristo?"
+      ],
+      "respuesta": "La abreviatura a. C. significa antes de Cristo. Cuanto mayor es el número, más antigua es la fecha. Por ejemplo, 600 a. C. ocurrió antes que 500 a. C.",
+      "detalle": "",
+      "pagina_pdf": 472,
+      "pagina_libro": 472
+    },
+    {
+      "id": "caral_y_las_sociedades_del_valle_de_supe",
+      "tema": "Edad Antigua",
+      "titulo": "Caral y las sociedades del valle de Supe",
+      "alias": [
+        "caral",
+        "sociedades",
+        "valle",
+        "supe"
+      ],
+      "preguntas": [
+        "¿Qué ocurría en los Andes cuando crecían ciudades en Egipto y Mesopotamia?"
+      ],
+      "respuesta": "En Supe se construyeron centros monumentales con plataformas y plazas. Caral permite estudiar formas tempranas de organización colectiva en la costa peruana.",
+      "detalle": "Restos de productos marinos y agrícolas muestran conexiones entre litoral y valles. La arquitectura revela trabajo coordinado, aunque una plaza por sí sola no dice exactamente quién dio las órdenes ni qué nombre recibía su autoridad.",
+      "fecha": "Aproximadamente 3000–1800 a. C.",
+      "region": "Costa central del Perú"
+    },
+    {
+      "id": "chavin_de_huantar",
+      "tema": "Edad Antigua",
+      "titulo": "Chavín de Huántar",
+      "alias": [
+        "chavin",
+        "huantar",
+        "Lanzón",
+        "Andes antiguos"
+      ],
+      "preguntas": [
+        "¿Por qué llegaban personas de distintas regiones a Chavín?"
+      ],
+      "respuesta": "Su centro ceremonial reunió arquitectura, galerías e imágenes de animales en un lugar de encuentro andino. La circulación de objetos y estilos sugiere vínculos entre comunidades lejanas.",
+      "detalle": "La disposición de plazas y pasajes permite preguntar quién podía entrar y qué podía ver. Encontrar imágenes parecidas en otros valles muestra influencia e intercambio; por sí solo no demuestra que un ejército de Chavín gobernara esos territorios.",
+      "fecha": "Segundo y primer milenio a. C.; cronologías variables por fase",
+      "region": "Áncash, Andes del Perú"
+    },
+    {
+      "id": "china_antigua_shang_zhou_qin_y_han",
+      "tema": "Edad Antigua",
+      "titulo": "China antigua: Shang, Zhou, Qin y Han",
+      "alias": [
+        "china",
+        "antigua",
+        "shang",
+        "zhou",
+        "qin",
+        "han"
+      ],
+      "preguntas": [
+        "¿Qué cambió cuando Qin unificó varios reinos chinos?"
+      ],
+      "respuesta": "En 221 a. C. el rey de Qin tomó el título de primer emperador. Su gobierno extendió normas comunes de escritura, pesos y medidas y reforzó una administración territorial.",
+      "detalle": "Antes, bajo los Shang, quedaron inscripciones en huesos sobre cosechas, rituales y decisiones reales. Tras la breve dinastía Qin, los Han conservaron y modificaron instituciones imperiales y ampliaron intercambios con Asia interior. Dinastía significa sucesión de una casa gobernante, no inmovilidad de toda la sociedad.",
+      "fecha": "II milenio a. C.–220 d. C.",
+      "region": "China"
+    },
+    {
+      "id": "ciudades_reyes_y_leyes_mesopotamicas",
+      "tema": "Edad Antigua",
+      "titulo": "Ciudades, reyes y leyes mesopotámicas",
+      "alias": [
+        "ciudades",
+        "reyes",
+        "leyes",
+        "mesopotamicas"
+      ],
+      "preguntas": [
+        "¿Había un solo reino en Mesopotamia?"
+      ],
+      "respuesta": "Ciudades como Ur tuvieron gobiernos propios. En distintos momentos surgieron imperios que dominaron varias ciudades, como el de Akkad, y reinos con centros como Babilonia.",
+      "detalle": "La estela de Hammurabi recoge decisiones sobre propiedad, familia, deudas y lesiones. Las consecuencias variaban según la posición social. Comparar la inscripción con contratos y cartas ayuda a separar el ideal de justicia del funcionamiento cotidiano.",
+      "fecha": "III y II milenios a. C.",
+      "region": "Mesopotamia"
+    },
+    {
+      "id": "egipto_y_el_nilo",
+      "tema": "Edad Antigua",
+      "titulo": "Egipto y el Nilo",
+      "alias": [
+        "egipto",
+        "nilo"
+      ],
+      "preguntas": [
+        "¿Por qué fue tan importante el Nilo para Egipto?"
+      ],
+      "respuesta": "El valle ofrecía agua y suelos cultivables en una región en buena parte árida. El río facilitaba además trasladar personas, piedra y cosechas.",
+      "detalle": "Campesinos, artesanos, funcionarios y sacerdotes sostenían un poder encabezado por el faraón. Las tumbas reales son muy visibles, pero las aldeas de trabajadores y los registros de alimentos permiten estudiar también salarios en especie, oficios y vida familiar.",
+      "fecha": "Desde aproximadamente 3100 a. C.",
+      "region": "Noreste de África"
+    },
+    {
+      "id": "el_ano_476_y_las_continuidades_romanas",
+      "tema": "Edad Antigua",
+      "titulo": "El año 476 y las continuidades romanas",
+      "alias": [
+        "ano",
+        "476",
+        "continuidades",
+        "romanas",
+        "caída de Roma",
+        "Imperio romano de Occidente"
+      ],
+      "preguntas": [
+        "¿Terminó el Imperio romano en todo el mundo en 476?"
+      ],
+      "respuesta": "Ese año Odoacro depuso a Rómulo Augústulo en Italia. La fecha se usa como final convencional del Imperio romano de Occidente. El gobierno imperial de Oriente continuó desde Constantinopla.",
+      "detalle": "Los cambios del Occidente romano comenzaron antes y se prolongaron después. Persistieron ciudades, obispos, leyes y usos del latín. Una fecha política permite ordenar un relato, pero no significa que toda la población cambiara de vida ese año.",
+      "fecha": "476 d. C.",
+      "region": "Italia y Mediterráneo"
+    },
+    {
+      "id": "fenicios_y_redes_del_mediterraneo",
+      "tema": "Edad Antigua",
+      "titulo": "Fenicios y redes del Mediterráneo",
+      "alias": [
+        "fenicios",
+        "redes",
+        "mediterraneo"
+      ],
+      "preguntas": [
+        "¿Cómo podía un puerto pequeño influir en lugares lejanos?"
+      ],
+      "respuesta": "Ciudades como Tiro participaron en redes de navegación y fundación de asentamientos. Cartago, en la actual Túnez, llegó a ser una gran potencia por derecho propio.",
+      "detalle": "Los intercambios ayudaron a difundir tecnologías y formas de escritura. La adaptación griega de un alfabeto fenicio es un ejemplo de transmisión con cambios. El nombre de un producto o una letra documenta contacto sin implicar que una cultura sustituyera completamente a otra.",
+      "fecha": "Principalmente primer milenio a. C.",
+      "region": "Mediterráneo oriental, África septentrional y Mediterráneo occidental"
+    },
+    {
+      "id": "grecia_polis_ciudadania_y_cultura",
+      "tema": "Edad Antigua",
+      "titulo": "Grecia: polis, ciudadanía y cultura",
+      "alias": [
+        "grecia",
+        "polis",
+        "ciudadania",
+        "cultura"
+      ],
+      "preguntas": [
+        "¿Podían votar todos los habitantes de Atenas?"
+      ],
+      "respuesta": "En la democracia ateniense clásica las decisiones de la asamblea correspondían a ciudadanos varones adultos. Mujeres, personas esclavizadas y residentes extranjeros quedaban excluidos de esa participación.",
+      "detalle": "Las polis eran comunidades políticas independientes y tenían instituciones diversas. Esparta y Atenas organizaron de manera distinta la ciudadanía y el trabajo. Teatro, filosofía y comercio circularon entre ciudades que cooperaban unas veces y competían otras.",
+      "fecha": "Primer milenio a. C.",
+      "region": "Mediterráneo y mar Negro"
+    },
+    {
+      "id": "india_maurya_y_ashoka",
+      "tema": "Edad Antigua",
+      "titulo": "India: Maurya y Ashoka",
+      "alias": [
+        "india",
+        "maurya",
+        "ashoka"
+      ],
+      "preguntas": [
+        "¿Por qué un emperador mandaría grabar mensajes en rocas y columnas?"
+      ],
+      "respuesta": "Ashoka hizo difundir edictos en distintos lugares y lenguas de su imperio. En ellos habló de responsabilidades del gobernante y de convivencia entre comunidades religiosas.",
+      "detalle": "Algunos edictos recuerdan el sufrimiento causado por la conquista de Kalinga. Son testimonios de cómo el soberano quería presentarse. La ubicación de las inscripciones ayuda a investigar a qué públicos esperaba alcanzar.",
+      "fecha": "Siglos IV–II a. C.",
+      "region": "Asia meridional"
+    },
+    {
+      "id": "judaismo_cristianismo_y_budismo_antiguos",
+      "tema": "Edad Antigua",
+      "titulo": "Judaísmo, cristianismo y budismo antiguos",
+      "alias": [
+        "judaismo",
+        "cristianismo",
+        "budismo",
+        "antiguos"
+      ],
+      "preguntas": [
+        "¿Cómo se extendían las ideas religiosas antes de la imprenta?"
+      ],
+      "respuesta": "Familias, maestros, peregrinos y comerciantes transmitían relatos y prácticas. El budismo surgió en Asia meridional; el cristianismo se desarrolló en un entorno judío de la provincia romana de Judea y territorios cercanos.",
+      "detalle": "Las comunidades judías de la diáspora mantuvieron vínculos mediante textos, celebraciones y redes familiares. Las religiones cambiaron al traducirse y organizarse en lugares nuevos. Una ruta comercial facilitaba encuentros, pero la adopción de una creencia dependía de decisiones locales.",
+      "fecha": "Primer milenio a. C. y primeros siglos d. C.",
+      "region": "Asia occidental, Asia meridional y regiones conectadas"
+    },
+    {
+      "id": "mayas_tempranos_y_ciudades_preclasicas",
+      "tema": "Edad Antigua",
+      "titulo": "Mayas tempranos y ciudades preclásicas",
+      "alias": [
+        "mayas",
+        "tempranos",
+        "ciudades",
+        "preclasicas"
+      ],
+      "preguntas": [
+        "¿Ya había ciudades mayas antes del período clásico?"
+      ],
+      "respuesta": "Sí. Durante el Preclásico crecieron aldeas agrícolas y algunos centros construyeron plazas, calzadas y conjuntos ceremoniales monumentales. El Mirador destaca por la escala de sus edificios.",
+      "detalle": "El cultivo del maíz y el manejo del agua sostuvieron poblaciones en paisajes diferentes. Los cambios no fueron simultáneos en toda la región. La historia maya continuó tras el Preclásico y los pueblos mayas siguen existiendo hoy.",
+      "fecha": "Aproximadamente 2000 a. C.–250 d. C.",
+      "region": "Mesoamérica"
+    },
+    {
+      "id": "mesopotamia_y_primeras_escrituras",
+      "tema": "Edad Antigua",
+      "titulo": "Mesopotamia y primeras escrituras",
+      "alias": [
+        "mesopotamia",
+        "primeras",
+        "escrituras"
+      ],
+      "preguntas": [
+        "¿Qué escribían en las primeras tablillas de Mesopotamia?"
+      ],
+      "respuesta": "En ciudades como Uruk se registraron cantidades de productos y otras operaciones administrativas en arcilla. Con el tiempo la escritura cuneiforme sirvió también para cartas, leyes, conocimientos y relatos.",
+      "detalle": "Contabilizar grano o rebaños ayudaba a administrar instituciones con muchas personas. Una tablilla de entrega informa sobre una transacción mejor que sobre las opiniones de quienes trabajaban allí. La escritura apareció también en otras regiones siguiendo historias propias.",
+      "fecha": "Hacia 3400–3200 a. C. y siglos posteriores",
+      "region": "Cuencas del Tigris y el Éufrates"
+    },
+    {
+      "id": "mundo_helenistico",
+      "tema": "Edad Antigua",
+      "titulo": "Mundo helenístico",
+      "alias": [
+        "mundo",
+        "helenistico"
+      ],
+      "preguntas": [
+        "¿Qué pasó con el imperio de Alejandro después de su muerte?"
+      ],
+      "respuesta": "Sus generales y sucesores disputaron el poder y formaron varios reinos. Ciudades como Alejandría se convirtieron en lugares de intercambio de textos, mercancías y conocimientos.",
+      "detalle": "El griego se extendió como lengua de comunicación en muchos ámbitos, mientras continuaron lenguas y tradiciones locales. Estudiar una moneda bilingüe o un templo con elementos distintos permite examinar contactos sin suponer que todos adoptaron una cultura idéntica.",
+      "fecha": "Desde 323 a. C.; expansión romana posterior",
+      "region": "Mediterráneo oriental y Asia occidental"
+    },
+    {
+      "id": "persia_aquemenida",
+      "tema": "Edad Antigua",
+      "titulo": "Persia aqueménida",
+      "alias": [
+        "persia",
+        "aquemenida"
+      ],
+      "preguntas": [
+        "¿Cómo se gobernaba un imperio con pueblos y lenguas diferentes?"
+      ],
+      "respuesta": "Los reyes aqueménidas combinaron autoridades regionales, tributos, caminos y mensajeros. Mantuvieron muchas costumbres locales y emplearon varias lenguas administrativas.",
+      "detalle": "Las provincias, conocidas como satrapías, conectaban el poder central con poblaciones muy distintas. Inscripciones reales, archivos de pagos y obras de palacio permiten comparar la imagen ceremonial del imperio con su administración diaria.",
+      "fecha": "Hacia 550–330 a. C.",
+      "region": "Asia occidental, Egipto y regiones vecinas"
+    },
+    {
+      "id": "roma_republica_imperio_y_ciudadania",
+      "tema": "Edad Antigua",
+      "titulo": "Roma: república, imperio y ciudadanía",
+      "alias": [
+        "roma",
+        "republica",
+        "imperio",
+        "ciudadania"
+      ],
+      "preguntas": [
+        "¿Cómo pasó Roma de república a imperio?"
+      ],
+      "respuesta": "La expansión enriqueció a ciertos grupos y agudizó disputas sobre tierras, ciudadanía y mando militar. Tras conflictos civiles, Octavio concentró poder y recibió el título de Augusto.",
+      "detalle": "Bajo el imperio continuaron instituciones como el Senado, aunque cambió su capacidad de decisión. Calzadas, puertos e impuestos conectaron provincias. La esclavitud, el trabajo libre y las economías locales acompañaron la integración comercial de formas desiguales.",
+      "fecha": "República tradicionalmente desde 509 a. C.; principado desde 27 a. C.",
+      "region": "Mediterráneo"
+    },
+    {
+      "id": "valle_del_indo",
+      "tema": "Edad Antigua",
+      "titulo": "Valle del Indo",
+      "alias": [
+        "valle",
+        "indo"
+      ],
+      "preguntas": [
+        "¿Cómo se estudia una ciudad si todavía no podemos leer sus signos?"
+      ],
+      "respuesta": "En Harappa y Mohenjo-Daro, calles, drenajes, pozos y ladrillos revelan coordinación urbana. Pesas semejantes y sellos hallados en lugares distintos dan pistas sobre intercambios.",
+      "detalle": "Los signos del Indo siguen sin un desciframiento aceptado. Por eso se pueden comparar redes de abastecimiento y diferencias entre barrios con más seguridad que identificar por nombre a sus gobernantes. Esta distinción evita rellenar con suposiciones lo que falta.",
+      "fecha": "Fase urbana principal, hacia 2600–1900 a. C.",
+      "region": "Actuales Pakistán y noroeste de India"
+    },
+    {
+      "id": "china_y_japon_frente_a_las_potencias_industriales",
+      "tema": "Edad Contemporánea",
+      "titulo": "China y Japón frente a las potencias industriales",
+      "alias": [
+        "china",
+        "japon",
+        "frente",
+        "potencias",
+        "industriales"
+      ],
+      "preguntas": [
+        "¿Por qué la industrialización y el imperialismo cambiaron el equilibrio en Asia oriental?"
+      ],
+      "respuesta": "Las guerras del Opio y los tratados impuestos limitaron la autonomía de la China Qing en puertos y comercio. En Japón, después de la Restauración Meiji de 1868, el nuevo gobierno reorganizó impuestos, enseñanza, ejército e industrias.",
+      "detalle": "Japón se convirtió también en potencia imperial y anexó Corea en 1910. Comparar ambos países exige distinguir presiones externas de debates internos sobre quién debía gobernar y quién pagaría las reformas.",
+      "fecha": "Siglos XIX y XX",
+      "region": "Asia oriental"
+    },
+    {
+      "id": "descolonizacion_de_asia_y_africa",
+      "tema": "Edad Contemporánea",
+      "titulo": "Descolonización de Asia y África",
+      "alias": [
+        "descolonizacion",
+        "asia",
+        "africa"
+      ],
+      "preguntas": [
+        "¿La descolonización siguió el mismo camino en todas partes?"
+      ],
+      "respuesta": "Hubo negociaciones, movilizaciones no violentas, guerras y combinaciones de ellas. La India británica se dividió en India y Pakistán al independizarse en 1947. Argelia alcanzó la independencia en 1962 tras una guerra.",
+      "detalle": "Los nuevos Estados debieron afrontar desplazamientos, fronteras heredadas y economías dependientes. Independencia jurídica, soberanía económica y reparación de daños coloniales son dimensiones relacionadas, pero cada una tiene su propia historia.",
+      "fecha": "Principalmente desde 1945; procesos anteriores y posteriores",
+      "region": "Asia, África y Caribe"
+    },
+    {
+      "id": "globalizacion_y_era_digital",
+      "tema": "Edad Contemporánea",
+      "titulo": "Globalización y era digital",
+      "alias": [
+        "globalizacion",
+        "era",
+        "digital"
+      ],
+      "preguntas": [
+        "¿Qué cambió con internet si el comercio mundial ya existía?"
+      ],
+      "respuesta": "Las redes digitales redujeron el tiempo necesario para enviar información y coordinar actividades a distancia. Las cadenas internacionales de producción dependen también de barcos, puertos, energía y trabajo situado en lugares concretos.",
+      "detalle": "Internet es la infraestructura de redes; la web es uno de los servicios que la utiliza. El acceso desigual, la concentración de plataformas y las huellas digitales plantean preguntas sobre poder y memoria. Para estudiar un hecho reciente conviene conservar fecha, autor y versión de cada documento.",
+      "fecha": "Finales del siglo XX–siglo XXI",
+      "region": "Escala mundial"
+    },
+    {
+      "id": "gran_depresion",
+      "tema": "Edad Contemporánea",
+      "titulo": "Gran Depresión",
+      "alias": [
+        "gran",
+        "depresion"
+      ],
+      "preguntas": [
+        "¿Cómo podía una crisis financiera dejar sin empleo a personas muy lejos de Nueva York?"
+      ],
+      "respuesta": "El desplome bursátil de 1929 fue un hito de una crisis más amplia. La contracción del crédito, las quiebras bancarias y la caída de comercio y producción transmitieron sus efectos entre países.",
+      "detalle": "Los exportadores de materias primas sufrieron caídas de precios y demanda. Los gobiernos respondieron con medidas distintas de gasto, regulación o protección. La experiencia de un agricultor endeudado podía diferir de la de un trabajador industrial desempleado.",
+      "fecha": "Desde 1929; recuperación desigual en los años treinta",
+      "region": "Economía mundial"
+    },
+    {
+      "id": "guerra_fria_y_paises_no_alineados",
+      "tema": "Edad Contemporánea",
+      "titulo": "Guerra Fría y países no alineados",
+      "alias": [
+        "guerra",
+        "fria",
+        "paises",
+        "alineados"
+      ],
+      "preguntas": [
+        "¿Por qué se llama Guerra Fría si en muchos países sí hubo guerras?"
+      ],
+      "respuesta": "El término describe la rivalidad entre Estados Unidos y la Unión Soviética, con competencia política, económica, nuclear y tecnológica. En Corea, Vietnam, Afganistán y otros lugares hubo conflictos armados devastadores.",
+      "detalle": "Las sociedades implicadas tenían historias y objetivos propios. Varios Estados impulsaron el Movimiento de Países No Alineados para ampliar su margen de decisión. El fin de la Unión Soviética en 1991 cerró una etapa, pero no terminó todos los conflictos asociados.",
+      "fecha": "Aproximadamente 1947–1991",
+      "region": "Escala mundial"
+    },
+    {
+      "id": "holocausto_y_memoria_documental",
+      "tema": "Edad Contemporánea",
+      "titulo": "Holocausto y memoria documental",
+      "alias": [
+        "holocausto",
+        "memoria",
+        "documental"
+      ],
+      "preguntas": [
+        "¿Qué fue el Holocausto y cómo se documenta?"
+      ],
+      "respuesta": "Fue la persecución sistemática y el asesinato de aproximadamente seis millones de judíos europeos por la Alemania nazi y sus aliados y colaboradores. El régimen también persiguió y asesinó a otros grupos.",
+      "detalle": "Leyes discriminatorias, registros de deportación, restos de lugares de persecución y testimonios independientes permiten reconstruir el proceso. Las cartas y relatos familiares restituyen nombres e historias individuales que las cifras por sí solas no transmiten.",
+      "fecha": "1933–1945; exterminio sistemático durante la guerra",
+      "region": "Europa bajo dominio nazi y territorios asociados"
+    },
+    {
+      "id": "imperialismo_resistencias_y_reparto_colonial",
+      "tema": "Edad Contemporánea",
+      "titulo": "Imperialismo, resistencias y reparto colonial",
+      "alias": [
+        "imperialismo",
+        "resistencias",
+        "reparto",
+        "colonial"
+      ],
+      "preguntas": [
+        "¿Bastaba con dibujar una frontera en un mapa para controlar un territorio?"
+      ],
+      "respuesta": "Las potencias negociaron pretensiones entre sí y trataron de imponerlas mediante coerción, tratados y administración. Las sociedades locales resistieron, negociaron o buscaron alianzas según sus circunstancias.",
+      "detalle": "La Conferencia de Berlín de 1884–1885 estableció reglas entre potencias para ciertas reclamaciones en África. No fijó en una sola reunión todas las fronteras del continente. Las economías y autoridades africanas siguieron influyendo en los acontecimientos.",
+      "fecha": "Siglo XIX y comienzos del XX",
+      "region": "África, Asia y potencias coloniales"
+    },
+    {
+      "id": "independencia_de_estados_unidos",
+      "tema": "Edad Contemporánea",
+      "titulo": "Independencia de Estados Unidos",
+      "alias": [
+        "independencia",
+        "estados",
+        "unidos"
+      ],
+      "preguntas": [
+        "¿La independencia política dio los mismos derechos a toda la población?"
+      ],
+      "respuesta": "Las trece colonias proclamaron su independencia en 1776 y el Reino Unido la reconoció en 1783. La nueva república transformó el gobierno, pero mantuvo la esclavitud y amplias exclusiones políticas.",
+      "detalle": "Muchos pueblos indígenas afrontaron nuevas presiones sobre sus territorios. Este proceso comenzó antes de la Revolución francesa y muestra por qué las revoluciones atlánticas se comprenden mejor si se estudian a ambos lados del límite convencional de 1789.",
+      "fecha": "1775–1783; declaración en 1776",
+      "region": "Trece colonias británicas de América del Norte"
+    },
+    {
+      "id": "independencia_del_peru",
+      "tema": "Edad Contemporánea",
+      "titulo": "Independencia del Perú",
+      "alias": [
+        "independencia",
+        "peru",
+        "San Martín",
+        "Ayacucho",
+        "Junín",
+        "1821",
+        "1824"
+      ],
+      "preguntas": [
+        "¿Por qué se recuerda tanto 1821 como 1824 en el Perú?"
+      ],
+      "respuesta": "San Martín proclamó la independencia en Lima el 28 de julio de 1821. Quedaban territorios bajo control realista. Junín y Ayacucho en 1824 fueron decisivas para el desenlace militar.",
+      "detalle": "La resistencia realista en el Callao continuó hasta 1826. Seguir fechas y regiones distingue la proclamación, el control territorial y la construcción de instituciones. La independencia tampoco eliminó de inmediato la esclavitud ni las desigualdades sociales.",
+      "fecha": "1821–1826 como secuencia clave",
+      "region": "Perú y Sudamérica"
+    },
+    {
+      "id": "independencias_hispanoamericanas_y_brasil",
+      "tema": "Edad Contemporánea",
+      "titulo": "Independencias hispanoamericanas y Brasil",
+      "alias": [
+        "independencias",
+        "hispanoamericanas",
+        "brasil"
+      ],
+      "preguntas": [
+        "¿Por qué no se independizaron todos los países americanos al mismo tiempo?"
+      ],
+      "respuesta": "La crisis de la monarquía española en 1808 abrió disputas sobre quién podía gobernar. Juntas y ejércitos compitieron con proyectos monárquicos y republicanos, mientras las condiciones locales variaron mucho.",
+      "detalle": "La independencia de Brasil en 1822 dio paso a una monarquía. En los antiguos dominios españoles predominó la formación de repúblicas. Indígenas, afrodescendientes, criollos y otros grupos participaron en bandos diversos y buscaron resultados distintos.",
+      "fecha": "Principalmente primeras décadas del siglo XIX",
+      "region": "América Latina"
+    },
+    {
+      "id": "naciones_unidas_y_derechos_humanos",
+      "tema": "Edad Contemporánea",
+      "titulo": "Naciones Unidas y derechos humanos",
+      "alias": [
+        "naciones",
+        "unidas",
+        "derechos",
+        "humanos"
+      ],
+      "preguntas": [
+        "¿Por qué se crearon nuevas instituciones tras la Segunda Guerra Mundial?"
+      ],
+      "respuesta": "La ONU nació en 1945 para promover cooperación y paz en un mundo marcado por la guerra. En 1948 su Asamblea General adoptó la Declaración Universal de Derechos Humanos.",
+      "detalle": "Una declaración establece un marco común; convertir sus principios en garantías exige leyes, acuerdos e instituciones. Delegados de distintos países discutieron derechos civiles, políticos, económicos y sociales. La admisión posterior de nuevos Estados alteró la composición de la organización.",
+      "fecha": "Desde 1945; Declaración Universal en 1948",
+      "region": "Escala mundial"
+    },
+    {
+      "id": "pandemias_en_la_historia_conectada",
+      "tema": "Edad Contemporánea",
+      "titulo": "Pandemias en la historia conectada",
+      "alias": [
+        "pandemias",
+        "historia",
+        "conectada"
+      ],
+      "preguntas": [
+        "¿Por qué dos pandemias pueden tener consecuencias sociales diferentes?"
+      ],
+      "respuesta": "Los movimientos de población conectan lugares, pero el resultado depende también de vivienda, trabajo, atención disponible y decisiones públicas. La pandemia de gripe de 1918 coincidió con el final de la Primera Guerra Mundial.",
+      "detalle": "En la pandemia de COVID-19, los archivos digitales registraron educación a distancia y cambios laborales con una rapidez inédita. Las comunidades con poco acceso a internet dejaron otras huellas, como testimonios orales. Comparar episodios exige tener en cuenta qué se registró en cada época.",
+      "fecha": "Comparación entre el siglo XIV, 1918 y el siglo XXI",
+      "region": "Escala transcontinental"
+    },
+    {
+      "id": "primera_guerra_mundial",
+      "tema": "Edad Contemporánea",
+      "titulo": "Primera Guerra Mundial",
+      "alias": [
+        "primera",
+        "guerra",
+        "mundial"
+      ],
+      "preguntas": [
+        "¿Por qué un atentado en Sarajevo acabó en una guerra mundial?"
+      ],
+      "respuesta": "El asesinato del heredero austrohúngaro desencadenó una crisis diplomática en un contexto de rivalidades imperiales, nacionalismos y alianzas. Las decisiones de distintos gobiernos ampliaron la guerra durante el verano de 1914.",
+      "detalle": "Colonias y dominios aportaron soldados, trabajo y recursos. El conflicto afectó a civiles y provocó la caída de varios imperios. Los tratados de posguerra cambiaron fronteras y establecieron mandatos sin resolver muchas disputas.",
+      "fecha": "1914–1918",
+      "region": "Europa, Oriente Próximo, África y otros escenarios"
+    },
+    {
+      "id": "reformas_trabajo_y_derechos_politicos",
+      "tema": "Edad Contemporánea",
+      "titulo": "Reformas, trabajo y derechos políticos",
+      "alias": [
+        "reformas",
+        "trabajo",
+        "derechos",
+        "politicos"
+      ],
+      "preguntas": [
+        "¿Cómo se consiguieron la jornada limitada y el derecho al voto?"
+      ],
+      "respuesta": "Sindicatos, asociaciones, campañas sufragistas y movilizaciones reclamaron derechos mediante peticiones, huelgas, prensa y participación electoral. Los avances ocurrieron en fechas diferentes y a veces sufrieron retrocesos.",
+      "detalle": "El reconocimiento legal de un derecho y su ejercicio efectivo podían estar muy separados. Comparar una ley laboral con horarios de fábrica, o una constitución con padrones electorales, permite investigar esa distancia.",
+      "fecha": "Siglos XIX–XX",
+      "region": "Diversas regiones"
+    },
+    {
+      "id": "revolucion_francesa",
+      "tema": "Edad Contemporánea",
+      "titulo": "Revolución francesa",
+      "alias": [
+        "revolucion",
+        "francesa"
+      ],
+      "preguntas": [
+        "¿Por qué 1789 marca el inicio de una nueva etapa en tantos libros?"
+      ],
+      "respuesta": "La crisis fiscal y las disputas sobre representación abrieron una revolución que cuestionó privilegios y monarquía. La Asamblea proclamó derechos y declaró que la soberanía residía en la nación.",
+      "detalle": "La toma de la Bastilla se convirtió en símbolo, pero la revolución tuvo etapas diferentes: monarquía constitucional, república, guerras y nuevas formas de poder. El golpe de Bonaparte en 1799 suele cerrar esta cronología. Mujeres y poblaciones coloniales disputaron los límites de los derechos proclamados.",
+      "fecha": "1789–1799 como marco habitual",
+      "region": "Francia y espacios conectados"
+    },
+    {
+      "id": "revolucion_haitiana",
+      "tema": "Edad Contemporánea",
+      "titulo": "Revolución haitiana",
+      "alias": [
+        "revolucion",
+        "haitiana"
+      ],
+      "preguntas": [
+        "¿Cómo cambió la historia de la esclavitud la independencia de Haití?"
+      ],
+      "respuesta": "Una gran insurrección de personas esclavizadas iniciada en 1791 transformó la colonia francesa de Saint-Domingue. Tras años de conflictos e intervenciones, Haití declaró su independencia en 1804.",
+      "detalle": "La revolución demostró que las personas esclavizadas podían derribar un orden colonial y crear un Estado. También alarmó a sociedades esclavistas. Reconocimiento diplomático, deuda y aislamiento limitaron después las opciones del nuevo país.",
+      "fecha": "1791–1804",
+      "region": "Saint-Domingue, actual Haití"
+    },
+    {
+      "id": "revolucion_industrial",
+      "tema": "Edad Contemporánea",
+      "titulo": "Revolución Industrial",
+      "alias": [
+        "revolucion",
+        "industrial"
+      ],
+      "preguntas": [
+        "¿Qué cambió para una familia cuando el trabajo pasó del taller a la fábrica?"
+      ],
+      "respuesta": "En sectores como el textil, máquinas movidas por agua y vapor concentraron producción y trabajadores. Las jornadas empezaron a regirse más por horarios fabriles y muchas familias migraron a ciudades.",
+      "detalle": "La industrialización comenzó antes de 1789 en Gran Bretaña y se extendió de manera desigual. Dependió de capital, combustibles, mercados y materias primas como algodón. El aumento de producción coexistió con contaminación, trabajo infantil y luchas por derechos laborales.",
+      "fecha": "Desde el siglo XVIII; ritmos regionales distintos",
+      "region": "Gran Bretaña y expansión mundial"
+    },
+    {
+      "id": "revoluciones_rusas_y_entreguerras",
+      "tema": "Edad Contemporánea",
+      "titulo": "Revoluciones rusas y entreguerras",
+      "alias": [
+        "revoluciones",
+        "rusas",
+        "entreguerras"
+      ],
+      "preguntas": [
+        "¿Por qué en Rusia se habla de dos revoluciones en 1917?"
+      ],
+      "respuesta": "Una revolución derribó al zar y dejó un gobierno provisional. Meses después los bolcheviques tomaron el poder. Las fechas reciben nombres diferentes según el calendario empleado.",
+      "detalle": "Una guerra civil precedió a la creación de la Unión Soviética en 1922. En la posguerra europea coexistieron proyectos democráticos, movimientos revolucionarios y dictaduras. En Italia y Alemania los fascistas y nazis llegaron al poder por trayectorias diferentes.",
+      "fecha": "1917–1939 como marco comparativo",
+      "region": "Rusia, Europa y mundo"
+    },
+    {
+      "id": "segunda_guerra_mundial",
+      "tema": "Edad Contemporánea",
+      "titulo": "Segunda Guerra Mundial",
+      "alias": [
+        "segunda",
+        "guerra",
+        "mundial"
+      ],
+      "preguntas": [
+        "¿Por qué distintas regiones recuerdan comienzos diferentes de la guerra?"
+      ],
+      "respuesta": "La invasión alemana de Polonia en 1939 marca el inicio convencional en Europa. En Asia oriental la guerra entre Japón y China se había ampliado ya en 1937. En 1941 se ensancharon y enlazaron los principales escenarios.",
+      "detalle": "El conflicto incluyó ocupaciones, deportaciones, bombardeos y enormes pérdidas civiles. Alemania se rindió en mayo de 1945 y Japón formalizó su rendición en septiembre. Después se crearon las Naciones Unidas y se reorganizaron fronteras e instituciones.",
+      "fecha": "1939–1945 como marco mundial; guerra en Asia oriental desde antes",
+      "region": "Europa, Asia-Pacífico, África y otros frentes"
+    },
+    {
+      "id": "historia_01_032",
+      "tema": "Edad de los Metales",
+      "titulo": "Antigua Iberia",
+      "alias": [
+        "íberos",
+        "iberia"
+      ],
+      "preguntas": [
+        "¿Qué pueblos vivían en la península ibérica?"
+      ],
+      "respuesta": "En distintas zonas vivieron íberos, pueblos celtas y otras comunidades. También llegaron comerciantes del Mediterráneo, como fenicios y griegos.",
+      "detalle": "",
+      "pagina_pdf": 113,
+      "pagina_libro": 113
+    },
+    {
+      "id": "historia_01_031",
+      "tema": "Edad de los Metales",
+      "titulo": "Celtas",
+      "alias": [
+        "celtas"
+      ],
+      "preguntas": [
+        "¿Quiénes fueron los celtas?"
+      ],
+      "respuesta": "Eran distintos pueblos de Europa que hablaban lenguas emparentadas. Compartían algunas costumbres, aunque tenían comunidades y gobiernos diferentes.",
+      "detalle": "",
+      "pagina_pdf": 109,
+      "pagina_libro": 109
+    },
+    {
+      "id": "historia_01_028",
+      "tema": "Edad de los Metales",
+      "titulo": "Chipre y el cobre",
+      "alias": [
+        "chipre",
+        "cobre"
+      ],
+      "preguntas": [
+        "¿Por qué fue importante Chipre?"
+      ],
+      "respuesta": "La isla tenía ricos yacimientos de cobre. Los intercambios por mar conectaron a sus habitantes con otros pueblos del Mediterráneo.",
+      "detalle": "",
+      "pagina_pdf": 97,
+      "pagina_libro": 97
+    },
+    {
+      "id": "historia_01_033",
+      "tema": "Edad de los Metales",
+      "titulo": "Cultura talayótica",
+      "alias": [
+        "baleares",
+        "talayot"
+      ],
+      "preguntas": [
+        "¿Qué son los talayots?"
+      ],
+      "respuesta": "Son grandes construcciones de piedra de Mallorca y Menorca. Formaban parte de poblados y sus funciones pudieron variar según el lugar.",
+      "detalle": "",
+      "pagina_pdf": 118,
+      "pagina_libro": 118
+    },
+    {
+      "id": "historia_01_027",
+      "tema": "Edad de los Metales",
+      "titulo": "Edad de los Metales",
+      "alias": [
+        "metales",
+        "calcolítico"
+      ],
+      "preguntas": [
+        "¿Se dejó de usar piedra al descubrir los metales?"
+      ],
+      "respuesta": "La piedra siguió utilizándose durante mucho tiempo junto al cobre, el bronce y el hierro. Cada región incorporó los metales a su propio ritmo.",
+      "detalle": "",
+      "pagina_pdf": 94,
+      "pagina_libro": 94
+    },
+    {
+      "id": "historia_01_029",
+      "tema": "Edad de los Metales",
+      "titulo": "Edad del Bronce",
+      "alias": [
+        "bronce",
+        "estaño"
+      ],
+      "preguntas": [
+        "¿Qué es el bronce?"
+      ],
+      "respuesta": "Es una mezcla de metales, generalmente cobre y estaño. En la Antigüedad se usó para elaborar adornos, recipientes y muchos otros objetos.",
+      "detalle": "",
+      "pagina_pdf": 100,
+      "pagina_libro": 100
+    },
+    {
+      "id": "historia_01_030",
+      "tema": "Edad de los Metales",
+      "titulo": "Edad del Hierro",
+      "alias": [
+        "hierro"
+      ],
+      "preguntas": [
+        "¿Por qué se llama Edad del Hierro?"
+      ],
+      "respuesta": "En esa etapa se extendió el uso del hierro en actividades cotidianas, entre ellas la agricultura. Su comienzo varió de una región a otra.",
+      "detalle": "",
+      "pagina_pdf": 105,
+      "pagina_libro": 105
+    },
+    {
+      "id": "historia_01_034",
+      "tema": "Edad de los Metales",
+      "titulo": "Tartesos",
+      "alias": [
+        "tartesios"
+      ],
+      "preguntas": [
+        "¿Dónde estaba Tartesos?"
+      ],
+      "respuesta": "Se desarrolló en el suroeste de la península ibérica. Sus comunidades participaron en redes de intercambio de metales y otros productos con los fenicios.",
+      "detalle": "",
+      "pagina_pdf": 124,
+      "pagina_libro": 124
+    },
+    {
+      "id": "bagdad_traduccion_y_saberes",
+      "tema": "Edad Media",
+      "titulo": "Bagdad, traducción y saberes",
+      "alias": [
+        "bagdad",
+        "traduccion",
+        "saberes"
+      ],
+      "preguntas": [
+        "¿Cómo circulaban los conocimientos entre distintas lenguas?"
+      ],
+      "respuesta": "En ciudades como Bagdad, estudiosos tradujeron, comentaron y ampliaron obras procedentes de tradiciones griegas, persas e indias. Los traductores trabajaban con apoyos políticos, religiosos y privados.",
+      "detalle": "En matemáticas y astronomía se adoptaron métodos de cálculo y se contrastaron observaciones. Algunas obras circularon luego en latín. Un texto traducido podía transformarse al recibir nuevos ejemplos o correcciones.",
+      "fecha": "Desde el siglo VIII",
+      "region": "Asia occidental y redes mediterráneas"
+    },
+    {
+      "id": "bizancio_y_constantinopla",
+      "tema": "Edad Media",
+      "titulo": "Bizancio y Constantinopla",
+      "alias": [
+        "bizancio",
+        "constantinopla"
+      ],
+      "preguntas": [
+        "¿Quiénes eran los bizantinos?"
+      ],
+      "respuesta": "Eran habitantes del Imperio romano de Oriente. Muchos se llamaban a sí mismos romanos. Constantinopla, entre Europa y Asia, fue centro político, comercial y religioso.",
+      "detalle": "En el siglo VI, bajo Justiniano se recopiló derecho romano y se construyó la basílica de Santa Sofía. Las fronteras del imperio variaron considerablemente. La conquista otomana de Constantinopla en 1453 marca el fin de ese Estado.",
+      "fecha": "Siglos IV–XV; toma de Constantinopla en 1453",
+      "region": "Mediterráneo oriental"
+    },
+    {
+      "id": "china_tang_y_song",
+      "tema": "Edad Media",
+      "titulo": "China Tang y Song",
+      "alias": [
+        "china",
+        "tang",
+        "song"
+      ],
+      "preguntas": [
+        "¿Qué cambió en China bajo las dinastías Tang y Song?"
+      ],
+      "respuesta": "La capital Tang de Chang’an acogió poblaciones y mercancías de orígenes diversos. Durante los Song crecieron centros urbanos, mercados y el uso de textos impresos.",
+      "detalle": "Los exámenes contribuyeron a reclutar funcionarios, aunque prepararlos exigía recursos. El papel moneda circuló en determinados períodos y regiones. Comercio, educación e instituciones estatales se reforzaban, pero las oportunidades variaban entre familias y territorios.",
+      "fecha": "Tang 618–907; Song 960–1279",
+      "region": "Asia oriental"
+    },
+    {
+      "id": "ciudades_gremios_y_universidades",
+      "tema": "Edad Media",
+      "titulo": "Ciudades, gremios y universidades",
+      "alias": [
+        "ciudades",
+        "gremios",
+        "universidades"
+      ],
+      "preguntas": [
+        "¿Qué podía aprender un joven en una ciudad medieval?"
+      ],
+      "respuesta": "Podía formarse en un oficio mediante aprendizaje en un taller. En algunas ciudades surgieron universidades que organizaron maestros y estudiantes para estudiar materias como derecho, medicina y teología.",
+      "detalle": "Gremios, autoridades urbanas y poderes religiosos negociaban privilegios y normas. Los estatutos describen quién debía poder ejercer un oficio. Los contratos concretos permiten investigar cuánto se cumplían esas reglas y quién quedaba fuera.",
+      "fecha": "Especialmente siglos XI–XV",
+      "region": "Europa"
+    },
+    {
+      "id": "costa_suajili_y_gran_zimbabue",
+      "tema": "Edad Media",
+      "titulo": "Costa suajili y Gran Zimbabue",
+      "alias": [
+        "costa",
+        "suajili",
+        "gran",
+        "zimbabue"
+      ],
+      "preguntas": [
+        "¿Qué muestra una cuenta de vidrio importada hallada en una ciudad africana?"
+      ],
+      "respuesta": "Prueba que un objeto o su material recorrió una cadena de intercambios. Las ciudades suajilis enlazaban puertos del Índico con economías del interior. Gran Zimbabue formó parte de redes ligadas al ganado, el oro y otros recursos.",
+      "detalle": "Sus grandes muros de piedra fueron obra de poblaciones africanas. Entender una ciudad exige estudiar también sus cultivos, viviendas y artesanos locales, además de las importaciones que aparecen en ciertos contextos.",
+      "fecha": "Aproximadamente siglos XI–XV",
+      "region": "África oriental y austral"
+    },
+    {
+      "id": "imperio_mongol",
+      "tema": "Edad Media",
+      "titulo": "Imperio mongol",
+      "alias": [
+        "imperio",
+        "mongol"
+      ],
+      "preguntas": [
+        "¿Cómo cambió Eurasia con el Imperio mongol?"
+      ],
+      "respuesta": "La unificación de grupos bajo Gengis Kan dio inicio a enormes conquistas que provocaron pérdidas humanas y desplazamientos. Después, distintas ramas gobernaron territorios con lenguas y economías diferentes.",
+      "detalle": "En ciertos corredores, postas, mensajeros y garantías para algunos viajeros facilitaron la circulación. La misma expansión que conectó regiones produjo destrucción en otras. Los relatos de comerciantes y de comunidades conquistadas iluminan experiencias distintas.",
+      "fecha": "Desde 1206; fragmentación en los siglos XIII y XIV",
+      "region": "Asia y Europa oriental"
+    },
+    {
+      "id": "incas_qhapaq_nan_y_huanuco_pampa",
+      "tema": "Edad Media",
+      "titulo": "Incas, Qhapaq Ñan y Huánuco Pampa",
+      "alias": [
+        "incas",
+        "qhapaq",
+        "nan",
+        "huanuco",
+        "pampa",
+        "Tahuantinsuyo",
+        "Tawantinsuyu",
+        "quipus",
+        "camino inca",
+        "Huánuco"
+      ],
+      "preguntas": [
+        "¿Cómo organizaban los incas un territorio que cruzaba montañas y desiertos?"
+      ],
+      "respuesta": "El Tawantinsuyu enlazó regiones mediante caminos, depósitos, mensajeros y centros administrativos. El trabajo organizado por turnos y los acuerdos o conflictos con autoridades locales sostuvieron su expansión.",
+      "detalle": "Huánuco Pampa, en el actual departamento peruano de Huánuco, permite observar plazas y depósitos junto a una gran vía andina. Los quipus ayudaban a registrar información. Los caminos no nacieron todos con los incas: el Estado amplió y articuló rutas anteriores.",
+      "fecha": "Siglos XV–XVI",
+      "region": "Andes centrales"
+    },
+    {
+      "id": "mali_tombuctu_y_el_comercio_africano",
+      "tema": "Edad Media",
+      "titulo": "Malí, Tombuctú y el comercio africano",
+      "alias": [
+        "mali",
+        "tombuctu",
+        "comercio",
+        "africano"
+      ],
+      "preguntas": [
+        "¿Cómo conectaba el Sahara a ciudades en vez de separarlas por completo?"
+      ],
+      "respuesta": "Las caravanas enlazaron zonas productoras de oro, sal y otros bienes con mercados del norte y sur del desierto. El imperio de Malí obtuvo recursos del control de rutas y tributos.",
+      "detalle": "La peregrinación de Mansa Musa en el siglo XIV hizo visible la riqueza de su reino en circuitos mediterráneos. Tombuctú fue también un centro de aprendizaje y manuscritos, especialmente bajo poderes sucesivos. Su historia supera la imagen de una simple estación de intercambio.",
+      "fecha": "Siglos XIII–XVI",
+      "region": "África occidental y Sahara"
+    },
+    {
+      "id": "mayas_clasicos",
+      "tema": "Edad Media",
+      "titulo": "Mayas clásicos",
+      "alias": [
+        "mayas",
+        "clasicos"
+      ],
+      "preguntas": [
+        "¿Existió un solo imperio maya?"
+      ],
+      "respuesta": "Durante el período clásico hubo múltiples ciudades y dinastías, entre ellas Tikal y Calakmul. Sus gobernantes concertaron alianzas, compitieron y registraron acontecimientos en monumentos con escritura.",
+      "detalle": "El desciframiento de inscripciones permite relacionar nombres y fechas con edificios. El declive de varias ciudades del sur hacia el final del período clásico no supuso la desaparición de los pueblos mayas. Otras ciudades continuaron o crecieron en regiones distintas.",
+      "fecha": "Aproximadamente 250–900 d. C.",
+      "region": "Sur de México y América Central"
+    },
+    {
+      "id": "mexicas_y_tenochtitlan",
+      "tema": "Edad Media",
+      "titulo": "Mexicas y Tenochtitlan",
+      "alias": [
+        "mexicas",
+        "tenochtitlan"
+      ],
+      "preguntas": [
+        "¿Cómo se abastecía una gran ciudad en medio de un lago?"
+      ],
+      "respuesta": "Tenochtitlan estaba conectada por calzadas, canales y canoas. La agricultura de chinampas en áreas lacustres, los mercados y el tributo sostenían parte de su abastecimiento.",
+      "detalle": "La Triple Alianza de Tenochtitlan, Texcoco y Tlacopan exigía bienes a numerosos pueblos. Esas relaciones fueron importantes en 1519–1521, cuando distintos grupos indígenas tomaron decisiones propias ante la llegada de los españoles.",
+      "fecha": "Siglos XIV–XVI; Triple Alianza desde 1428",
+      "region": "Cuenca de México y Mesoamérica"
+    },
+    {
+      "id": "nacimiento_y_expansion_del_islam",
+      "tema": "Edad Media",
+      "titulo": "Nacimiento y expansión del islam",
+      "alias": [
+        "nacimiento",
+        "expansion",
+        "islam"
+      ],
+      "preguntas": [
+        "¿Por qué se recuerda el año 622 en la historia del islam?"
+      ],
+      "respuesta": "La hégira fue la migración de Mahoma y sus seguidores de La Meca a Medina. Ese acontecimiento sirve de referencia para el calendario islámico.",
+      "detalle": "Después de su muerte, varios califatos ampliaron su dominio. Expansión política y conversión religiosa tuvieron ritmos diferentes. En África occidental y el sudeste asiático, comerciantes, maestros y redes locales desempeñaron papeles importantes en la difusión de la fe.",
+      "fecha": "Siglo VII en adelante; hégira en 622",
+      "region": "Arabia, Mediterráneo, África y Asia"
+    },
+    {
+      "id": "peste_negra_y_conexiones_euroasiaticas",
+      "tema": "Edad Media",
+      "titulo": "Peste negra y conexiones euroasiáticas",
+      "alias": [
+        "peste",
+        "negra",
+        "conexiones",
+        "euroasiaticas",
+        "peste bubónica",
+        "pandemia medieval"
+      ],
+      "preguntas": [
+        "¿Por qué una epidemia transformó también el trabajo y las ciudades?"
+      ],
+      "respuesta": "La peste causó una enorme mortalidad y llegó a numerosos puertos y territorios conectados. Al cambiar el tamaño de las poblaciones, también cambiaron la demanda de alimentos y la disponibilidad de trabajadores.",
+      "detalle": "En algunas regiones los trabajadores pudieron negociar mejores condiciones; en otras, los poderes locales respondieron con restricciones. Crónicas, testamentos y registros tributarios muestran efectos diferentes. Las cifras medievales de mortalidad son estimaciones.",
+      "fecha": "Gran oleada de mediados del siglo XIV",
+      "region": "Eurasia y norte de África"
+    },
+    {
+      "id": "pueblos_polinesios_y_navegacion",
+      "tema": "Edad Media",
+      "titulo": "Pueblos polinesios y navegación",
+      "alias": [
+        "pueblos",
+        "polinesios",
+        "navegacion"
+      ],
+      "preguntas": [
+        "¿Cómo se reconstruye el poblamiento de una isla sin una crónica escrita contemporánea?"
+      ],
+      "respuesta": "Se combinan fechados de asentamientos, restos de plantas y animales transportados, lenguas y tradiciones orales. Así se comparan posibles rutas y el orden de llegada a distintos archipiélagos.",
+      "detalle": "En Aotearoa o Nueva Zelanda, los ancestros polinesios de los maoríes encontraron ambientes muy diferentes de muchas islas tropicales. Hubo que adaptar cultivos y formas de aprovechar recursos. Este relato pertenece a la misma época que muchos castillos europeos, pero responde a otras preguntas.",
+      "fecha": "Primer y segundo milenios d. C.; cronologías insulares diferentes",
+      "region": "Polinesia y Pacífico"
+    },
+    {
+      "id": "rutas_de_la_seda_y_oceano_indico",
+      "tema": "Edad Media",
+      "titulo": "Rutas de la Seda y océano Índico",
+      "alias": [
+        "rutas",
+        "seda",
+        "oceano",
+        "indico"
+      ],
+      "preguntas": [
+        "¿Un comerciante llevaba la seda todo el camino desde China hasta Europa?"
+      ],
+      "respuesta": "Era más común que un producto viajara por tramos y cambiara de manos. Las rutas terrestres conectaban oasis y ciudades; por mar, los navegantes aprovechaban vientos estacionales como los monzones.",
+      "detalle": "Junto a textiles viajaron cerámicas, religiones, técnicas y enfermedades. Restos de porcelana asiática en puertos africanos revelan conexiones materiales. Para reconstruir quién hizo el viaje se necesitan además testimonios sobre mercaderes, puertos y rutas.",
+      "fecha": "Antigüedad y Edad Media, con continuidades posteriores",
+      "region": "Eurasia, África oriental y océano Índico"
+    },
+    {
+      "id": "senorios_vasallaje_y_feudalismo",
+      "tema": "Edad Media",
+      "titulo": "Señoríos, vasallaje y feudalismo",
+      "alias": [
+        "senorios",
+        "vasallaje",
+        "feudalismo"
+      ],
+      "preguntas": [
+        "¿Eran lo mismo un vasallo y un campesino siervo?"
+      ],
+      "respuesta": "El vasallaje era una relación de fidelidad y servicios, frecuente entre élites. La servidumbre campesina implicaba obligaciones vinculadas a la tierra y límites a la libertad personal. Una relación no equivale a la otra.",
+      "detalle": "En un señorío las familias podían deber rentas, trabajo o parte de la cosecha. También hubo campesinos libres, ciudades autónomas y monarquías con recursos propios. Feudalismo es un concepto discutido y no describe por igual toda la Europa medieval.",
+      "fecha": "Sobre todo siglos IX–XIII",
+      "region": "Partes de Europa occidental"
+    },
+    {
+      "id": "1453_y_1492_dos_fechas_de_transicion",
+      "tema": "Edad Moderna",
+      "titulo": "1453 y 1492: dos fechas de transición",
+      "alias": [
+        "1453",
+        "1492",
+        "dos",
+        "fechas",
+        "transicion"
+      ],
+      "preguntas": [
+        "¿Por qué algunos libros dan dos fechas para el final de la Edad Media?"
+      ],
+      "respuesta": "En 1453 los otomanos tomaron Constantinopla. En 1492 la expedición de Colón llegó al Caribe, Granada pasó a los Reyes Católicos y se ordenó la expulsión de los judíos de sus reinos peninsulares que no se convirtieran.",
+      "detalle": "Las fechas iluminan procesos diferentes. En los Andes, por ejemplo, el poder inca seguía expandiéndose alrededor de esas décadas. Una línea de tiempo con varias regiones evita atribuir a una sola fecha el mismo significado en todas partes.",
+      "fecha": "1453 y 1492",
+      "region": "Mediterráneo, península ibérica y Atlántico"
+    },
+    {
+      "id": "absolutismo_y_poderes_compartidos",
+      "tema": "Edad Moderna",
+      "titulo": "Absolutismo y poderes compartidos",
+      "alias": [
+        "absolutismo",
+        "poderes",
+        "compartidos"
+      ],
+      "preguntas": [
+        "¿Un rey llamado absoluto podía hacer todo lo que quisiera?"
+      ],
+      "respuesta": "El absolutismo defendía una autoridad real muy amplia. En la práctica un monarca necesitaba impuestos, funcionarios, crédito y acuerdos con élites y comunidades.",
+      "detalle": "Luis XIV convirtió la corte francesa en un centro político y ceremonial. En Inglaterra, conflictos del siglo XVII limitaron el poder real y fortalecieron al Parlamento. Comparar ambos casos muestra más de una trayectoria para el Estado moderno.",
+      "fecha": "Siglos XVI–XVIII",
+      "region": "Monarquías europeas"
+    },
+    {
+      "id": "conquista_de_mexico_y_de_los_andes",
+      "tema": "Edad Moderna",
+      "titulo": "Conquista de México y de los Andes",
+      "alias": [
+        "conquista",
+        "mexico",
+        "andes",
+        "Atahualpa",
+        "Cajamarca",
+        "Tenochtitlan"
+      ],
+      "preguntas": [
+        "¿Pudieron unos pocos europeos conquistar solos grandes imperios americanos?"
+      ],
+      "respuesta": "Las alianzas indígenas, las rivalidades políticas, las epidemias y la violencia cambiaron la relación de fuerzas. Las comunidades americanas tomaron decisiones distintas y continuaron resistiendo y negociando después de las derrotas iniciales.",
+      "detalle": "La caída de Tenochtitlan ocurrió en 1521. En los Andes, la captura de Atahualpa en Cajamarca en 1532 abrió otro proceso en el contexto de una lucha dinástica. La resistencia inca de Vilcabamba continuó hasta 1572.",
+      "fecha": "1519–1521 en México central; desde 1532 en los Andes",
+      "region": "Mesoamérica y Andes"
+    },
+    {
+      "id": "esclavizacion_y_diaspora_africana",
+      "tema": "Edad Moderna",
+      "titulo": "Esclavización y diáspora africana",
+      "alias": [
+        "esclavizacion",
+        "diaspora",
+        "africana",
+        "esclavitud",
+        "trata transatlántica"
+      ],
+      "preguntas": [
+        "¿Por qué se habla de migración forzada en la trata atlántica?"
+      ],
+      "respuesta": "Millones de personas africanas fueron capturadas, vendidas y trasladadas contra su voluntad. Sus trabajos sostuvieron plantaciones, minas, talleres y hogares. El proceso separó familias y enriqueció a comerciantes y propietarios.",
+      "detalle": "Las personas esclavizadas conservaron y transformaron saberes, crearon comunidades y resistieron mediante fugas, rebeliones y demandas. Los registros comerciales cuentan personas como mercancías; los testimonios y documentos comunitarios ayudan a recuperar sus decisiones y experiencias.",
+      "fecha": "Siglos XV–XIX",
+      "region": "África, Atlántico y América"
+    },
+    {
+      "id": "expansion_maritima_y_encuentro_atlantico",
+      "tema": "Edad Moderna",
+      "titulo": "Expansión marítima y encuentro atlántico",
+      "alias": [
+        "expansion",
+        "maritima",
+        "encuentro",
+        "atlantico"
+      ],
+      "preguntas": [
+        "¿Qué cambió cuando se establecieron travesías regulares entre continentes?"
+      ],
+      "respuesta": "Navegantes ibéricos enlazaron de forma duradera rutas del Atlántico con América y llegaron por mar al Índico rodeando África. Entraron en redes donde ya actuaban marinos africanos, árabes, indios y asiáticos.",
+      "detalle": "El viaje de 1492 no fue el primer poblamiento de América. Para las sociedades del Caribe inició un proceso de conquista, epidemias y explotación. Para comprender el encuentro hay que preguntar tanto quién viajaba como quién ya vivía en cada lugar.",
+      "fecha": "Siglos XV–XVI",
+      "region": "Atlántico, Índico y América"
+    },
+    {
+      "id": "ilustracion_y_debate_publico",
+      "tema": "Edad Moderna",
+      "titulo": "Ilustración y debate público",
+      "alias": [
+        "ilustracion",
+        "debate",
+        "publico"
+      ],
+      "preguntas": [
+        "¿Qué querían cambiar quienes hablaban de razón y derechos?"
+      ],
+      "respuesta": "Pensadores diversos discutieron cómo justificar la autoridad, limitar poderes, ampliar conocimientos y reformar instituciones. Libros, periódicos, tertulias y redes de cartas alimentaron las discusiones.",
+      "detalle": "Las afirmaciones sobre libertad convivieron con esclavitud y exclusión política. Mujeres, personas esclavizadas y autores de las colonias utilizaron y cuestionaron ese lenguaje. Hablar de varias ilustraciones permite reconocer esas disputas.",
+      "fecha": "Siglos XVII–XVIII",
+      "region": "Europa y circuitos atlánticos"
+    },
+    {
+      "id": "imperios_otomano_safavida_y_mogol",
+      "tema": "Edad Moderna",
+      "titulo": "Imperios otomano, safávida y mogol",
+      "alias": [
+        "imperios",
+        "otomano",
+        "safavida",
+        "mogol"
+      ],
+      "preguntas": [
+        "¿Qué grandes potencias coexistían fuera de Europa durante el Renacimiento?"
+      ],
+      "respuesta": "Los otomanos gobernaron extensos territorios desde Estambul; los safávidas consolidaron un Estado en Irán y los mogoles gobernaron gran parte del subcontinente indio. Sus territorios reunían lenguas y comunidades diversas.",
+      "detalle": "Impuestos agrícolas, ciudades, caminos y patronazgo artístico fueron tan importantes para su historia como los conflictos militares. En la India mogola, edificios y documentos de corte muestran cómo la autoridad se expresaba también mediante arquitectura y ceremonia.",
+      "fecha": "Siglos XVI–XVIII como período de comparación",
+      "region": "Mediterráneo oriental, Irán y Asia meridional"
+    },
+    {
+      "id": "imprenta_y_circulacion_de_ideas",
+      "tema": "Edad Moderna",
+      "titulo": "Imprenta y circulación de ideas",
+      "alias": [
+        "imprenta",
+        "circulacion",
+        "ideas",
+        "Gutenberg",
+        "tipos móviles"
+      ],
+      "preguntas": [
+        "¿Inventó Gutenberg la impresión de libros en todo el mundo?"
+      ],
+      "respuesta": "En Asia oriental se imprimía con bloques y se habían utilizado tipos móviles siglos antes. En Europa, el sistema asociado con Gutenberg permitió reproducir textos en numerosos talleres desde el siglo XV.",
+      "detalle": "Disponer de muchas copias favoreció comparación, enseñanza y controversia, aunque el acceso dependía del precio y la alfabetización. Los gobiernos y autoridades religiosas también intentaron regular qué podía imprimirse.",
+      "fecha": "Antecedentes asiáticos; expansión europea desde mediados del siglo XV",
+      "region": "Asia oriental y Europa"
+    },
+    {
+      "id": "intercambio_colombino",
+      "tema": "Edad Moderna",
+      "titulo": "Intercambio colombino",
+      "alias": [
+        "intercambio",
+        "colombino"
+      ],
+      "preguntas": [
+        "¿Cómo llegó la papa andina a formar parte de comidas de otros continentes?"
+      ],
+      "respuesta": "Tras establecerse rutas oceánicas regulares circularon plantas y animales en ambas direcciones. La papa y el maíz salieron de América; caballos y ganado vacuno llegaron desde el otro lado del Atlántico.",
+      "detalle": "También circularon enfermedades que causaron pérdidas devastadoras en muchas comunidades americanas. La expansión de un cultivo podía ampliar dietas y, a la vez, depender de relaciones desiguales de acceso a tierras y trabajo.",
+      "fecha": "Desde fines del siglo XV",
+      "region": "América, Europa, África y Asia"
+    },
+    {
+      "id": "plata_potosi_y_comercio_del_pacifico",
+      "tema": "Edad Moderna",
+      "titulo": "Plata, Potosí y comercio del Pacífico",
+      "alias": [
+        "plata",
+        "potosi",
+        "comercio",
+        "pacifico"
+      ],
+      "preguntas": [
+        "¿Qué podía unir una mina de los Andes con un mercado de Asia?"
+      ],
+      "respuesta": "La plata americana alimentó redes comerciales atlánticas y transpacíficas. Desde puertos como Acapulco y Manila se intercambiaba plata por mercancías asiáticas, mientras otra parte circulaba por Europa.",
+      "detalle": "Potosí se convirtió en un gran centro minero desde 1545. La mita colonial obligó a comunidades andinas a aportar trabajadores en condiciones duras. Seguir la plata permite conectar el precio de una mercancía con las vidas de quienes la extraían.",
+      "fecha": "Siglos XVI–XVIII",
+      "region": "Andes, América septentrional, Europa y Asia"
+    },
+    {
+      "id": "reforma_protestante_y_reforma_catolica",
+      "tema": "Edad Moderna",
+      "titulo": "Reforma protestante y reforma católica",
+      "alias": [
+        "reforma",
+        "protestante",
+        "catolica"
+      ],
+      "preguntas": [
+        "¿Por qué algunas comunidades cristianas rompieron con Roma?"
+      ],
+      "respuesta": "Hubo desacuerdos sobre salvación, autoridad eclesiástica, prácticas religiosas y poder político. Las críticas de Martín Lutero contribuyeron a abrir una controversia que tomó caminos diversos.",
+      "detalle": "Príncipes, ciudades y creyentes adoptaron respuestas diferentes. La Iglesia católica impulsó reformas y reafirmó doctrinas en el Concilio de Trento. Las divisiones afectaron escuelas, calendarios, cultos y relaciones entre vecinos.",
+      "fecha": "Desde el siglo XVI; 1517 como hito",
+      "region": "Europa y, posteriormente, otros continentes"
+    },
+    {
+      "id": "renacimiento_y_humanismo",
+      "tema": "Edad Moderna",
+      "titulo": "Renacimiento y humanismo",
+      "alias": [
+        "renacimiento",
+        "humanismo"
+      ],
+      "preguntas": [
+        "¿Por qué artistas y escritores volvieron a estudiar obras antiguas?"
+      ],
+      "respuesta": "El humanismo valoró la lectura crítica de textos clásicos. Artistas y arquitectos dialogaron con modelos antiguos para resolver problemas de representación, proporción y espacio.",
+      "detalle": "Mercaderes, iglesias y autoridades financiaron talleres. Un encargo artístico podía enseñar una historia religiosa y al mismo tiempo exhibir la riqueza de una ciudad. Cambios culturales de este tipo convivieron con tradiciones medievales.",
+      "fecha": "Siglos XIV–XVI",
+      "region": "Ciudades italianas y otras regiones de Europa"
+    },
+    {
+      "id": "revolucion_cientifica",
+      "tema": "Edad Moderna",
+      "titulo": "Revolución científica",
+      "alias": [
+        "revolucion",
+        "cientifica"
+      ],
+      "preguntas": [
+        "¿Cómo cambió la manera de estudiar los cielos y la naturaleza?"
+      ],
+      "respuesta": "La observación instrumental, las matemáticas, los experimentos y el debate público adquirieron nuevas funciones. Copérnico propuso un sistema heliocéntrico y observaciones telescópicas de Galileo cuestionaron ideas aceptadas.",
+      "detalle": "Kepler describió órbitas y Newton relacionó movimientos terrestres y celestes. Fueron discusiones prolongadas apoyadas en tradiciones anteriores de distintas regiones. Un instrumento aportaba evidencia, pero su interpretación debía debatirse.",
+      "fecha": "Siglos XVI–XVII",
+      "region": "Europa y redes transregionales de conocimiento"
+    },
+    {
+      "id": "historia_01_045",
+      "tema": "Egipto",
+      "titulo": "Administración egipcia",
+      "alias": [
+        "impuestos",
+        "graneros"
+      ],
+      "preguntas": [
+        "¿Cómo organizaban los egipcios las cosechas?"
+      ],
+      "respuesta": "Funcionarios y escribas registraban tierras, productos y tributos. Parte del grano se guardaba en almacenes y servía para mantener a trabajadores.",
+      "detalle": "",
+      "pagina_pdf": 150,
+      "pagina_libro": 150
+    },
+    {
+      "id": "historia_01_056",
+      "tema": "Egipto",
+      "titulo": "Akenatón y Atón",
+      "alias": [
+        "akhenaton",
+        "eknatón",
+        "atón",
+        "amenofis iv"
+      ],
+      "preguntas": [
+        "¿Qué faraón cambió la religión egipcia?"
+      ],
+      "respuesta": "Akenatón dio una importancia extraordinaria a Atón, representado por el disco solar. También fundó una nueva capital en el lugar que hoy llamamos Amarna.",
+      "detalle": "",
+      "pagina_pdf": 172,
+      "pagina_libro": 172
+    },
+    {
+      "id": "historia_01_063",
+      "tema": "Egipto",
+      "titulo": "Alejandro Magno en Egipto",
+      "alias": [
+        "alejandría",
+        "alejandro magno"
+      ],
+      "preguntas": [
+        "¿Cuándo llegó Alejandro Magno a Egipto?"
+      ],
+      "respuesta": "Llegó en el año 332 a. C., cuando Egipto estaba bajo dominio persa. Fundó Alejandría, que se convertiría en un gran centro cultural.",
+      "detalle": "",
+      "pagina_pdf": 198,
+      "pagina_libro": 198
+    },
+    {
+      "id": "historia_01_079",
+      "tema": "Egipto",
+      "titulo": "Alimentos egipcios",
+      "alias": [
+        "comida egipcia",
+        "pan"
+      ],
+      "preguntas": [
+        "¿Qué comían los antiguos egipcios?"
+      ],
+      "respuesta": "El pan de cereales era básico. También consumían verduras, frutas y pescado. La variedad dependía del lugar y de los recursos de cada familia.",
+      "detalle": "",
+      "pagina_pdf": 270,
+      "pagina_libro": 270
+    },
+    {
+      "id": "historia_01_072",
+      "tema": "Egipto",
+      "titulo": "Animales sagrados",
+      "alias": [
+        "gatos",
+        "bastet",
+        "horus"
+      ],
+      "preguntas": [
+        "¿Por qué eran importantes los gatos en Egipto?"
+      ],
+      "respuesta": "Los gatos se asociaban con la diosa Bastet. Otros animales también representaban cualidades divinas, como el halcón relacionado con Horus.",
+      "detalle": "",
+      "pagina_pdf": 240,
+      "pagina_libro": 240
+    },
+    {
+      "id": "historia_01_035",
+      "tema": "Egipto",
+      "titulo": "Antiguo Egipto y el Nilo",
+      "alias": [
+        "egipto",
+        "río nilo",
+        "inundaciones"
+      ],
+      "preguntas": [
+        "¿Por qué era tan importante el Nilo para Egipto?"
+      ],
+      "respuesta": "En una región muy seca, el Nilo proporcionaba agua y transporte. Sus crecidas dejaban barro fértil que ayudaba a cultivar junto al río.",
+      "detalle": "",
+      "pagina_pdf": 126,
+      "pagina_libro": 126
+    },
+    {
+      "id": "historia_01_057",
+      "tema": "Egipto",
+      "titulo": "Arte de Amarna",
+      "alias": [
+        "nefertiti"
+      ],
+      "preguntas": [
+        "¿Por qué son diferentes los retratos de Akenatón?"
+      ],
+      "respuesta": "Los artistas de su corte usaron formas alargadas y mostraron escenas familiares del rey, Nefertiti y sus hijas. Era una manera particular de representar a la familia real.",
+      "detalle": "",
+      "pagina_pdf": 176,
+      "pagina_libro": 176
+    },
+    {
+      "id": "historia_01_077",
+      "tema": "Egipto",
+      "titulo": "Calendario egipcio",
+      "alias": [
+        "calendario egipcio"
+      ],
+      "preguntas": [
+        "¿Cuántos días tenía el año egipcio?"
+      ],
+      "respuesta": "El calendario civil tenía doce meses de treinta días y cinco días adicionales. En total sumaba 365 días.",
+      "detalle": "",
+      "pagina_pdf": 265,
+      "pagina_libro": 265
+    },
+    {
+      "id": "historia_01_055",
+      "tema": "Egipto",
+      "titulo": "Cartas de Amarna",
+      "alias": [
+        "diplomacia",
+        "amarna"
+      ],
+      "preguntas": [
+        "¿Cómo se comunicaban los reyes de países lejanos?"
+      ],
+      "respuesta": "Enviaban mensajeros con cartas. En Amarna se hallaron tablillas de arcilla con conversaciones sobre regalos, acuerdos y problemas entre gobernantes.",
+      "detalle": "",
+      "pagina_pdf": 169,
+      "pagina_libro": 169
+    },
+    {
+      "id": "historia_01_066",
+      "tema": "Egipto",
+      "titulo": "Champollion",
+      "alias": [
+        "champollion"
+      ],
+      "preguntas": [
+        "¿Quién descifró los jeroglíficos?"
+      ],
+      "respuesta": "Jean-François Champollion logró avances decisivos en 1822. Comparó nombres escritos en distintas escrituras y aprovechó su conocimiento del copto, una forma tardía del egipcio.",
+      "detalle": "",
+      "pagina_pdf": 208,
+      "pagina_libro": 208
+    },
+    {
+      "id": "historia_01_044",
+      "tema": "Egipto",
+      "titulo": "Constructores de las pirámides",
+      "alias": [
+        "constructores",
+        "trabajadores"
+      ],
+      "preguntas": [
+        "¿Quién construyó las pirámides de Egipto?"
+      ],
+      "respuesta": "Trabajaron equipos de canteros, transportistas y otros especialistas, junto con personas que los alimentaban y organizaban. La obra requirió años de colaboración.",
+      "detalle": "",
+      "pagina_pdf": 144,
+      "pagina_libro": 144
+    },
+    {
+      "id": "historia_01_067",
+      "tema": "Egipto",
+      "titulo": "Egiptología",
+      "alias": [
+        "egiptólogo"
+      ],
+      "preguntas": [
+        "¿Qué hace un egiptólogo?"
+      ],
+      "respuesta": "Estudia el antiguo Egipto a través de textos, edificios y objetos. Hasta un fragmento de cerámica puede contar cómo vivía una familia.",
+      "detalle": "",
+      "pagina_pdf": 215,
+      "pagina_libro": 215
+    },
+    {
+      "id": "historia_01_075",
+      "tema": "Egipto",
+      "titulo": "El náufrago y la serpiente",
+      "alias": [
+        "cuento egipcio",
+        "náufrago"
+      ],
+      "preguntas": [
+        "¿Qué cuentos leían los egipcios?"
+      ],
+      "respuesta": "En un antiguo cuento, un marinero sobrevive a un naufragio y llega a una isla donde conoce a una serpiente que habla. El relato trata del miedo y la esperanza de volver a casa.",
+      "detalle": "",
+      "pagina_pdf": 250,
+      "pagina_libro": 250
+    },
+    {
+      "id": "historia_01_074",
+      "tema": "Egipto",
+      "titulo": "Escribas",
+      "alias": [
+        "escriba",
+        "papiro"
+      ],
+      "preguntas": [
+        "¿Qué hacía un escriba?"
+      ],
+      "respuesta": "Sabía leer, escribir y llevar cuentas. Podía registrar cosechas, copiar relatos o redactar cartas. En Egipto era frecuente escribir sobre papiro.",
+      "detalle": "",
+      "pagina_pdf": 244,
+      "pagina_libro": 244
+    },
+    {
+      "id": "historia_01_073",
+      "tema": "Egipto",
+      "titulo": "Escuela egipcia",
+      "alias": [
+        "escuela",
+        "educación"
+      ],
+      "preguntas": [
+        "¿Iban a la escuela los niños egipcios?"
+      ],
+      "respuesta": "Solo algunos recibían educación formal. Quienes se preparaban para ser escribas practicaban copiando signos y resolviendo cuentas. Muchos otros aprendían oficios en familia.",
+      "detalle": "",
+      "pagina_pdf": 243,
+      "pagina_libro": 243
+    },
+    {
+      "id": "historia_01_046",
+      "tema": "Egipto",
+      "titulo": "Escultura egipcia",
+      "alias": [
+        "estatuas"
+      ],
+      "preguntas": [
+        "¿Por qué hacían estatuas en Egipto?"
+      ],
+      "respuesta": "Las estatuas representaban dioses, reyes y particulares. En templos y tumbas podían conservar la memoria de una persona y cumplir funciones religiosas.",
+      "detalle": "",
+      "pagina_pdf": 151,
+      "pagina_libro": 151
+    },
+    {
+      "id": "historia_01_040",
+      "tema": "Egipto",
+      "titulo": "Etapas de Egipto",
+      "alias": [
+        "dinastías"
+      ],
+      "preguntas": [
+        "¿Cuáles fueron las grandes épocas del antiguo Egipto?"
+      ],
+      "respuesta": "Los historiadores distinguen los imperios Antiguo, Medio y Nuevo, separados por etapas en las que el poder estuvo más repartido. Una dinastía es una sucesión de gobernantes.",
+      "detalle": "",
+      "pagina_pdf": 138,
+      "pagina_libro": 138
+    },
+    {
+      "id": "historia_01_070",
+      "tema": "Egipto",
+      "titulo": "Faraones",
+      "alias": [
+        "faraón",
+        "rey de egipto"
+      ],
+      "preguntas": [
+        "¿Qué era un faraón?"
+      ],
+      "respuesta": "Era el gobernante del antiguo Egipto y tenía funciones políticas y religiosas. Funcionarios, sacerdotes y escribas le ayudaban a administrar el territorio.",
+      "detalle": "",
+      "pagina_pdf": 230,
+      "pagina_libro": 230
+    },
+    {
+      "id": "historia_01_068",
+      "tema": "Egipto",
+      "titulo": "Hallazgo de la tumba de Tutankamón",
+      "alias": [
+        "howard carter",
+        "1922"
+      ],
+      "preguntas": [
+        "¿Quién encontró la tumba de Tutankamón?"
+      ],
+      "respuesta": "En 1922, el equipo dirigido por Howard Carter encontró la entrada en el Valle de los Reyes. La tumba todavía conservaba gran parte de su contenido.",
+      "detalle": "",
+      "pagina_pdf": 223,
+      "pagina_libro": 223
+    },
+    {
+      "id": "historia_01_052",
+      "tema": "Egipto",
+      "titulo": "Hatshepsut",
+      "alias": [
+        "hatshepsut",
+        "hatsepsut",
+        "reina faraón"
+      ],
+      "preguntas": [
+        "¿Hubo mujeres faraón?"
+      ],
+      "respuesta": "Sí. Hatshepsut gobernó Egipto como faraón. Impulsó viajes comerciales y grandes obras, entre ellas su templo de Deir el-Bahari.",
+      "detalle": "",
+      "pagina_pdf": 163,
+      "pagina_libro": 163
+    },
+    {
+      "id": "historia_01_049",
+      "tema": "Egipto",
+      "titulo": "Hicsos",
+      "alias": [
+        "hicsos",
+        "avaris"
+      ],
+      "preguntas": [
+        "¿Quiénes fueron los hicsos?"
+      ],
+      "respuesta": "Fueron gobernantes de origen asiático que controlaron parte del norte de Egipto. Su capital estaba en Avaris, en el delta del Nilo.",
+      "detalle": "",
+      "pagina_pdf": 157,
+      "pagina_libro": 157
+    },
+    {
+      "id": "historia_01_041",
+      "tema": "Egipto",
+      "titulo": "Imperio Antiguo",
+      "alias": [
+        "imperio antiguo",
+        "guiza"
+      ],
+      "preguntas": [
+        "¿Cuándo se construyeron las grandes pirámides egipcias?"
+      ],
+      "respuesta": "Las grandes pirámides de Guiza se construyeron durante el Imperio Antiguo, hace más de 4500 años. Organizar esas obras exigía alimentos, transporte y muchos trabajadores.",
+      "detalle": "",
+      "pagina_pdf": 139,
+      "pagina_libro": 139
+    },
+    {
+      "id": "historia_01_047",
+      "tema": "Egipto",
+      "titulo": "Imperio Medio",
+      "alias": [
+        "imperio medio"
+      ],
+      "preguntas": [
+        "¿Qué ocurrió en el Imperio Medio?"
+      ],
+      "respuesta": "Tras una etapa de división, Egipto volvió a reunirse bajo una autoridad central. Crecieron las obras públicas, los intercambios y la literatura.",
+      "detalle": "",
+      "pagina_pdf": 155,
+      "pagina_libro": 155
+    },
+    {
+      "id": "historia_01_050",
+      "tema": "Egipto",
+      "titulo": "Imperio Nuevo",
+      "alias": [
+        "imperio nuevo"
+      ],
+      "preguntas": [
+        "¿Por qué fue importante el Imperio Nuevo?"
+      ],
+      "respuesta": "Egipto extendió su influencia hacia Nubia y Asia occidental. En esta época gobernaron Hatshepsut, Tutankamón y Ramsés II.",
+      "detalle": "",
+      "pagina_pdf": 160,
+      "pagina_libro": 160
+    },
+    {
+      "id": "historia_01_064",
+      "tema": "Egipto",
+      "titulo": "Jeroglíficos",
+      "alias": [
+        "escritura egipcia",
+        "jeroglífico"
+      ],
+      "preguntas": [
+        "¿Cómo escribían los antiguos egipcios?"
+      ],
+      "respuesta": "Los jeroglíficos combinaban signos que representaban sonidos, palabras o pistas sobre el significado. Un dibujo podía funcionar como parte del sonido de un nombre.",
+      "detalle": "",
+      "pagina_pdf": 200,
+      "pagina_libro": 200
+    },
+    {
+      "id": "historia_01_037",
+      "tema": "Egipto",
+      "titulo": "Juicio de Osiris",
+      "alias": [
+        "osiris",
+        "anubis",
+        "maat"
+      ],
+      "preguntas": [
+        "¿Por qué pesaban el corazón en los dibujos egipcios?"
+      ],
+      "respuesta": "Según las creencias egipcias, el corazón del difunto se comparaba con una pluma que representaba la verdad y la justicia. Así se juzgaba su conducta.",
+      "detalle": "",
+      "pagina_pdf": 130,
+      "pagina_libro": 130
+    },
+    {
+      "id": "historia_01_071",
+      "tema": "Egipto",
+      "titulo": "Justicia egipcia",
+      "alias": [
+        "jueces",
+        "justicia"
+      ],
+      "preguntas": [
+        "¿Cómo resolvían los conflictos en Egipto?"
+      ],
+      "respuesta": "Existían autoridades que escuchaban reclamaciones y examinaban testimonios. El ideal de Maat relacionaba la justicia con la verdad y el orden.",
+      "detalle": "",
+      "pagina_pdf": 236,
+      "pagina_libro": 236
+    },
+    {
+      "id": "historia_01_038",
+      "tema": "Egipto",
+      "titulo": "Libro de los Muertos",
+      "alias": [
+        "más allá"
+      ],
+      "preguntas": [
+        "¿Qué decía el Libro de los Muertos?"
+      ],
+      "respuesta": "Reunía textos e ilustraciones que, según las creencias egipcias, ayudaban al difunto en su viaje al más allá. Cada copia podía contener una selección distinta.",
+      "detalle": "",
+      "pagina_pdf": 132,
+      "pagina_libro": 132
+    },
+    {
+      "id": "historia_01_069",
+      "tema": "Egipto",
+      "titulo": "Máscara de Tutankamón",
+      "alias": [
+        "máscara de oro",
+        "tesoros"
+      ],
+      "preguntas": [
+        "¿Qué había dentro de la tumba de Tutankamón?"
+      ],
+      "respuesta": "Había muebles, joyas, recipientes y ataúdes. Entre los hallazgos destaca una máscara de oro que cubría la cabeza de la momia.",
+      "detalle": "",
+      "pagina_pdf": 225,
+      "pagina_libro": 225
+    },
+    {
+      "id": "historia_01_042",
+      "tema": "Egipto",
+      "titulo": "Mastabas",
+      "alias": [
+        "zoser",
+        "saqqara"
+      ],
+      "preguntas": [
+        "¿Cómo eran las tumbas antes de las pirámides?"
+      ],
+      "respuesta": "Una mastaba tenía una parte rectangular de techo plano y una cámara funeraria subterránea. La pirámide escalonada de Zoser recuerda varias mastabas superpuestas.",
+      "detalle": "",
+      "pagina_pdf": 141,
+      "pagina_libro": 141
+    },
+    {
+      "id": "historia_01_076",
+      "tema": "Egipto",
+      "titulo": "Matemáticas egipcias",
+      "alias": [
+        "fracciones",
+        "geometría"
+      ],
+      "preguntas": [
+        "¿Para qué usaban las matemáticas en Egipto?"
+      ],
+      "respuesta": "Calculaban superficies de campos, cantidades de grano y repartos de pan. Algunos papiros conservan problemas con fracciones y sus soluciones.",
+      "detalle": "",
+      "pagina_pdf": 264,
+      "pagina_libro": 264
+    },
+    {
+      "id": "historia_01_078",
+      "tema": "Egipto",
+      "titulo": "Medicina egipcia",
+      "alias": [
+        "médicos",
+        "medicina"
+      ],
+      "preguntas": [
+        "¿Cómo cuidaban a los enfermos en Egipto?"
+      ],
+      "respuesta": "Los textos describen observaciones de síntomas, vendajes y preparados de plantas. También mencionan prácticas religiosas propias de la época.",
+      "detalle": "",
+      "pagina_pdf": 267,
+      "pagina_libro": 267
+    },
+    {
+      "id": "historia_01_036",
+      "tema": "Egipto",
+      "titulo": "Momias egipcias",
+      "alias": [
+        "momificación",
+        "momia"
+      ],
+      "preguntas": [
+        "¿Por qué los egipcios hacían momias?"
+      ],
+      "respuesta": "Muchos egipcios creían que conservar el cuerpo era importante para la vida después de la muerte. Una momia es un cuerpo que se ha conservado con el tiempo.",
+      "detalle": "",
+      "pagina_pdf": 128,
+      "pagina_libro": 128
+    },
+    {
+      "id": "historia_01_048",
+      "tema": "Egipto",
+      "titulo": "Nubia",
+      "alias": [
+        "nubia",
+        "kush"
+      ],
+      "preguntas": [
+        "¿Dónde estaba Nubia?"
+      ],
+      "respuesta": "Se encontraba al sur de Egipto, junto al Nilo, en territorios de los actuales Sudán y Egipto. Tuvo reinos propios y mantuvo intercambios con sus vecinos.",
+      "detalle": "",
+      "pagina_pdf": 156,
+      "pagina_libro": 156
+    },
+    {
+      "id": "historia_01_053",
+      "tema": "Egipto",
+      "titulo": "País de Punt",
+      "alias": [
+        "punt",
+        "incienso"
+      ],
+      "preguntas": [
+        "¿Qué buscaban los egipcios en Punt?"
+      ],
+      "respuesta": "Las expediciones traían productos valiosos como incienso y mirra. Los relieves del templo de Hatshepsut muestran barcos y árboles transportados en recipientes.",
+      "detalle": "",
+      "pagina_pdf": 164,
+      "pagina_libro": 164
+    },
+    {
+      "id": "historia_01_065",
+      "tema": "Egipto",
+      "titulo": "Piedra de Rosetta",
+      "alias": [
+        "roseta",
+        "rosetta"
+      ],
+      "preguntas": [
+        "¿Por qué fue importante la piedra de Rosetta?"
+      ],
+      "respuesta": "Contiene un decreto escrito en jeroglíficos, demótico y griego. Comparar las tres escrituras ayudó a recuperar la lectura de los jeroglíficos.",
+      "detalle": "",
+      "pagina_pdf": 203,
+      "pagina_libro": 203
+    },
+    {
+      "id": "historia_01_043",
+      "tema": "Egipto",
+      "titulo": "Pirámides de Egipto",
+      "alias": [
+        "pirámides",
+        "keops",
+        "kefrén",
+        "micerino"
+      ],
+      "preguntas": [
+        "¿Para qué se construyeron las pirámides?"
+      ],
+      "respuesta": "Muchas fueron tumbas de faraones y formaban parte de conjuntos con templos. La Gran Pirámide de Guiza se construyó para Keops.",
+      "detalle": "",
+      "pagina_pdf": 144,
+      "pagina_libro": 144
+    },
+    {
+      "id": "historia_01_062",
+      "tema": "Egipto",
+      "titulo": "Pueblos del Mar",
+      "alias": [
+        "pueblos del mar"
+      ],
+      "preguntas": [
+        "¿Quiénes eran los Pueblos del Mar?"
+      ],
+      "respuesta": "Es un nombre moderno para varios grupos mencionados en textos antiguos del Mediterráneo oriental. Sus orígenes y desplazamientos todavía se investigan.",
+      "detalle": "",
+      "pagina_pdf": 195,
+      "pagina_libro": 195
+    },
+    {
+      "id": "historia_01_059",
+      "tema": "Egipto",
+      "titulo": "Ramsés II",
+      "alias": [
+        "ramses ii",
+        "abu simbel"
+      ],
+      "preguntas": [
+        "¿Quién fue Ramsés segundo?"
+      ],
+      "respuesta": "Fue un faraón de largo reinado que promovió grandes templos, como los de Abu Simbel. También llegó a un acuerdo de paz con los hititas.",
+      "detalle": "",
+      "pagina_pdf": 184,
+      "pagina_libro": 184
+    },
+    {
+      "id": "historia_01_061",
+      "tema": "Egipto",
+      "titulo": "Tebas",
+      "alias": [
+        "tebas",
+        "karnak",
+        "amón"
+      ],
+      "preguntas": [
+        "¿Por qué era famosa Tebas?"
+      ],
+      "respuesta": "Fue una importante ciudad egipcia junto al Nilo y un centro del culto a Amón. En sus alrededores se encuentran los templos de Karnak y Luxor.",
+      "detalle": "",
+      "pagina_pdf": 187,
+      "pagina_libro": 187
+    },
+    {
+      "id": "historia_01_060",
+      "tema": "Egipto",
+      "titulo": "Tratado de paz con los hititas",
+      "alias": [
+        "paz",
+        "kadesh",
+        "qadesh"
+      ],
+      "preguntas": [
+        "¿Cómo hicieron las paces Egipto y los hititas?"
+      ],
+      "respuesta": "Ramsés II y el rey hitita Hattusili III acordaron respetarse y prestarse ayuda. Se conservan versiones del tratado en distintas lenguas.",
+      "detalle": "",
+      "pagina_pdf": 185,
+      "pagina_libro": 185
+    },
+    {
+      "id": "historia_01_039",
+      "tema": "Egipto",
+      "titulo": "Tumbas egipcias",
+      "alias": [
+        "ajuar funerario"
+      ],
+      "preguntas": [
+        "¿Por qué dejaban objetos en las tumbas?"
+      ],
+      "respuesta": "Se creía que el difunto podía necesitarlos en otra vida. Hoy esos objetos también nos enseñan cómo se vestía, comía y trabajaba en Egipto.",
+      "detalle": "",
+      "pagina_pdf": 133,
+      "pagina_libro": 133
+    },
+    {
+      "id": "historia_01_058",
+      "tema": "Egipto",
+      "titulo": "Tutankamón",
+      "alias": [
+        "tutankamon",
+        "faraón niño"
+      ],
+      "preguntas": [
+        "¿Quién fue el faraón niño?"
+      ],
+      "respuesta": "Tutankamón llegó al trono cuando era niño. Durante su reinado se recuperaron antiguos cultos. Hoy es célebre por los objetos conservados en su tumba.",
+      "detalle": "",
+      "pagina_pdf": 182,
+      "pagina_libro": 182
+    },
+    {
+      "id": "historia_01_054",
+      "tema": "Egipto",
+      "titulo": "Tutmosis III",
+      "alias": [
+        "tutmosis"
+      ],
+      "preguntas": [
+        "¿Quién fue Tutmosis III?"
+      ],
+      "respuesta": "Fue un faraón del Imperio Nuevo que amplió el dominio egipcio en Asia occidental. Sus inscripciones cuentan acontecimientos de su reinado desde la perspectiva del rey.",
+      "detalle": "",
+      "pagina_pdf": 166,
+      "pagina_libro": 166
+    },
+    {
+      "id": "historia_01_051",
+      "tema": "Egipto",
+      "titulo": "Valle de los Reyes",
+      "alias": [
+        "valle de los reyes",
+        "luxor"
+      ],
+      "preguntas": [
+        "¿Dónde enterraron a muchos faraones del Imperio Nuevo?"
+      ],
+      "respuesta": "En tumbas excavadas en la roca del Valle de los Reyes, cerca de la actual Luxor. Sus paredes conservan pinturas y textos religiosos.",
+      "detalle": "",
+      "pagina_pdf": 162,
+      "pagina_libro": 162
+    },
+    {
+      "id": "archivistica_y_critica_de_fuentes",
+      "tema": "Enfoques y ciencias auxiliares",
+      "titulo": "Archivística y crítica de fuentes",
+      "alias": [
+        "archivistica",
+        "critica",
+        "fuentes"
+      ],
+      "preguntas": [
+        "¿Un documento guardado en un archivo siempre dice la verdad?"
+      ],
+      "respuesta": "La archivística conserva y organiza documentos sin perder su procedencia y sus relaciones. Para usarlos, el historiador pregunta quién los creó, con qué finalidad y qué información pudieron omitir.",
+      "detalle": "Una lista de tributos permite estudiar lo que una autoridad exigía, pero no siempre lo que recibió. Contrastarla con cuentas locales y reclamos permite descubrir negociaciones. Un silencio en el archivo tampoco prueba por sí solo que algo nunca ocurrió.",
+      "fecha": "Método transversal",
+      "region": "Archivos públicos, privados y comunitarios"
+    },
+    {
+      "id": "arqueologia_y_estratigrafia",
+      "tema": "Enfoques y ciencias auxiliares",
+      "titulo": "Arqueología y estratigrafía",
+      "alias": [
+        "arqueologia",
+        "estratigrafia"
+      ],
+      "preguntas": [
+        "¿Por qué importa dónde apareció un objeto además de qué objeto es?"
+      ],
+      "respuesta": "Su posición y relación con capas, residuos, edificios y otros objetos ayudan a reconstruir actividades. Una vasija en una cocina aporta una pista distinta de otra depositada en una tumba.",
+      "detalle": "La estratigrafía establece relaciones de anterioridad y posterioridad si las capas no han sido alteradas. El radiocarbono estima la antigüedad de material orgánico apropiado; no fecha directamente cualquier piedra cercana.",
+      "fecha": "Método transversal",
+      "region": "Yacimientos de todas las regiones"
+    },
+    {
+      "id": "epigrafia_y_paleografia",
+      "tema": "Enfoques y ciencias auxiliares",
+      "titulo": "Epigrafía y paleografía",
+      "alias": [
+        "epigrafia",
+        "paleografia"
+      ],
+      "preguntas": [
+        "¿Cómo se lee un mensaje tallado hace siglos?"
+      ],
+      "respuesta": "La epigrafía estudia inscripciones sobre soportes como piedra y metal. Examina forma de las letras, lengua, ubicación y propósito. La paleografía ayuda a reconocer escrituras antiguas y sus cambios.",
+      "detalle": "Una estela pública maya y una inscripción funeraria romana tenían lectores y funciones diferentes. Las letras destruidas pueden reconstruirse comparando fórmulas, pero una buena edición indica qué se conserva y qué es una restitución.",
+      "fecha": "Método transversal",
+      "region": "Regiones con escritura"
+    },
+    {
+      "id": "historia_cultural_religiosa_y_de_las_ideas",
+      "tema": "Enfoques y ciencias auxiliares",
+      "titulo": "Historia cultural, religiosa y de las ideas",
+      "alias": [
+        "historia",
+        "cultural",
+        "religiosa",
+        "ideas"
+      ],
+      "preguntas": [
+        "¿Puede un cuadro o una canción servir de fuente histórica?"
+      ],
+      "respuesta": "Sí. Permiten investigar valores, educación, creencias y conflictos sobre cómo representar el mundo. Se pregunta quién los produjo, para quién y con qué propósito.",
+      "detalle": "Una imagen encargada por un rey puede mostrar cómo quería ser visto. Observar quién podía verla, qué símbolos entendía su público y cómo la reinterpretó evita confundir propaganda con una fotografía exacta de la sociedad.",
+      "fecha": "Método transversal",
+      "region": "Todas las regiones"
+    },
+    {
+      "id": "historia_economica_y_social",
+      "tema": "Enfoques y ciencias auxiliares",
+      "titulo": "Historia económica y social",
+      "alias": [
+        "historia",
+        "economica",
+        "social"
+      ],
+      "preguntas": [
+        "¿Cómo se escribe la historia de quienes no fueron reyes ni presidentes?"
+      ],
+      "respuesta": "Se estudian precios, salarios, migraciones, familias, alimentación, trabajo y diferencias sociales. Los registros de impuestos y de hogares ayudan a reconstruir vidas que pocas veces dejaron una autobiografía.",
+      "detalle": "Si el pan duplicó su precio, importa comprobar también qué pasó con los ingresos y el tamaño de las raciones. Un promedio urbano puede esconder experiencias muy distintas entre quienes poseían tierras y quienes vivían de un jornal.",
+      "fecha": "Método transversal",
+      "region": "Todas las regiones"
+    },
+    {
+      "id": "historia_global_y_conectada",
+      "tema": "Enfoques y ciencias auxiliares",
+      "titulo": "Historia global y conectada",
+      "alias": [
+        "historia",
+        "global",
+        "conectada",
+        "mestizaje cultural",
+        "intercambio transcontinental"
+      ],
+      "preguntas": [
+        "¿Cómo se hace historia universal siguiendo un solo objeto?"
+      ],
+      "respuesta": "Se reconstruyen los lugares y las personas que conectan su producción, transporte y consumo. Una moneda de plata puede enlazar una mina andina, un puerto americano y un comerciante asiático.",
+      "detalle": "También se siguen cultivos, pandemias, técnicas y traducciones. Investigar intercambios y mestizajes culturales exige preguntar quién pudo elegir, quién actuó bajo coerción y qué prácticas locales persistieron después del contacto.",
+      "fecha": "Método transversal",
+      "region": "Entre regiones y continentes"
+    },
+    {
+      "id": "historia_oral_y_memoria",
+      "tema": "Enfoques y ciencias auxiliares",
+      "titulo": "Historia oral y memoria",
+      "alias": [
+        "historia",
+        "oral",
+        "memoria"
+      ],
+      "preguntas": [
+        "¿Por qué entrevistar a dos personas que recuerdan un hecho de manera distinta?"
+      ],
+      "respuesta": "Los relatos orales conservan experiencias, lenguas y perspectivas que pueden faltar en documentos oficiales. Las diferencias ayudan a identificar qué vivió cada persona y cómo cambió el recuerdo.",
+      "detalle": "Se registra cuándo se realizó la entrevista y con qué consentimiento puede conservarse o difundirse. Comparar testimonios con imágenes, objetos y otros registros permite distinguir cronología, percepción y significado personal.",
+      "fecha": "Método transversal",
+      "region": "Todas las regiones"
+    },
+    {
+      "id": "historia_politica_militar_y_diplomatica",
+      "tema": "Enfoques y ciencias auxiliares",
+      "titulo": "Historia política, militar y diplomática",
+      "alias": [
+        "historia",
+        "politica",
+        "militar",
+        "diplomatica"
+      ],
+      "preguntas": [
+        "¿Cómo se explica una guerra además de enumerar batallas?"
+      ],
+      "respuesta": "Se estudian quién podía decidir, cómo se financiaban los Estados, qué alianzas existían, qué alternativas se discutieron y qué consecuencias hubo para combatientes y civiles.",
+      "detalle": "Una carta diplomática permite reconstruir lo que se comunicó formalmente. Un presupuesto o una petición de familias desplazadas muestra otras dimensiones. Victoria militar y estabilidad política posterior son preguntas diferentes.",
+      "fecha": "Método transversal",
+      "region": "Todas las regiones"
+    },
+    {
+      "id": "numismatica",
+      "tema": "Enfoques y ciencias auxiliares",
+      "titulo": "Numismática",
+      "alias": [
+        "numismatica"
+      ],
+      "preguntas": [
+        "¿Qué puede contar una moneda sobre un gobierno o una ruta comercial?"
+      ],
+      "respuesta": "La numismática analiza inscripciones, imágenes, peso, metal, acuñación y contexto de hallazgo. Una moneda puede indicar qué autoridad emitía dinero o qué símbolos eligió para legitimarse.",
+      "detalle": "La fecha de acuñación fija un límite temprano para su depósito: pudo circular durante décadas antes de perderse. Una moneda extranjera hallada en un puerto sugiere contacto, aunque pudo llegar por varios intermediarios.",
+      "fecha": "Método transversal",
+      "region": "Sociedades que utilizaron moneda"
+    },
+    {
+      "id": "paleontologia_y_paleoantropologia",
+      "tema": "Enfoques y ciencias auxiliares",
+      "titulo": "Paleontología y paleoantropología",
+      "alias": [
+        "paleontologia",
+        "paleoantropologia"
+      ],
+      "preguntas": [
+        "¿Qué diferencia hay entre estudiar un fósil y estudiar una ciudad antigua?"
+      ],
+      "respuesta": "La paleontología investiga la vida pasada mediante fósiles. La paleoantropología estudia la evolución humana y combina evidencia biológica y arqueológica. La arqueología se centra en las sociedades a través de sus restos materiales.",
+      "detalle": "Un diente fósil puede informar sobre anatomía y dieta; los útiles y hogares del mismo contexto permiten preguntar por actividades. Para relacionarlos hay que comprobar que los restos realmente pertenecen al mismo episodio.",
+      "fecha": "Estudio del pasado profundo",
+      "region": "Todas las regiones"
+    },
+    {
+      "id": "periodizacion_y_lectura_de_fechas",
+      "tema": "Enfoques y ciencias auxiliares",
+      "titulo": "Periodización y lectura de fechas",
+      "alias": [
+        "periodizacion",
+        "lectura",
+        "fechas"
+      ],
+      "preguntas": [
+        "¿Por qué decimos 3300 a. C., 476, 1453 o 1789 si la historia nunca se detuvo?"
+      ],
+      "respuesta": "Son referencias para organizar preguntas. Hacia 3300 a. C. remite a escrituras tempranas en ciertas regiones; 476 a un cambio político en Occidente; 1453 y 1492 a transiciones distintas y 1789 al comienzo de la Revolución francesa.",
+      "detalle": "Antes de nuestra era los números disminuyen al avanzar el tiempo. En la convención histórica usual se pasa de 1 a. C. a 1 d. C. sin año cero. Dos sociedades que vivieron al mismo tiempo pueden requerir periodizaciones locales diferentes.",
+      "fecha": "Herramienta para todas las etapas",
+      "region": "Comparación mundial"
+    },
+    {
+      "id": "historia_01_110",
+      "tema": "Hititas",
+      "titulo": "Hititas",
+      "alias": [
+        "hititas",
+        "anatolia",
+        "hattusa"
+      ],
+      "preguntas": [
+        "¿Dónde vivieron los hititas?"
+      ],
+      "respuesta": "Su reino se desarrolló en Anatolia, en la actual Turquía. Su capital fue Hattusa. Allí se conservaron archivos de tablillas con acuerdos, leyes y relatos.",
+      "detalle": "",
+      "pagina_pdf": 401,
+      "pagina_libro": 401
+    },
+    {
+      "id": "historia_01_105",
+      "tema": "Mesopotamia",
+      "titulo": "Adivinación en Mesopotamia",
+      "alias": [
+        "astrología",
+        "augurios"
+      ],
+      "preguntas": [
+        "¿Por qué los babilonios observaban los planetas?"
+      ],
+      "respuesta": "Registraban sus movimientos y también creían que anunciaban acontecimientos. Sus observaciones ayudaron a la astronomía, aunque los astros no permiten predecir el destino personal.",
+      "detalle": "",
+      "pagina_pdf": 373,
+      "pagina_libro": 373
+    },
+    {
+      "id": "historia_01_094",
+      "tema": "Mesopotamia",
+      "titulo": "Arqueología de Mesopotamia",
+      "alias": [
+        "tell",
+        "excavaciones"
+      ],
+      "preguntas": [
+        "¿Por qué muchas ciudades antiguas parecen colinas?"
+      ],
+      "respuesta": "Las casas de ladrillo de barro se deterioraban. Al construir sobre restos anteriores se acumulaban capas hasta formar montículos que los arqueólogos llaman tells.",
+      "detalle": "",
+      "pagina_pdf": 326,
+      "pagina_libro": 326
+    },
+    {
+      "id": "historia_01_089",
+      "tema": "Mesopotamia",
+      "titulo": "Asirios",
+      "alias": [
+        "asiria",
+        "asirios"
+      ],
+      "preguntas": [
+        "¿Quiénes fueron los asirios?"
+      ],
+      "respuesta": "Fueron un pueblo del norte de Mesopotamia que formó un gran imperio. Sus ciudades tuvieron palacios, canales y colecciones de textos.",
+      "detalle": "",
+      "pagina_pdf": 309,
+      "pagina_libro": 309
+    },
+    {
+      "id": "historia_01_092",
+      "tema": "Mesopotamia",
+      "titulo": "Babilonia",
+      "alias": [
+        "babilonia",
+        "nabucodonosor",
+        "puerta de ishtar"
+      ],
+      "preguntas": [
+        "¿Por qué fue famosa Babilonia?"
+      ],
+      "respuesta": "Fue una gran ciudad junto al Éufrates. Bajo Nabucodonosor II se levantaron edificios monumentales y la famosa puerta de Ishtar, decorada con ladrillos de colores.",
+      "detalle": "",
+      "pagina_pdf": 321,
+      "pagina_libro": 321
+    },
+    {
+      "id": "historia_01_090",
+      "tema": "Mesopotamia",
+      "titulo": "Biblioteca de Asurbanipal",
+      "alias": [
+        "biblioteca",
+        "asurbanipal"
+      ],
+      "preguntas": [
+        "¿Cómo era una biblioteca sin libros de papel?"
+      ],
+      "respuesta": "En Nínive, el rey Asurbanipal reunió miles de tablillas de arcilla. Contenían relatos, listas de palabras, observaciones del cielo y otros conocimientos.",
+      "detalle": "",
+      "pagina_pdf": 315,
+      "pagina_libro": 315
+    },
+    {
+      "id": "historia_01_093",
+      "tema": "Mesopotamia",
+      "titulo": "Caída de Babilonia",
+      "alias": [
+        "539",
+        "conquista de babilonia"
+      ],
+      "preguntas": [
+        "¿Quién conquistó Babilonia en 539 a. C.?"
+      ],
+      "respuesta": "Ciro el Grande incorporó la ciudad al Imperio persa. Babilonia siguió siendo un centro importante de población y cultura.",
+      "detalle": "",
+      "pagina_pdf": 322,
+      "pagina_libro": 322
+    },
+    {
+      "id": "historia_01_108",
+      "tema": "Mesopotamia",
+      "titulo": "Calendario de Mesopotamia",
+      "alias": [
+        "calendario lunar"
+      ],
+      "preguntas": [
+        "¿Cómo contaban los meses en Babilonia?"
+      ],
+      "respuesta": "Observaban las fases de la Luna. Como doce meses lunares duran menos que un año solar, algunos años añadían otro mes para mantener el calendario de acuerdo con las estaciones.",
+      "detalle": "",
+      "pagina_pdf": 396,
+      "pagina_libro": 396
+    },
+    {
+      "id": "historia_01_088",
+      "tema": "Mesopotamia",
+      "titulo": "Cartas en arcilla",
+      "alias": [
+        "correo",
+        "cartas"
+      ],
+      "preguntas": [
+        "¿Enviaban cartas en Mesopotamia?"
+      ],
+      "respuesta": "Sí. Se conservan mensajes familiares y comerciales escritos en pequeñas tablillas. Algunas viajaban dentro de una cubierta de arcilla que funcionaba como sobre.",
+      "detalle": "",
+      "pagina_pdf": 308,
+      "pagina_libro": 308
+    },
+    {
+      "id": "historia_01_083",
+      "tema": "Mesopotamia",
+      "titulo": "Ciudad-Estado de Ur",
+      "alias": [
+        "ur",
+        "ciudad estado"
+      ],
+      "preguntas": [
+        "¿Qué era una ciudad-Estado?"
+      ],
+      "respuesta": "Era una ciudad con gobierno propio que también controlaba campos y aldeas cercanas. Ur fue una importante ciudad de este tipo en Mesopotamia.",
+      "detalle": "",
+      "pagina_pdf": 290,
+      "pagina_libro": 290
+    },
+    {
+      "id": "historia_01_086",
+      "tema": "Mesopotamia",
+      "titulo": "Código de Hammurabi",
+      "alias": [
+        "hamurabi",
+        "hammurabi",
+        "leyes de babilonia"
+      ],
+      "preguntas": [
+        "¿Qué era el código de Hammurabi?"
+      ],
+      "respuesta": "Era una colección de normas y decisiones del rey de Babilonia sobre asuntos como el comercio, las familias y el trabajo. Se grabó en una gran piedra. Ya existían leyes escritas anteriores.",
+      "detalle": "",
+      "pagina_pdf": 298,
+      "pagina_libro": 298
+    },
+    {
+      "id": "historia_01_099",
+      "tema": "Mesopotamia",
+      "titulo": "Comercio mesopotámico",
+      "alias": [
+        "comercio",
+        "trueque"
+      ],
+      "preguntas": [
+        "¿Por qué comerciaban las ciudades de Mesopotamia?"
+      ],
+      "respuesta": "En las llanuras escaseaban materiales como madera, piedra y ciertos metales. Los comerciantes los traían de otras regiones a cambio de productos como tejidos.",
+      "detalle": "",
+      "pagina_pdf": 350,
+      "pagina_libro": 350
+    },
+    {
+      "id": "historia_01_106",
+      "tema": "Mesopotamia",
+      "titulo": "Creencias mesopotámicas sobre la muerte",
+      "alias": [
+        "inframundo"
+      ],
+      "preguntas": [
+        "¿Cómo imaginaban los mesopotámicos el más allá?"
+      ],
+      "respuesta": "Algunos relatos describían un mundo subterráneo al que iban los muertos. Las familias podían recordar a sus antepasados mediante ofrendas.",
+      "detalle": "",
+      "pagina_pdf": 384,
+      "pagina_libro": 384
+    },
+    {
+      "id": "historia_01_109",
+      "tema": "Mesopotamia",
+      "titulo": "Eclipses en Babilonia",
+      "alias": [
+        "astronomía babilónica",
+        "eclipses"
+      ],
+      "preguntas": [
+        "¿Cómo podían anticipar algunos eclipses?"
+      ],
+      "respuesta": "Anotaron observaciones del cielo durante generaciones. Al comparar las fechas descubrieron repeticiones que les ayudaron a estimar cuándo podía ocurrir otro eclipse.",
+      "detalle": "",
+      "pagina_pdf": 398,
+      "pagina_libro": 398
+    },
+    {
+      "id": "historia_01_102",
+      "tema": "Mesopotamia",
+      "titulo": "Epopeya de Gilgamesh",
+      "alias": [
+        "gilgamesh",
+        "enkidu",
+        "epopeya"
+      ],
+      "preguntas": [
+        "¿Quién era Gilgamesh?"
+      ],
+      "respuesta": "Es el protagonista de un antiguo poema de Mesopotamia. El relato cuenta su amistad con Enkidu y su búsqueda de una forma de vencer la muerte.",
+      "detalle": "",
+      "pagina_pdf": 362,
+      "pagina_libro": 362
+    },
+    {
+      "id": "historia_01_101",
+      "tema": "Mesopotamia",
+      "titulo": "Esclavitud en la Antigüedad",
+      "alias": [
+        "esclavitud",
+        "esclavos"
+      ],
+      "preguntas": [
+        "¿Qué significaba estar esclavizado?"
+      ],
+      "respuesta": "Una persona esclavizada era privada de su libertad y obligada a servir a otras. En Mesopotamia se podía perder la libertad por guerras o deudas. Fue una forma de injusticia.",
+      "detalle": "",
+      "pagina_pdf": 354,
+      "pagina_libro": 354
+    },
+    {
+      "id": "historia_01_095",
+      "tema": "Mesopotamia",
+      "titulo": "Escritura cuneiforme",
+      "alias": [
+        "cuneiforme",
+        "tablillas",
+        "origen de la escritura"
+      ],
+      "preguntas": [
+        "¿Cómo escribían los sumerios?"
+      ],
+      "respuesta": "Presionaban una punta de caña sobre arcilla húmeda. Las marcas parecían pequeñas cuñas, de ahí el nombre cuneiforme. Otros pueblos adoptaron esta escritura para sus lenguas.",
+      "detalle": "",
+      "pagina_pdf": 335,
+      "pagina_libro": 335
+    },
+    {
+      "id": "historia_01_097",
+      "tema": "Mesopotamia",
+      "titulo": "Fuentes históricas",
+      "alias": [
+        "fuentes",
+        "pruebas históricas"
+      ],
+      "preguntas": [
+        "¿Cómo sabemos si un relato antiguo es cierto?"
+      ],
+      "respuesta": "Los historiadores comparan textos, restos materiales y testimonios de distintos lugares. Un rey podía exagerar sus éxitos, por eso importa saber quién contó la historia.",
+      "detalle": "",
+      "pagina_pdf": 344,
+      "pagina_libro": 344
+    },
+    {
+      "id": "historia_01_096",
+      "tema": "Mesopotamia",
+      "titulo": "Inscripción de Behistún",
+      "alias": [
+        "behistun",
+        "desciframiento"
+      ],
+      "preguntas": [
+        "¿Cómo se pudo leer la escritura cuneiforme?"
+      ],
+      "respuesta": "Una pista importante fue una inscripción del rey Darío en tres lenguas en Behistún. Comparar los textos y reconocer nombres ayudó a descifrar los signos.",
+      "detalle": "",
+      "pagina_pdf": 342,
+      "pagina_libro": 342
+    },
+    {
+      "id": "historia_01_104",
+      "tema": "Mesopotamia",
+      "titulo": "Ishtar",
+      "alias": [
+        "inanna",
+        "ishtar"
+      ],
+      "preguntas": [
+        "¿Quién era Ishtar?"
+      ],
+      "respuesta": "Era una diosa mesopotámica asociada al amor y a la guerra. Se la relacionaba con el planeta Venus y con la diosa sumeria Inanna.",
+      "detalle": "",
+      "pagina_pdf": 370,
+      "pagina_libro": 370
+    },
+    {
+      "id": "historia_01_087",
+      "tema": "Mesopotamia",
+      "titulo": "Ley del talión",
+      "alias": [
+        "talión",
+        "ojo por ojo"
+      ],
+      "preguntas": [
+        "¿Qué significa ojo por ojo?"
+      ],
+      "respuesta": "Es una expresión de una antigua idea de justicia que relacionaba la pena con el daño causado. En Babilonia el trato también dependía de la posición social.",
+      "detalle": "",
+      "pagina_pdf": 303,
+      "pagina_libro": 303
+    },
+    {
+      "id": "historia_01_103",
+      "tema": "Mesopotamia",
+      "titulo": "Marduk",
+      "alias": [
+        "marduk",
+        "dioses babilónicos"
+      ],
+      "preguntas": [
+        "¿Quién era Marduk?"
+      ],
+      "respuesta": "Era el dios protector de Babilonia. En uno de los relatos de creación babilónicos, Marduk organiza el mundo. El mito expresa las creencias de esa comunidad.",
+      "detalle": "",
+      "pagina_pdf": 369,
+      "pagina_libro": 369
+    },
+    {
+      "id": "historia_01_080",
+      "tema": "Mesopotamia",
+      "titulo": "Mesopotamia",
+      "alias": [
+        "mesopotamia",
+        "tigris",
+        "éufrates"
+      ],
+      "preguntas": [
+        "¿Qué significa Mesopotamia y dónde estaba?"
+      ],
+      "respuesta": "Significa tierra entre ríos. Estaba entre el Tigris y el Éufrates y sus alrededores, principalmente en el actual Irak. Allí crecieron algunas de las primeras ciudades.",
+      "detalle": "",
+      "pagina_pdf": 278,
+      "pagina_libro": 278
+    },
+    {
+      "id": "historia_01_100",
+      "tema": "Mesopotamia",
+      "titulo": "Mujeres en Babilonia",
+      "alias": [
+        "mujeres"
+      ],
+      "preguntas": [
+        "¿Qué trabajos hacían las mujeres en Babilonia?"
+      ],
+      "respuesta": "Participaban en la producción de tejidos, el comercio y la vida religiosa. Algunas administraban bienes. Sus oportunidades variaban según su familia y su situación social.",
+      "detalle": "",
+      "pagina_pdf": 353,
+      "pagina_libro": 353
+    },
+    {
+      "id": "historia_01_091",
+      "tema": "Mesopotamia",
+      "titulo": "Nínive",
+      "alias": [
+        "nínive"
+      ],
+      "preguntas": [
+        "¿Qué pasó con la ciudad de Nínive?"
+      ],
+      "respuesta": "Fue una gran capital asiria. En 612 a. C. cayó ante una alianza que incluía a medos y babilonios. Sus ruinas conservaron muchas tablillas.",
+      "detalle": "",
+      "pagina_pdf": 317,
+      "pagina_libro": 317
+    },
+    {
+      "id": "historia_01_107",
+      "tema": "Mesopotamia",
+      "titulo": "Relatos del diluvio",
+      "alias": [
+        "diluvio",
+        "noé",
+        "arca"
+      ],
+      "preguntas": [
+        "¿Por qué hay historias antiguas sobre grandes inundaciones?"
+      ],
+      "respuesta": "Las crecidas podían afectar a comunidades enteras. Textos mesopotámicos y bíblicos cuentan relatos de un gran diluvio. Sus semejanzas permiten estudiar cómo viajaban las historias entre pueblos.",
+      "detalle": "",
+      "pagina_pdf": 390,
+      "pagina_libro": 390
+    },
+    {
+      "id": "historia_01_098",
+      "tema": "Mesopotamia",
+      "titulo": "Riego en Mesopotamia",
+      "alias": [
+        "riego",
+        "canales"
+      ],
+      "preguntas": [
+        "¿Cómo cultivaban en tierras secas?"
+      ],
+      "respuesta": "Las comunidades construían y mantenían canales para llevar agua de los ríos a los campos. Así podían cultivar cereales como la cebada.",
+      "detalle": "",
+      "pagina_pdf": 348,
+      "pagina_libro": 348
+    },
+    {
+      "id": "historia_01_082",
+      "tema": "Mesopotamia",
+      "titulo": "Sargón de Acad",
+      "alias": [
+        "akkad",
+        "acadios",
+        "sargón"
+      ],
+      "preguntas": [
+        "¿Quién fue Sargón?"
+      ],
+      "respuesta": "Fue un gobernante que reunió bajo su autoridad varias ciudades de Mesopotamia y extendió el poder de Acad. Su imperio fue uno de los más antiguos conocidos.",
+      "detalle": "",
+      "pagina_pdf": 283,
+      "pagina_libro": 283
+    },
+    {
+      "id": "historia_01_081",
+      "tema": "Mesopotamia",
+      "titulo": "Sumerios",
+      "alias": [
+        "sumeria",
+        "sumerios",
+        "uruk"
+      ],
+      "preguntas": [
+        "¿Quiénes fueron los sumerios?"
+      ],
+      "respuesta": "Vivieron en el sur de Mesopotamia. Fundaron grandes ciudades como Uruk y desarrollaron una de las primeras formas de escritura.",
+      "detalle": "",
+      "pagina_pdf": 281,
+      "pagina_libro": 281
+    },
+    {
+      "id": "historia_01_085",
+      "tema": "Mesopotamia",
+      "titulo": "Tumbas reales de Ur",
+      "alias": [
+        "woolley",
+        "liras"
+      ],
+      "preguntas": [
+        "¿Qué descubrieron en las tumbas de Ur?"
+      ],
+      "respuesta": "El equipo de Leonard Woolley encontró joyas, instrumentos musicales y otros objetos. Las liras decoradas muestran que la música tenía un lugar importante en la ciudad.",
+      "detalle": "",
+      "pagina_pdf": 293,
+      "pagina_libro": 293
+    },
+    {
+      "id": "historia_01_084",
+      "tema": "Mesopotamia",
+      "titulo": "Zigurat de Ur",
+      "alias": [
+        "zigurat",
+        "ziggurat"
+      ],
+      "preguntas": [
+        "¿Qué era un zigurat?"
+      ],
+      "respuesta": "Era una gran construcción escalonada vinculada a un templo. En Ur se levantó uno dedicado al dios de la Luna. Tenía una función religiosa distinta de las pirámides funerarias egipcias.",
+      "detalle": "",
+      "pagina_pdf": 291,
+      "pagina_libro": 291
+    },
+    {
+      "id": "historia_01_127",
+      "tema": "Persia",
+      "titulo": "Cambises II",
+      "alias": [
+        "cambises"
+      ],
+      "preguntas": [
+        "¿Qué rey persa conquistó Egipto?"
+      ],
+      "respuesta": "Cambises II, hijo de Ciro, conquistó Egipto en 525 a. C. El territorio pasó a formar parte del Imperio persa.",
+      "detalle": "",
+      "pagina_pdf": 452,
+      "pagina_libro": 452
+    },
+    {
+      "id": "historia_01_126",
+      "tema": "Persia",
+      "titulo": "Ciro el Grande",
+      "alias": [
+        "ciro",
+        "imperio persa",
+        "aqueménidas"
+      ],
+      "preguntas": [
+        "¿Quién fundó el gran Imperio persa?"
+      ],
+      "respuesta": "Ciro II, llamado el Grande, extendió el poder de la dinastía aqueménida en el siglo VI a. C. Incorporó territorios como Media, Lidia y Babilonia.",
+      "detalle": "",
+      "pagina_pdf": 450,
+      "pagina_libro": 450
+    },
+    {
+      "id": "historia_01_128",
+      "tema": "Persia",
+      "titulo": "Darío I",
+      "alias": [
+        "darío",
+        "camino real"
+      ],
+      "preguntas": [
+        "¿Cómo organizó Darío el Imperio persa?"
+      ],
+      "respuesta": "Organizó provincias, tributos y comunicaciones para gobernar territorios muy distantes. Los caminos y mensajeros permitían transmitir noticias al rey.",
+      "detalle": "",
+      "pagina_pdf": 453,
+      "pagina_libro": 453
+    },
+    {
+      "id": "historia_01_130",
+      "tema": "Persia",
+      "titulo": "Jerjes",
+      "alias": [
+        "jerjes"
+      ],
+      "preguntas": [
+        "¿Quién sucedió a Darío I?"
+      ],
+      "respuesta": "Su hijo Jerjes I gobernó el Imperio persa. Es conocido por sus campañas en Grecia y por las grandes construcciones que continuó en Persépolis.",
+      "detalle": "",
+      "pagina_pdf": 459,
+      "pagina_libro": 459
+    },
+    {
+      "id": "historia_01_125",
+      "tema": "Persia",
+      "titulo": "Medos y persas",
+      "alias": [
+        "medos",
+        "persas"
+      ],
+      "preguntas": [
+        "¿Qué relación tenían los medos y los persas?"
+      ],
+      "respuesta": "Eran pueblos de la meseta irania con lenguas emparentadas. Ciro reunió sus territorios bajo el poder persa y muchos medos participaron en el nuevo imperio.",
+      "detalle": "",
+      "pagina_pdf": 449,
+      "pagina_libro": 449
+    },
+    {
+      "id": "historia_01_124",
+      "tema": "Persia",
+      "titulo": "Meseta de Irán",
+      "alias": [
+        "persia",
+        "irán"
+      ],
+      "preguntas": [
+        "¿Dónde se desarrolló la antigua Persia?"
+      ],
+      "respuesta": "Su región de origen estaba en el suroeste del actual Irán. Desde allí los gobernantes persas llegaron a controlar territorios de Asia, África y Europa.",
+      "detalle": "",
+      "pagina_pdf": 446,
+      "pagina_libro": 446
+    },
+    {
+      "id": "historia_01_132",
+      "tema": "Persia",
+      "titulo": "Persépolis",
+      "alias": [
+        "persépolis",
+        "arte persa"
+      ],
+      "preguntas": [
+        "¿Cómo eran los palacios persas?"
+      ],
+      "respuesta": "En Persépolis había grandes salas con columnas y escaleras decoradas. Sus relieves muestran delegaciones de distintos pueblos que llevan presentes al rey.",
+      "detalle": "",
+      "pagina_pdf": 465,
+      "pagina_libro": 465
+    },
+    {
+      "id": "historia_01_129",
+      "tema": "Persia",
+      "titulo": "Satrapías",
+      "alias": [
+        "sátrapa",
+        "satrapía"
+      ],
+      "preguntas": [
+        "¿Qué era un sátrapa?"
+      ],
+      "respuesta": "Era un gobernador de una provincia persa llamada satrapía. Administraba el territorio en nombre del rey y supervisaba obligaciones como el pago de tributos.",
+      "detalle": "",
+      "pagina_pdf": 455,
+      "pagina_libro": 455
+    },
+    {
+      "id": "historia_01_131",
+      "tema": "Persia",
+      "titulo": "Zaratustra",
+      "alias": [
+        "zoroastro",
+        "zoroastrismo",
+        "ahura mazda"
+      ],
+      "preguntas": [
+        "¿Qué enseñaba Zaratustra?"
+      ],
+      "respuesta": "La tradición zoroástrica destaca la responsabilidad de elegir el bien mediante buenos pensamientos, palabras y acciones. Ahura Mazda ocupa un lugar central en esta religión.",
+      "detalle": "",
+      "pagina_pdf": 460,
+      "pagina_libro": 460
+    },
+    {
+      "id": "historia_01_005",
+      "tema": "Prehistoria",
+      "titulo": "Adaptación humana",
+      "alias": [
+        "fuego",
+        "supervivencia"
+      ],
+      "preguntas": [
+        "¿Cómo sobrevivían los primeros humanos?"
+      ],
+      "respuesta": "Compartían alimentos, aprendían unos de otros y buscaban refugio. El uso del fuego también les permitió calentarse y cocinar.",
+      "detalle": "",
+      "pagina_pdf": 22,
+      "pagina_libro": 22
+    },
+    {
+      "id": "aldeas_ganaderia_y_sedentarismo",
+      "tema": "Prehistoria",
+      "titulo": "Aldeas, ganadería y sedentarismo",
+      "alias": [
+        "aldeas",
+        "ganaderia",
+        "sedentarismo"
+      ],
+      "preguntas": [
+        "¿Por qué algunas familias empezaron a vivir todo el año en el mismo lugar?"
+      ],
+      "respuesta": "El acceso estable a agua y alimento hizo posible permanecer más tiempo en ciertos lugares. Cultivar, criar animales, guardar grano y construir casas favoreció nuevas formas de organizar el trabajo.",
+      "detalle": "Hubo asentamientos relativamente estables antes de la agricultura y pastores que siguieron desplazándose después de domesticar animales. Restos de viviendas, corrales y silos permiten investigar quién cuidaba los recursos y cómo se repartían los riesgos de una mala cosecha.",
+      "fecha": "Transiciones regionales desde fines del Pleistoceno",
+      "region": "Varias regiones"
+    },
+    {
+      "id": "historia_01_015",
+      "tema": "Prehistoria",
+      "titulo": "Arte levantino",
+      "alias": [
+        "arte levantino"
+      ],
+      "preguntas": [
+        "¿Qué cuentan las pinturas del este de España?"
+      ],
+      "respuesta": "Muchas muestran figuras humanas en movimiento, animales y escenas de grupo. Permiten imaginar actividades de comunidades antiguas.",
+      "detalle": "",
+      "pagina_pdf": 53,
+      "pagina_libro": 53
+    },
+    {
+      "id": "historia_01_014",
+      "tema": "Prehistoria",
+      "titulo": "Arte rupestre",
+      "alias": [
+        "pinturas rupestres",
+        "altamira",
+        "arte prehistórico"
+      ],
+      "preguntas": [
+        "¿Por qué pintaban en las cuevas?"
+      ],
+      "respuesta": "Representaban animales, manos y signos con pigmentos naturales. Pudieron contar historias o participar en rituales, pero desconocemos el significado exacto de muchas pinturas.",
+      "detalle": "",
+      "pagina_pdf": 50,
+      "pagina_libro": 50
+    },
+    {
+      "id": "historia_01_016",
+      "tema": "Prehistoria",
+      "titulo": "Arte rupestre africano",
+      "alias": [
+        "sahara"
+      ],
+      "preguntas": [
+        "¿Por qué hay dibujos de animales en el desierto?"
+      ],
+      "respuesta": "Algunas pinturas del Sahara muestran animales que necesitaban más agua. Junto con otras pistas indican que ciertas zonas fueron mucho más verdes.",
+      "detalle": "",
+      "pagina_pdf": 58,
+      "pagina_libro": 58
+    },
+    {
+      "id": "arte_rupestre_y_memoria",
+      "tema": "Prehistoria",
+      "titulo": "Arte rupestre y memoria",
+      "alias": [
+        "arte",
+        "rupestre",
+        "memoria"
+      ],
+      "preguntas": [
+        "¿Podemos saber qué significaba un dibujo hecho en una cueva?"
+      ],
+      "respuesta": "Podemos reconocer animales, manos o signos y estudiar cómo se hicieron. Su significado exacto suele ser más difícil de establecer.",
+      "detalle": "La ubicación de una pintura, el pigmento empleado y las figuras superpuestas ayudan a reconstruir episodios distintos. Una imagen en una zona profunda y otra junto a un abrigo habitado pudieron tener usos diferentes. Hay tradiciones de arte rupestre en numerosos continentes.",
+      "fecha": "Paleolítico y épocas posteriores",
+      "region": "Diversas regiones"
+    },
+    {
+      "id": "historia_01_010",
+      "tema": "Prehistoria",
+      "titulo": "Cazadores y recolectores",
+      "alias": [
+        "alimentación",
+        "recolección"
+      ],
+      "preguntas": [
+        "¿Qué comían en la prehistoria?"
+      ],
+      "respuesta": "Según el lugar y la estación, recogían frutos, semillas y raíces, pescaban o cazaban. Conocer bien el paisaje era fundamental para alimentarse.",
+      "detalle": "",
+      "pagina_pdf": 36,
+      "pagina_libro": 36
+    },
+    {
+      "id": "cobre_bronce_y_hierro",
+      "tema": "Prehistoria",
+      "titulo": "Cobre, bronce y hierro",
+      "alias": [
+        "cobre",
+        "bronce",
+        "hierro",
+        "edad de los metales",
+        "metalurgia"
+      ],
+      "preguntas": [
+        "¿Todos los pueblos pasaron por las mismas edades de los metales?"
+      ],
+      "respuesta": "Las etiquetas cobre, bronce y hierro describen secuencias útiles para ciertas regiones. El acceso a minerales, combustibles y redes de intercambio produjo historias diferentes.",
+      "detalle": "El bronce suele combinar cobre y estaño. Si un taller carecía de una de esas materias, necesitaba intercambios a distancia. En los Andes la metalurgia siguió trayectorias propias. La llegada de un metal tampoco hizo desaparecer inmediatamente la piedra, la madera o el hueso.",
+      "fecha": "Cronologías locales; varios milenios antes de nuestra era y después",
+      "region": "Eurasia, África y América"
+    },
+    {
+      "id": "historia_01_012",
+      "tema": "Prehistoria",
+      "titulo": "Cuevas de la península ibérica",
+      "alias": [
+        "cavernas",
+        "refugios"
+      ],
+      "preguntas": [
+        "¿Vivían todos en cuevas?"
+      ],
+      "respuesta": "También hubo campamentos al aire libre. Las cuevas a menudo conservaron mejor los restos, por eso sabemos mucho de algunas de ellas.",
+      "detalle": "",
+      "pagina_pdf": 46,
+      "pagina_libro": 46
+    },
+    {
+      "id": "historia_01_002",
+      "tema": "Prehistoria",
+      "titulo": "Eras geológicas",
+      "alias": [
+        "fósiles",
+        "eras"
+      ],
+      "preguntas": [
+        "¿Cómo se divide la historia de la Tierra?"
+      ],
+      "respuesta": "Los científicos distinguen grandes etapas por los cambios que observan en las rocas y los fósiles. Los humanos aparecimos muy tarde en esa larga historia.",
+      "detalle": "",
+      "pagina_pdf": 13,
+      "pagina_libro": 13
+    },
+    {
+      "id": "historia_01_003",
+      "tema": "Prehistoria",
+      "titulo": "Evolución humana",
+      "alias": [
+        "origen del hombre",
+        "antepasados"
+      ],
+      "preguntas": [
+        "¿Venimos de los monos actuales?"
+      ],
+      "respuesta": "Los humanos y los demás primates compartimos antepasados. Nuestro árbol familiar tiene muchas ramas y algunas especies humanas convivieron.",
+      "detalle": "",
+      "pagina_pdf": 15,
+      "pagina_libro": 15
+    },
+    {
+      "id": "historia_01_004",
+      "tema": "Prehistoria",
+      "titulo": "Glaciaciones",
+      "alias": [
+        "hielo",
+        "cuaternario"
+      ],
+      "preguntas": [
+        "¿Qué fue la edad de hielo?"
+      ],
+      "respuesta": "Hubo épocas muy frías en las que grandes capas de hielo cubrieron parte de los continentes. Los animales y las personas tuvieron que adaptarse a cambios en el clima.",
+      "detalle": "",
+      "pagina_pdf": 18,
+      "pagina_libro": 18
+    },
+    {
+      "id": "historia_01_007",
+      "tema": "Prehistoria",
+      "titulo": "Homo erectus",
+      "alias": [
+        "migraciones humanas"
+      ],
+      "preguntas": [
+        "¿Qué humanos antiguos salieron de África?"
+      ],
+      "respuesta": "Homo erectus fue una de las especies humanas que se extendieron desde África hacia Asia. Lo sabemos por fósiles y restos arqueológicos.",
+      "detalle": "",
+      "pagina_pdf": 26,
+      "pagina_libro": 26
+    },
+    {
+      "id": "historia_01_013",
+      "tema": "Prehistoria",
+      "titulo": "Homo sapiens",
+      "alias": [
+        "humanos modernos"
+      ],
+      "preguntas": [
+        "¿Cómo se llama nuestra especie?"
+      ],
+      "respuesta": "Todos los seres humanos actuales pertenecemos a Homo sapiens. Nuestra especie surgió en África y se extendió por el mundo.",
+      "detalle": "",
+      "pagina_pdf": 49,
+      "pagina_libro": 49
+    },
+    {
+      "id": "homo_sapiens_y_poblamiento_del_planeta",
+      "tema": "Prehistoria",
+      "titulo": "Homo sapiens y poblamiento del planeta",
+      "alias": [
+        "homo",
+        "sapiens",
+        "poblamiento",
+        "planeta"
+      ],
+      "preguntas": [
+        "¿Desde dónde se expandió nuestra especie?"
+      ],
+      "respuesta": "Homo sapiens surgió en África. A lo largo de muchas generaciones, distintas poblaciones se desplazaron y se adaptaron a costas, montañas y climas fríos.",
+      "detalle": "Los fósiles, los útiles y el ADN antiguo cuentan partes de ese recorrido. En Eurasia hubo encuentros y descendencia con otros grupos humanos, incluidos neandertales. En América se investigan distintas rutas y fechas de llegada; un hallazgo temprano fija una presencia mínima, no necesariamente la primera.",
+      "fecha": "Desde hace unos 300 000 años",
+      "region": "África y otros continentes"
+    },
+    {
+      "id": "navegacion_y_poblamiento_de_oceania",
+      "tema": "Prehistoria",
+      "titulo": "Navegación y poblamiento de Oceanía",
+      "alias": [
+        "navegacion",
+        "poblamiento",
+        "oceania"
+      ],
+      "preguntas": [
+        "¿Cómo llegaron personas a las islas del Pacífico antes de los mapas modernos?"
+      ],
+      "respuesta": "Hubo desplazamientos en épocas muy distintas. Alcanzar la antigua masa terrestre que reunía Australia y Nueva Guinea exigió atravesar tramos de mar. Mucho después, navegantes poblaron islas cada vez más lejanas de Oceanía remota.",
+      "detalle": "Cerámicas de la tradición lapita permiten rastrear parte de esa expansión posterior. Las lenguas emparentadas y la arqueología se complementan con tradiciones de navegación que observan olas, estrellas y vientos. No es correcto atribuir todos esos viajes a una misma población o fecha.",
+      "fecha": "Desde el Pleistoceno; expansión por Oceanía remota en milenios posteriores",
+      "region": "Australia, Nueva Guinea e islas del Pacífico"
+    },
+    {
+      "id": "historia_01_008",
+      "tema": "Prehistoria",
+      "titulo": "Neandertales",
+      "alias": [
+        "neanderthal",
+        "neandertal"
+      ],
+      "preguntas": [
+        "¿Quiénes eran los neandertales?"
+      ],
+      "respuesta": "Eran parientes humanos que vivieron en Europa y parte de Asia. Usaban fuego, cuidaban a miembros de su grupo y convivieron con nuestra especie.",
+      "detalle": "",
+      "pagina_pdf": 29,
+      "pagina_libro": 29
+    },
+    {
+      "id": "neolitico_y_domesticacion",
+      "tema": "Prehistoria",
+      "titulo": "Neolítico y domesticación",
+      "alias": [
+        "neolitico",
+        "domesticacion",
+        "revolución agrícola",
+        "sedentarismo"
+      ],
+      "preguntas": [
+        "¿Dónde empezó la agricultura?"
+      ],
+      "respuesta": "La agricultura se desarrolló en varios focos y en fechas diferentes. En Asia occidental se cultivaron cereales como trigo y cebada; en Mesoamérica se domesticó el maíz y en los Andes, la papa.",
+      "detalle": "Sembrar y escoger parte de una cosecha para volver a sembrarla cambió las plantas generación tras generación. La domesticación animal también fue gradual. Durante mucho tiempo, familias que cultivaban o criaban animales siguieron pescando, cazando y recolectando.",
+      "fecha": "Desde aproximadamente 10 000 a. C. en algunos focos",
+      "region": "Asia occidental, China, Nueva Guinea, África y América"
+    },
+    {
+      "id": "historia_01_011",
+      "tema": "Prehistoria",
+      "titulo": "Paleolítico",
+      "alias": [
+        "edad de piedra",
+        "piedra tallada"
+      ],
+      "preguntas": [
+        "¿Qué fue el Paleolítico?"
+      ],
+      "respuesta": "Fue la etapa más larga de la Edad de Piedra. Las personas tallaban piedra, vivían de la caza y la recolección y transmitían sus conocimientos al grupo.",
+      "detalle": "",
+      "pagina_pdf": 38,
+      "pagina_libro": 38
+    },
+    {
+      "id": "paleolitico_y_vida_cazadora_recolectora",
+      "tema": "Prehistoria",
+      "titulo": "Paleolítico y vida cazadora-recolectora",
+      "alias": [
+        "paleolitico",
+        "vida",
+        "cazadora",
+        "recolectora"
+      ],
+      "preguntas": [
+        "¿Cómo conseguían comida antes de cultivar?"
+      ],
+      "respuesta": "Distintos grupos recolectaban plantas, pescaban, cazaban y aprovechaban recursos estacionales. Elaboraban herramientas de piedra y también de madera, hueso y fibras.",
+      "detalle": "Un campamento cerca de un río podía servir para pescar en cierta estación y abandonarse después. Comparar semillas, huesos con marcas y herramientas permite reconstruir actividades. La piedra se conserva mejor que una cesta, de modo que lo hallado solo representa parte de su tecnología.",
+      "fecha": "Desde hace más de 2 millones de años; final variable",
+      "region": "África, Eurasia y otras regiones"
+    },
+    {
+      "id": "historia_01_001",
+      "tema": "Prehistoria",
+      "titulo": "Prehistoria",
+      "alias": [
+        "prehistoria",
+        "arqueología"
+      ],
+      "preguntas": [
+        "¿Cómo sabemos qué pasó antes de la escritura?"
+      ],
+      "respuesta": "Estudiamos huesos, objetos y huellas conservadas en la tierra. La prehistoria termina en fechas distintas según cuándo apareció la escritura en cada región.",
+      "detalle": "",
+      "pagina_pdf": 12,
+      "pagina_libro": 12
+    },
+    {
+      "id": "historia_01_009",
+      "tema": "Prehistoria",
+      "titulo": "Primeros entierros",
+      "alias": [
+        "entierros",
+        "sepulturas"
+      ],
+      "preguntas": [
+        "¿Qué nos enseñan las tumbas antiguas?"
+      ],
+      "respuesta": "La posición del cuerpo y los objetos que lo acompañan dan pistas sobre el cuidado de los muertos. No siempre podemos saber qué creían esas personas.",
+      "detalle": "",
+      "pagina_pdf": 34,
+      "pagina_libro": 34
+    },
+    {
+      "id": "primeros_homininos",
+      "tema": "Prehistoria",
+      "titulo": "Primeros homininos",
+      "alias": [
+        "primeros",
+        "homininos",
+        "bipedismo",
+        "australopitecos"
+      ],
+      "preguntas": [
+        "¿Cómo sabemos que algunos de nuestros antepasados caminaban sobre dos piernas?",
+        "¿Qué significa caminar en dos piernas?"
+      ],
+      "respuesta": "Se llama bipedismo. Algunos antepasados humanos ya caminaban erguidos hace millones de años. Así podían transportar cosas con las manos mientras avanzaban.",
+      "detalle": "El linaje humano tuvo varias ramas que a veces coexistieron. Caminar sobre dos piernas apareció mucho antes que los grandes cerebros de nuestra especie. La escasez de fósiles obliga a distinguir lo que muestra un hueso de lo que se infiere sobre toda una población.",
+      "fecha": "Desde hace unos 7 millones de años",
+      "region": "África",
+      "pagina_pdf": 24,
+      "pagina_libro": 24
+    },
+    {
+      "id": "uso_y_control_del_fuego",
+      "tema": "Prehistoria",
+      "titulo": "Uso y control del fuego",
+      "alias": [
+        "uso",
+        "control",
+        "fuego"
+      ],
+      "preguntas": [
+        "¿Qué cambió cuando las personas aprendieron a conservar el fuego?"
+      ],
+      "respuesta": "Ofreció calor, luz y una forma de cocinar. Alrededor de un hogar también se podían compartir tareas y permanecer activos después del anochecer.",
+      "detalle": "Un suelo quemado puede proceder de un incendio natural. Para reconocer un hogar antiguo se estudian la posición de las cenizas, las piedras calentadas y la repetición de fuegos en un mismo espacio. Aprovechar una llama y saber encenderla son logros distintos.",
+      "fecha": "Paleolítico; fechas diferentes según el yacimiento",
+      "region": "África y Eurasia"
+    },
+    {
+      "id": "historia_01_021",
+      "tema": "Primeras aldeas",
+      "titulo": "Agricultura",
+      "alias": [
+        "cultivos",
+        "semillas"
+      ],
+      "preguntas": [
+        "¿Cómo empezó la agricultura?"
+      ],
+      "respuesta": "Durante muchas generaciones, las personas sembraron y eligieron semillas de plantas útiles. En distintas regiones aprendieron a cultivar especies diferentes.",
+      "detalle": "",
+      "pagina_pdf": 71,
+      "pagina_libro": 71
+    },
+    {
+      "id": "historia_01_024",
+      "tema": "Primeras aldeas",
+      "titulo": "Aldeas del Danubio",
+      "alias": [
+        "danubio"
+      ],
+      "preguntas": [
+        "¿Por qué crecieron aldeas junto al Danubio?"
+      ],
+      "respuesta": "El valle ofrecía agua, tierras para cultivar y caminos de comunicación. Las comunidades intercambiaban productos e ideas a lo largo del río.",
+      "detalle": "",
+      "pagina_pdf": 77,
+      "pagina_libro": 77
+    },
+    {
+      "id": "historia_01_020",
+      "tema": "Primeras aldeas",
+      "titulo": "Cerámica",
+      "alias": [
+        "alfarería",
+        "barro"
+      ],
+      "preguntas": [
+        "¿Para qué servían las primeras vasijas?"
+      ],
+      "respuesta": "Las vasijas de barro permitían guardar granos, llevar agua y cocinar. Sus formas y adornos ayudan a reconocer contactos entre comunidades.",
+      "detalle": "",
+      "pagina_pdf": 70,
+      "pagina_libro": 70
+    },
+    {
+      "id": "historia_01_022",
+      "tema": "Primeras aldeas",
+      "titulo": "Ganadería",
+      "alias": [
+        "domesticación"
+      ],
+      "preguntas": [
+        "¿Cómo se domesticaron los animales?"
+      ],
+      "respuesta": "Durante generaciones, las personas cuidaron y criaron animales como ovejas y cabras. Con el tiempo cambiaron sus características y la manera en que convivían con los humanos.",
+      "detalle": "",
+      "pagina_pdf": 71,
+      "pagina_libro": 71
+    },
+    {
+      "id": "historia_01_025",
+      "tema": "Primeras aldeas",
+      "titulo": "Megalitos",
+      "alias": [
+        "megalitos",
+        "dolmen"
+      ],
+      "preguntas": [
+        "¿Qué son los dólmenes?"
+      ],
+      "respuesta": "Son construcciones hechas con grandes piedras. Muchos dólmenes sirvieron como tumbas colectivas y en su origen estuvieron cubiertos de tierra.",
+      "detalle": "",
+      "pagina_pdf": 85,
+      "pagina_libro": 85
+    },
+    {
+      "id": "historia_01_017",
+      "tema": "Primeras aldeas",
+      "titulo": "Mesolítico",
+      "alias": [
+        "mesolítico"
+      ],
+      "preguntas": [
+        "¿Qué pasó después de las grandes glaciaciones?"
+      ],
+      "respuesta": "En partes de Europa cambiaron los bosques y las costas. Muchos grupos adaptaron su alimentación y aprovecharon más la pesca y otros recursos locales.",
+      "detalle": "",
+      "pagina_pdf": 67,
+      "pagina_libro": 67
+    },
+    {
+      "id": "historia_01_019",
+      "tema": "Primeras aldeas",
+      "titulo": "Neolítico",
+      "alias": [
+        "revolución neolítica",
+        "piedra pulida"
+      ],
+      "preguntas": [
+        "¿Qué cambió en el Neolítico?"
+      ],
+      "respuesta": "En distintas regiones, las personas empezaron a cultivar plantas y criar animales. Muchas aldeas crecieron y sus habitantes almacenaron alimentos para otras estaciones.",
+      "detalle": "",
+      "pagina_pdf": 69,
+      "pagina_libro": 69
+    },
+    {
+      "id": "historia_01_018",
+      "tema": "Primeras aldeas",
+      "titulo": "Nómadas y sedentarios",
+      "alias": [
+        "nomadismo",
+        "sedentarismo",
+        "aldeas"
+      ],
+      "preguntas": [
+        "¿Qué diferencia hay entre nómadas y sedentarios?"
+      ],
+      "respuesta": "Los grupos nómadas se desplazan entre distintos lugares para vivir. Los sedentarios mantienen su hogar en un mismo lugar durante mucho tiempo.",
+      "detalle": "",
+      "pagina_pdf": 67,
+      "pagina_libro": 67
+    },
+    {
+      "id": "historia_01_023",
+      "tema": "Primeras aldeas",
+      "titulo": "Palafitos",
+      "alias": [
+        "casas sobre el agua"
+      ],
+      "preguntas": [
+        "¿Por qué construían casas sobre postes?"
+      ],
+      "respuesta": "Los palafitos elevaban el suelo de la vivienda sobre terrenos húmedos o cerca del agua. La madera conservada permite reconstruir parte de esas aldeas.",
+      "detalle": "",
+      "pagina_pdf": 75,
+      "pagina_libro": 75
+    },
+    {
+      "id": "historia_01_026",
+      "tema": "Primeras aldeas",
+      "titulo": "Vaso campaniforme",
+      "alias": [
+        "campana"
+      ],
+      "preguntas": [
+        "¿Por qué se llama vaso campaniforme?"
+      ],
+      "respuesta": "Su forma recuerda una campana invertida. Se han encontrado vasijas parecidas en regiones lejanas de Europa, una pista de antiguos contactos.",
+      "detalle": "",
+      "pagina_pdf": 90,
+      "pagina_libro": 90
+    },
+    {
+      "id": "historia_01_115",
+      "tema": "Pueblos del Mediterráneo oriental",
+      "titulo": "Alfabeto fenicio",
+      "alias": [
+        "alfabeto",
+        "abecedario",
+        "letras"
+      ],
+      "preguntas": [
+        "¿Quién inventó el alfabeto?"
+      ],
+      "respuesta": "Los primeros alfabetos surgieron antes de los fenicios. Estos difundieron una escritura de 22 signos para consonantes. Los griegos la adaptaron y representaron también vocales.",
+      "detalle": "",
+      "pagina_pdf": 422,
+      "pagina_libro": 422
+    },
+    {
+      "id": "historia_01_116",
+      "tema": "Pueblos del Mediterráneo oriental",
+      "titulo": "Arameos",
+      "alias": [
+        "arameo",
+        "arameos"
+      ],
+      "preguntas": [
+        "¿Por qué se hablaba arameo en tantos lugares?"
+      ],
+      "respuesta": "Las comunidades arameas y las redes comerciales extendieron su lengua. Varios imperios la usaron para comunicarse entre regiones con idiomas diferentes.",
+      "detalle": "",
+      "pagina_pdf": 425,
+      "pagina_libro": 425
+    },
+    {
+      "id": "historia_01_120",
+      "tema": "Pueblos del Mediterráneo oriental",
+      "titulo": "Canaán",
+      "alias": [
+        "canaán",
+        "cananeos"
+      ],
+      "preguntas": [
+        "¿Dónde quedaba Canaán?"
+      ],
+      "respuesta": "Era una región del Mediterráneo oriental que incluía territorios de los actuales Israel, Palestina, Líbano y zonas vecinas. Allí convivieron distintos pueblos y ciudades.",
+      "detalle": "",
+      "pagina_pdf": 433,
+      "pagina_libro": 433
+    },
+    {
+      "id": "historia_01_114",
+      "tema": "Pueblos del Mediterráneo oriental",
+      "titulo": "Cartago",
+      "alias": [
+        "cartago",
+        "túnez"
+      ],
+      "preguntas": [
+        "¿Quién fundó Cartago?"
+      ],
+      "respuesta": "Fue fundada por colonos fenicios procedentes de Tiro en la costa del actual Túnez. Con el tiempo se convirtió en una gran ciudad comercial del Mediterráneo occidental.",
+      "detalle": "",
+      "pagina_pdf": 418,
+      "pagina_libro": 418
+    },
+    {
+      "id": "historia_01_113",
+      "tema": "Pueblos del Mediterráneo oriental",
+      "titulo": "Ciudades fenicias",
+      "alias": [
+        "tiro",
+        "sidón",
+        "biblos"
+      ],
+      "preguntas": [
+        "¿Cuáles eran las principales ciudades fenicias?"
+      ],
+      "respuesta": "Tiro, Sidón y Biblos fueron importantes puertos. Tenían gobiernos propios y mantenían contactos comerciales con muchos pueblos.",
+      "detalle": "",
+      "pagina_pdf": 416,
+      "pagina_libro": 416
+    },
+    {
+      "id": "historia_01_121",
+      "tema": "Pueblos del Mediterráneo oriental",
+      "titulo": "David y Salomón",
+      "alias": [
+        "david",
+        "salomón",
+        "jerusalén"
+      ],
+      "preguntas": [
+        "¿Quiénes fueron David y Salomón?"
+      ],
+      "respuesta": "La tradición bíblica presenta a David como rey vinculado a Jerusalén y a su hijo Salomón como un rey sabio que construyó el primer templo. Los historiadores investigan el alcance de sus reinos.",
+      "detalle": "",
+      "pagina_pdf": 435,
+      "pagina_libro": 435
+    },
+    {
+      "id": "historia_01_119",
+      "tema": "Pueblos del Mediterráneo oriental",
+      "titulo": "Éxodo",
+      "alias": [
+        "moisés",
+        "éxodo"
+      ],
+      "preguntas": [
+        "¿Qué cuenta la historia de Moisés?"
+      ],
+      "respuesta": "Según el relato bíblico, Moisés guio a los israelitas en su salida de Egipto. Es una tradición religiosa central del judaísmo. Los detalles históricos siguen siendo objeto de estudio.",
+      "detalle": "",
+      "pagina_pdf": 431,
+      "pagina_libro": 431
+    },
+    {
+      "id": "historia_01_111",
+      "tema": "Pueblos del Mediterráneo oriental",
+      "titulo": "Fenicios",
+      "alias": [
+        "fenicia",
+        "fenicios",
+        "navegantes"
+      ],
+      "preguntas": [
+        "¿Quiénes eran los fenicios?"
+      ],
+      "respuesta": "Vivían en ciudades de la costa oriental del Mediterráneo, en buena parte del actual Líbano. Fueron conocidos por la navegación, la artesanía y el comercio marítimo.",
+      "detalle": "",
+      "pagina_pdf": 412,
+      "pagina_libro": 412
+    },
+    {
+      "id": "historia_01_117",
+      "tema": "Pueblos del Mediterráneo oriental",
+      "titulo": "Filisteos",
+      "alias": [
+        "filisteos"
+      ],
+      "preguntas": [
+        "¿Dónde vivieron los filisteos?"
+      ],
+      "respuesta": "Se establecieron en la costa sur del Levante mediterráneo. Entre sus ciudades estuvieron Gaza, Ascalón y Asdod. La cerámica muestra contactos con otras regiones.",
+      "detalle": "",
+      "pagina_pdf": 426,
+      "pagina_libro": 426
+    },
+    {
+      "id": "historia_01_118",
+      "tema": "Pueblos del Mediterráneo oriental",
+      "titulo": "Hebreos e israelitas",
+      "alias": [
+        "hebreos",
+        "israelitas",
+        "israel"
+      ],
+      "preguntas": [
+        "¿Quiénes fueron los antiguos israelitas?"
+      ],
+      "respuesta": "Fueron comunidades del Levante que formaron los reinos de Israel y Judá. Para estudiar su historia se comparan textos bíblicos, inscripciones y hallazgos arqueológicos.",
+      "detalle": "",
+      "pagina_pdf": 429,
+      "pagina_libro": 429
+    },
+    {
+      "id": "historia_01_122",
+      "tema": "Pueblos del Mediterráneo oriental",
+      "titulo": "Israel y Judá",
+      "alias": [
+        "judá"
+      ],
+      "preguntas": [
+        "¿Qué diferencia había entre Israel y Judá?"
+      ],
+      "respuesta": "En la Antigüedad existieron dos reinos vecinos. Israel estaba al norte y Judá al sur. Jerusalén era la capital de Judá.",
+      "detalle": "",
+      "pagina_pdf": 437,
+      "pagina_libro": 437
+    },
+    {
+      "id": "historia_01_123",
+      "tema": "Pueblos del Mediterráneo oriental",
+      "titulo": "Profetas hebreos",
+      "alias": [
+        "profetas",
+        "judaísmo"
+      ],
+      "preguntas": [
+        "¿Qué hacían los profetas hebreos?"
+      ],
+      "respuesta": "Transmitían mensajes que atribuían a Dios. Muchos criticaban las injusticias y pedían proteger a las personas pobres y vulnerables.",
+      "detalle": "",
+      "pagina_pdf": 440,
+      "pagina_libro": 440
+    },
+    {
+      "id": "historia_01_112",
+      "tema": "Pueblos del Mediterráneo oriental",
+      "titulo": "Púrpura de Tiro",
+      "alias": [
+        "púrpura",
+        "tintes"
+      ],
+      "preguntas": [
+        "¿Por qué era tan cara la ropa púrpura?"
+      ],
+      "respuesta": "Los artesanos fenicios obtenían un tinte de ciertos caracoles marinos. Hacían falta muchos para producir poca cantidad, por lo que algunas telas eran muy costosas.",
+      "detalle": "",
+      "pagina_pdf": 415,
+      "pagina_libro": 415
+    }
+  ]
+}

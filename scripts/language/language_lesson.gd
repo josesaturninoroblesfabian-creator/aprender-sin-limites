@@ -3,6 +3,7 @@ extends Control
 signal back_requested
 
 const Alphabet = preload("res://scripts/language/alphabet.gd")
+const WordIllustrations = preload("res://scripts/language/word_illustrations.gd")
 const LETTERS = Alphabet.LETTERS
 const ProgressStore = preload("res://scripts/storage/progress_store.gd")
 const PROGRESS_FILE := "user://progreso_lenguaje.cfg"
@@ -395,10 +396,16 @@ func _render_example() -> void:
 	big_letter.text = selected_letter
 	letter_label.text = _word_caption(selected_letter, word)
 	word_label.text = word
-	var show_quince_icon := selected_letter == "Q" and word == "Quince"
-	picture_texture.visible = show_quince_icon
-	picture_label.visible = not show_quince_icon
-	picture_label.text = "" if show_quince_icon else picture
+	var word_image_path := WordIllustrations.path_for(word)
+	var has_word_image := not word_image_path.is_empty() and ResourceLoader.exists(word_image_path)
+	if has_word_image:
+		picture_texture.texture = load(word_image_path) as Texture2D
+	else:
+		picture_texture.texture = load("res://assets/ui/language/icono-quince.svg")
+	picture_texture.visible = has_word_image or (selected_letter == "Q" and word == "Quince")
+	picture_label.visible = not picture_texture.visible
+	picture_label.text = "" if picture_texture.visible else picture
+	picture_label.add_theme_color_override("font_color", Color.BLACK if picture == "1" else Color("#073b78"))
 	_update_progress_display()
 	guide_message.text = "%s\nPulsa Escuchar." % _word_caption(selected_letter, word)
 
@@ -488,7 +495,12 @@ func _speak_current_word() -> void:
 		return
 	var word := String(examples[selected_example]).split("|", false, 1)[0]
 	_cancel_word_speech()
-	pending_word_id = "word_%02d_%02d" % [LETTERS.find(selected_letter), selected_example]
+	# Los audios anteriores de la Ñ nombran palabras que ya fueron reemplazadas.
+	# Usar un identificador nuevo hace que Narration genere la pronunciación actual.
+	if selected_letter in ["Ñ", "X"]:
+		pending_word_id = "word_%02d_nuevo_%02d" % [LETTERS.find(selected_letter), selected_example]
+	else:
+		pending_word_id = "word_%02d_%02d" % [LETTERS.find(selected_letter), selected_example]
 	pending_word_letter = selected_letter
 	pending_word_index = selected_example
 	condor_frame_index = 0

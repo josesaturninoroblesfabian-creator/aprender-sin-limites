@@ -12,6 +12,7 @@ extends Control
 signal close_requested
 
 const Alphabet = preload("res://scripts/language/alphabet.gd")
+const WordIllustrations = preload("res://scripts/language/word_illustrations.gd")
 const LETTERS: Array = Alphabet.LETTERS
 const DATA_PATH := "res://data/language/abecedario.json"
 const PROGRESS_PATH := "user://progreso_escucha_repite.cfg"
@@ -63,6 +64,7 @@ var final_audio_played := false
 var letter_display: Label
 var word_display: Label
 var picture_display: Label
+var picture_texture: TextureRect
 var item_counter: Label
 var progress_display: Label
 var progress_detail: Label
@@ -276,6 +278,13 @@ func _build_screen() -> void:
 	var word_card := _panel(Color("#edf8ff"), Color("#90d8f7"), 3, 20)
 	_place(word_card, 0.29, 0.105, 0.66, 0.52)
 	card.add_child(word_card)
+	picture_texture = TextureRect.new()
+	picture_texture.name = "IlustracionPalabra"
+	picture_texture.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	picture_texture.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	picture_texture.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_place(picture_texture, 0.04, 0.03, 0.92, 0.62)
+	word_card.add_child(picture_texture)
 	picture_display = _label("🌈", 68, Color.WHITE)
 	picture_display.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	picture_display.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
@@ -418,7 +427,16 @@ func _render_current_word() -> void:
 	var entry: Dictionary = words[current_index]
 	letter_display.text = String(entry.letter)
 	word_display.text = "%s de %s" % [entry.letter, entry.word]
+	var image_path := WordIllustrations.path_for(String(entry.word))
+	var has_custom_image := not image_path.is_empty() and ResourceLoader.exists(image_path)
+	if has_custom_image:
+		picture_texture.texture = load(image_path) as Texture2D
+	else:
+		picture_texture.texture = null
+	picture_texture.visible = has_custom_image
+	picture_display.visible = not has_custom_image
 	picture_display.text = String(entry.picture)
+	picture_display.add_theme_color_override("font_color", Color.BLACK if String(entry.picture) == "1" else Color.WHITE)
 	item_counter.text = "Palabra %d de 10" % (int(entry.example_index) + 1)
 	var celebration_locked := _celebration_locked()
 	previous_button.disabled = recording or celebration_locked or current_index == 0
@@ -438,7 +456,12 @@ func _listen_to_word() -> void:
 		return
 	_stop_guidance_audio()
 	var entry: Dictionary = words[current_index]
-	var clip_id := "word_%02d_%02d" % [int(entry.letter_index), int(entry.example_index)]
+	# Evita reproducir clips viejos de la Ñ y la X que corresponden a otros términos.
+	var clip_id: String
+	if String(entry.letter) in ["Ñ", "X"]:
+		clip_id = "word_%02d_nuevo_%02d" % [int(entry.letter_index), int(entry.example_index)]
+	else:
+		clip_id = "word_%02d_%02d" % [int(entry.letter_index), int(entry.example_index)]
 	if not Narration.speak(clip_id, String(entry.word)):
 		status_display.text = "No se encontró una voz disponible en este equipo."
 	else:

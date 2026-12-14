@@ -351,6 +351,7 @@ func _block_tray(parent: Node) -> void:
 	board.rejected.connect(func(message: String):
 		status.text = message
 		audio.effect("retry")
+		audio.speak("retry")
 	)
 
 func _update_construction_guide() -> void:
@@ -387,6 +388,7 @@ func _check_model() -> void:
 		else:
 			status.text = _construction_correction(int(lesson.model_number))
 			audio.effect("retry")
+			audio.speak("retry")
 
 func _model_choice(answer: Variant) -> void:
 	if view != "model" or model_done: return
@@ -394,6 +396,7 @@ func _model_choice(answer: Variant) -> void:
 	else:
 		status.text = _task_instruction(question.kind) + " Puedes volver a intentar."
 		audio.effect("retry")
+		audio.speak("retry")
 
 func _construction_correction(target: int) -> String:
 	if not is_instance_valid(board): return "Revisa la respuesta."

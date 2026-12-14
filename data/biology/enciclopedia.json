@@ -1,0 +1,2369 @@
+{
+  "titulo": "Biología para niños",
+  "idioma": "es",
+  "fuentes": [
+    {
+      "titulo": "Biología. Conceptos y fundamentos básicos",
+      "editorial": "Universidad de Bogotá Jorge Tadeo Lozano",
+      "edicion": "Segunda, 2010",
+      "nota": "Adaptación de los temas centrales de los 14 capítulos, con ejemplos complementarios. Las páginas señalan el inicio de la sección de referencia o una página orientativa."
+    }
+  ],
+  "fichas": [
+    {
+      "id": "bio_081",
+      "tema": "ADN",
+      "titulo": "ADN",
+      "alias": [
+        "Molécula",
+        "DNA",
+        "ácido desoxirribonucleico",
+        "instrucciones"
+      ],
+      "preguntas": [
+        "¿Qué es el ADN?"
+      ],
+      "respuesta": "El ácido desoxirribonucleico guarda instrucciones que las células usan para funcionar y desarrollarse. Su información está en el orden de cuatro tipos de piezas.",
+      "detalle": "El ADN guarda instrucciones que ayudan a formar y mantener a los seres vivos.",
+      "pagina_pdf": 183,
+      "pagina_libro": 183
+    },
+    {
+      "id": "bio_083",
+      "tema": "ADN",
+      "titulo": "Bases del ADN",
+      "alias": [
+        "adenina",
+        "timina",
+        "citosina",
+        "guanina"
+      ],
+      "preguntas": [
+        "¿Qué significan A T C y G?"
+      ],
+      "respuesta": "Son adenina, timina, citosina y guanina. En el ADN, A se empareja con T y C con G. El orden de esas letras guarda información.",
+      "detalle": "",
+      "pagina_pdf": 183,
+      "pagina_libro": 183
+    },
+    {
+      "id": "bio_082",
+      "tema": "ADN",
+      "titulo": "Doble hélice",
+      "alias": [
+        "estructura del ADN",
+        "escalera"
+      ],
+      "preguntas": [
+        "¿Qué forma tiene el ADN?"
+      ],
+      "respuesta": "Se parece a una escalera de caracol. Los lados son dos cadenas y cada peldaño contiene dos bases que encajan entre sí.",
+      "detalle": "",
+      "pagina_pdf": 183,
+      "pagina_libro": 183
+    },
+    {
+      "id": "bio_084",
+      "tema": "ADN",
+      "titulo": "Nucleótido",
+      "alias": [
+        "fosfato",
+        "desoxirribosa"
+      ],
+      "preguntas": [
+        "¿Cuáles son las piezas del ADN?"
+      ],
+      "respuesta": "Cada nucleótido tiene un azúcar, un fosfato y una base. Muchos nucleótidos unidos forman una cadena de ADN o de ARN.",
+      "detalle": "",
+      "pagina_pdf": 183,
+      "pagina_libro": 183
+    },
+    {
+      "id": "bio_085",
+      "tema": "ADN",
+      "titulo": "Replicación del ADN",
+      "alias": [
+        "duplicación",
+        "semiconservativa"
+      ],
+      "preguntas": [
+        "¿Cómo se copia el ADN?"
+      ],
+      "respuesta": "Las dos cadenas se separan y cada una sirve de guía para formar su pareja. Cada copia conserva una cadena antigua y tiene una nueva.",
+      "detalle": "",
+      "pagina_pdf": 185,
+      "pagina_libro": 185
+    },
+    {
+      "id": "",
+      "tema": "Cadena alimentaria",
+      "titulo": "consumidor",
+      "alias": [],
+      "preguntas": [],
+      "respuesta": "Un consumidor obtiene energía al alimentarse de plantas u otros animales.",
+      "detalle": ""
+    },
+    {
+      "id": "",
+      "tema": "Cadena alimentaria",
+      "titulo": "descomponedor",
+      "alias": [],
+      "preguntas": [],
+      "respuesta": "Hongos y algunas bacterias descomponen restos de seres vivos y devuelven nutrientes al ambiente.",
+      "detalle": ""
+    },
+    {
+      "id": "",
+      "tema": "Cadena alimentaria",
+      "titulo": "productor",
+      "alias": [],
+      "preguntas": [],
+      "respuesta": "Un productor, como una planta, fabrica su propio alimento y puede servir de alimento a otros seres vivos.",
+      "detalle": ""
+    },
+    {
+      "id": "bio_087",
+      "tema": "Del gen a la proteína",
+      "titulo": "ARN",
+      "alias": [
+        "ácido ribonucleico",
+        "RNA",
+        "uracilo"
+      ],
+      "preguntas": [
+        "¿Qué diferencia hay entre ADN y ARN?"
+      ],
+      "respuesta": "El ARN suele tener una sola cadena, usa el azúcar ribosa y lleva uracilo en lugar de timina. Puede llevar mensajes y participar en la fabricación de proteínas.",
+      "detalle": "",
+      "pagina_pdf": 194,
+      "pagina_libro": 194
+    },
+    {
+      "id": "bio_089",
+      "tema": "Del gen a la proteína",
+      "titulo": "Código genético",
+      "alias": [
+        "codón",
+        "triplete"
+      ],
+      "preguntas": [
+        "¿Cómo lee la célula las letras del mensaje?"
+      ],
+      "respuesta": "Lee el ARN mensajero en grupos de tres letras llamados codones. Cada codón indica un aminoácido o señala que hay que terminar.",
+      "detalle": "",
+      "pagina_pdf": 195,
+      "pagina_libro": 195
+    },
+    {
+      "id": "bio_086",
+      "tema": "Del gen a la proteína",
+      "titulo": "Gen",
+      "alias": [
+        "genes",
+        "instrucciones genéticas"
+      ],
+      "preguntas": [
+        "¿Qué es un gen?"
+      ],
+      "respuesta": "Es una parte del ADN que contiene instrucciones para producir un ARN. En muchos casos ese ARN guía la fabricación de una proteína.",
+      "detalle": "",
+      "pagina_pdf": 193,
+      "pagina_libro": 193
+    },
+    {
+      "id": "bio_091",
+      "tema": "Del gen a la proteína",
+      "titulo": "Mutación",
+      "alias": [
+        "mutaciones",
+        "cambio genético"
+      ],
+      "preguntas": [
+        "¿Qué pasa si cambia una letra del ADN?"
+      ],
+      "respuesta": "Una mutación es un cambio en el ADN. Puede pasar inadvertida, causar una dificultad o resultar útil en cierto ambiente. También pueden cambiar fragmentos más largos.",
+      "detalle": "",
+      "pagina_pdf": 197,
+      "pagina_libro": 197
+    },
+    {
+      "id": "bio_090",
+      "tema": "Del gen a la proteína",
+      "titulo": "Traducción",
+      "alias": [
+        "síntesis de proteínas",
+        "ARNt"
+      ],
+      "preguntas": [
+        "¿Cómo se fabrica una proteína?"
+      ],
+      "respuesta": "El ribosoma lee los codones. El ARN de transferencia trae los aminoácidos correspondientes y el ribosoma los une. La cadena se pliega para funcionar.",
+      "detalle": "",
+      "pagina_pdf": 196,
+      "pagina_libro": 196
+    },
+    {
+      "id": "bio_088",
+      "tema": "Del gen a la proteína",
+      "titulo": "Transcripción",
+      "alias": [
+        "ARNm",
+        "mensajero"
+      ],
+      "preguntas": [
+        "¿Cómo se copia el mensaje de un gen?"
+      ],
+      "respuesta": "La célula usa una parte del ADN como guía para fabricar ARN. Si el mensaje sirve para hacer una proteína, la copia que llega al ribosoma se llama ARN mensajero.",
+      "detalle": "",
+      "pagina_pdf": 194,
+      "pagina_libro": 194
+    },
+    {
+      "id": "bio_077",
+      "tema": "División celular",
+      "titulo": "Ciclo celular",
+      "alias": [
+        "interfase",
+        "G1",
+        "S",
+        "G2"
+      ],
+      "preguntas": [
+        "¿Qué hace una célula antes de dividirse?"
+      ],
+      "respuesta": "Durante la interfase crece, copia su ADN y se prepara. Después reparte el material genético y normalmente divide su citoplasma.",
+      "detalle": "",
+      "pagina_pdf": 178,
+      "pagina_libro": 178
+    },
+    {
+      "id": "bio_080",
+      "tema": "División celular",
+      "titulo": "Citocinesis",
+      "alias": [
+        "citocinesis",
+        "división del citoplasma"
+      ],
+      "preguntas": [
+        "¿Cómo se separan dos células hijas?"
+      ],
+      "respuesta": "Se divide el citoplasma. En muchas células animales la membrana se estrecha por el centro. En las vegetales se construye una separación central.",
+      "detalle": "",
+      "pagina_pdf": 179,
+      "pagina_libro": 179
+    },
+    {
+      "id": "bio_079",
+      "tema": "División celular",
+      "titulo": "Fases de la mitosis",
+      "alias": [
+        "profase",
+        "metafase",
+        "anafase",
+        "telofase"
+      ],
+      "preguntas": [
+        "¿Cuáles son las etapas de la mitosis?"
+      ],
+      "respuesta": "En la profase los cromosomas se compactan. En la metafase se alinean. En la anafase las copias se separan. En la telofase se forman dos núcleos.",
+      "detalle": "",
+      "pagina_pdf": 179,
+      "pagina_libro": 179
+    },
+    {
+      "id": "bio_076",
+      "tema": "División celular",
+      "titulo": "Fisión binaria",
+      "alias": [
+        "bipartición",
+        "bacterias"
+      ],
+      "preguntas": [
+        "¿Cómo se divide una bacteria?"
+      ],
+      "respuesta": "Copia su ADN, separa las copias y se divide en dos células. Esta forma de reproducción asexual se llama fisión binaria.",
+      "detalle": "",
+      "pagina_pdf": 178,
+      "pagina_libro": 178
+    },
+    {
+      "id": "bio_078",
+      "tema": "División celular",
+      "titulo": "Mitosis",
+      "alias": [
+        "división del núcleo",
+        "células hijas"
+      ],
+      "preguntas": [
+        "¿Qué es la mitosis?"
+      ],
+      "respuesta": "Es el reparto de los cromosomas copiados en dos núcleos. Cada uno recibe normalmente la misma información genética. Ayuda al crecimiento y a reparar tejidos.",
+      "detalle": "",
+      "pagina_pdf": 179,
+      "pagina_libro": 179
+    },
+    {
+      "id": "bio_075",
+      "tema": "División celular",
+      "titulo": "Reproducción celular",
+      "alias": [
+        "crecimiento",
+        "división celular"
+      ],
+      "preguntas": [
+        "¿Cómo crecemos si las células son tan pequeñas?"
+      ],
+      "respuesta": "Muchas células se dividen y forman nuevas células. Esto permite crecer y reemplazar células gastadas, como las de la piel.",
+      "detalle": "",
+      "pagina_pdf": 177,
+      "pagina_libro": 177
+    },
+    {
+      "id": "bio_116",
+      "tema": "Ecología",
+      "titulo": "Capacidad de carga",
+      "alias": [
+        "recursos",
+        "límite",
+        "competencia"
+      ],
+      "preguntas": [
+        "¿Por qué una población no crece para siempre?"
+      ],
+      "respuesta": "El alimento, el agua y el espacio son limitados. La cantidad de individuos que un ambiente puede sostener cambia cuando cambian esos recursos.",
+      "detalle": "",
+      "pagina_pdf": 224,
+      "pagina_libro": 224
+    },
+    {
+      "id": "bio_115",
+      "tema": "Ecología",
+      "titulo": "Crecimiento poblacional",
+      "alias": [
+        "natalidad",
+        "mortalidad",
+        "inmigración",
+        "emigración"
+      ],
+      "preguntas": [
+        "¿Por qué aumenta o disminuye una población?"
+      ],
+      "respuesta": "Los nacimientos y las llegadas suman individuos. Las muertes y las salidas los restan. El resultado indica si la población crece, disminuye o se mantiene.",
+      "detalle": "",
+      "pagina_pdf": 222,
+      "pagina_libro": 222
+    },
+    {
+      "id": "bio_114",
+      "tema": "Ecología",
+      "titulo": "Densidad de población",
+      "alias": [
+        "densidad",
+        "espacio"
+      ],
+      "preguntas": [
+        "¿Cómo saber si una población está muy concentrada?"
+      ],
+      "respuesta": "Se divide el número de individuos entre el espacio que ocupan. Si hay 20 árboles en dos hectáreas, la densidad media es de 10 árboles por hectárea.",
+      "detalle": "",
+      "pagina_pdf": 222,
+      "pagina_libro": 222
+    },
+    {
+      "id": "bio_111",
+      "tema": "Ecología",
+      "titulo": "Ecología",
+      "alias": [
+        "medio ambiente",
+        "naturaleza"
+      ],
+      "preguntas": [
+        "¿Qué estudia la ecología?"
+      ],
+      "respuesta": "Estudia cómo se relacionan los organismos entre sí y con su ambiente. Por ejemplo, cómo influyen las lluvias en las plantas y en los animales que las comen.",
+      "detalle": "",
+      "pagina_pdf": 221,
+      "pagina_libro": 221
+    },
+    {
+      "id": "bio_112",
+      "tema": "Ecología",
+      "titulo": "ecosistema",
+      "alias": [
+        "hábitat",
+        "comunidad",
+        "laguna"
+      ],
+      "preguntas": [
+        "¿Qué es un ecosistema?"
+      ],
+      "respuesta": "Incluye los seres vivos de un lugar, los elementos físicos y sus relaciones. En una laguna interactúan peces, algas, agua, luz y suelo.",
+      "detalle": "Un ecosistema incluye a los seres vivos de un lugar y las relaciones entre ellos y su ambiente.",
+      "pagina_pdf": 221,
+      "pagina_libro": 221
+    },
+    {
+      "id": "bio_117",
+      "tema": "Ecología",
+      "titulo": "Factores de densidad",
+      "alias": [
+        "competencia",
+        "helada"
+      ],
+      "preguntas": [
+        "¿Qué cambia cuando hay muchos animales juntos?"
+      ],
+      "respuesta": "Puede aumentar la competencia por alimento. En cambio, una helada puede afectar a una población aunque haya pocos individuos. Son ejemplos de factores dependientes e independientes de la densidad.",
+      "detalle": "",
+      "pagina_pdf": 224,
+      "pagina_libro": 224
+    },
+    {
+      "id": "bio_113",
+      "tema": "Ecología",
+      "titulo": "Población",
+      "alias": [
+        "individuos",
+        "vicuñas"
+      ],
+      "preguntas": [
+        "¿Qué es una población en biología?"
+      ],
+      "respuesta": "Es un conjunto de individuos de la misma especie que viven en un lugar durante un periodo. Todas las vicuñas de una reserva en un año son un ejemplo.",
+      "detalle": "",
+      "pagina_pdf": 222,
+      "pagina_libro": 222
+    },
+    {
+      "id": "bio_033",
+      "tema": "Energía y enzimas",
+      "titulo": "Alosterismo",
+      "alias": [
+        "alostérica",
+        "regulación"
+      ],
+      "preguntas": [
+        "¿Cómo se controla una enzima desde otra zona?"
+      ],
+      "respuesta": "Una molécula puede unirse lejos del sitio activo y cambiar la forma de la enzima. Así puede acelerar o frenar su trabajo.",
+      "detalle": "",
+      "pagina_pdf": 106,
+      "pagina_libro": 106
+    },
+    {
+      "id": "bio_029",
+      "tema": "Energía y enzimas",
+      "titulo": "Cofactores y coenzimas",
+      "alias": [
+        "vitaminas",
+        "minerales"
+      ],
+      "preguntas": [
+        "¿Necesitan ayuda las enzimas?"
+      ],
+      "respuesta": "Algunas necesitan una pieza adicional llamada cofactor, como un ion de metal. Cuando esa ayuda es una molécula orgánica se llama coenzima.",
+      "detalle": "",
+      "pagina_pdf": 101,
+      "pagina_libro": 101
+    },
+    {
+      "id": "bio_024",
+      "tema": "Energía y enzimas",
+      "titulo": "Conservación de la energía",
+      "alias": [
+        "primera ley",
+        "termodinámica"
+      ],
+      "preguntas": [
+        "¿Se puede crear energía de la nada?"
+      ],
+      "respuesta": "La energía se transforma o se transfiere. La primera ley de la termodinámica dice que la cantidad total se conserva en un sistema aislado.",
+      "detalle": "",
+      "pagina_pdf": 84,
+      "pagina_libro": 84
+    },
+    {
+      "id": "bio_021",
+      "tema": "Energía y enzimas",
+      "titulo": "Energía",
+      "alias": [
+        "movimiento",
+        "trabajo"
+      ],
+      "preguntas": [
+        "¿Qué es la energía?"
+      ],
+      "respuesta": "Es la capacidad de producir cambios. Al correr, tus músculos transforman parte de la energía de los alimentos en movimiento y calor.",
+      "detalle": "",
+      "pagina_pdf": 77,
+      "pagina_libro": 77
+    },
+    {
+      "id": "bio_022",
+      "tema": "Energía y enzimas",
+      "titulo": "Energía cinética y potencial",
+      "alias": [
+        "caída",
+        "energía almacenada"
+      ],
+      "preguntas": [
+        "¿Tiene energía una pelota quieta?"
+      ],
+      "respuesta": "Una pelota en alto tiene energía potencial por su posición. Al caer gana energía cinética, que es la del movimiento.",
+      "detalle": "",
+      "pagina_pdf": 77,
+      "pagina_libro": 77
+    },
+    {
+      "id": "bio_025",
+      "tema": "Energía y enzimas",
+      "titulo": "Entropía",
+      "alias": [
+        "segunda ley",
+        "calor"
+      ],
+      "preguntas": [
+        "¿Por qué se enfría una taza caliente?"
+      ],
+      "respuesta": "El calor pasa de la taza al ambiente más frío y la energía se reparte. Este proceso aumenta la entropía total de la taza y su entorno.",
+      "detalle": "",
+      "pagina_pdf": 86,
+      "pagina_libro": 86
+    },
+    {
+      "id": "bio_026",
+      "tema": "Energía y enzimas",
+      "titulo": "Enzimas",
+      "alias": [
+        "catálisis",
+        "catalizador",
+        "saliva"
+      ],
+      "preguntas": [
+        "¿Para qué sirven las enzimas?"
+      ],
+      "respuesta": "Aceleran reacciones al reducir la energía necesaria para iniciarlas. Por ejemplo, una enzima de la saliva empieza a separar el almidón del pan.",
+      "detalle": "",
+      "pagina_pdf": 95,
+      "pagina_libro": 95
+    },
+    {
+      "id": "bio_023",
+      "tema": "Energía y enzimas",
+      "titulo": "Flujo de energía",
+      "alias": [
+        "cadena alimentaria",
+        "red trófica"
+      ],
+      "preguntas": [
+        "¿Cómo pasa la energía de un ser vivo a otro?"
+      ],
+      "respuesta": "Una planta capta luz. Un conejo obtiene parte de esa energía al comerla. En cada paso parte de la energía se dispersa como calor.",
+      "detalle": "",
+      "pagina_pdf": 80,
+      "pagina_libro": 80
+    },
+    {
+      "id": "bio_032",
+      "tema": "Energía y enzimas",
+      "titulo": "Inhibición enzimática",
+      "alias": [
+        "inhibidor",
+        "regulación"
+      ],
+      "preguntas": [
+        "¿Cómo se frena una enzima?"
+      ],
+      "respuesta": "Un inhibidor reduce la actividad de una enzima. Puede ocupar el sitio activo o unirse a otra zona y cambiar su funcionamiento.",
+      "detalle": "",
+      "pagina_pdf": 105,
+      "pagina_libro": 105
+    },
+    {
+      "id": "bio_027",
+      "tema": "Energía y enzimas",
+      "titulo": "Sustrato",
+      "alias": [
+        "sitio activo",
+        "complejo enzima sustrato"
+      ],
+      "preguntas": [
+        "¿Cómo reconoce una enzima a su sustrato?"
+      ],
+      "respuesta": "El sustrato es la sustancia sobre la que actúa la enzima. Se une a una zona llamada sitio activo, cuya forma y propiedades favorecen la reacción.",
+      "detalle": "",
+      "pagina_pdf": 97,
+      "pagina_libro": 97
+    },
+    {
+      "id": "bio_030",
+      "tema": "Energía y enzimas",
+      "titulo": "Temperatura y enzimas",
+      "alias": [
+        "desnaturalización",
+        "pH"
+      ],
+      "preguntas": [
+        "¿Qué pasa si una enzima se calienta mucho?"
+      ],
+      "respuesta": "El calor excesivo puede cambiar su forma y dificultar su trabajo. La acidez también influye en su funcionamiento.",
+      "detalle": "",
+      "pagina_pdf": 103,
+      "pagina_libro": 103
+    },
+    {
+      "id": "bio_028",
+      "tema": "Energía y enzimas",
+      "titulo": "Velocidad enzimática",
+      "alias": [
+        "saturación",
+        "cinética"
+      ],
+      "preguntas": [
+        "¿Puede una enzima trabajar cada vez más rápido?"
+      ],
+      "respuesta": "Si todos los sitios activos están ocupados, añadir más sustrato apenas aumenta la velocidad. Es como una fila con todas las cajas del mercado ocupadas.",
+      "detalle": "",
+      "pagina_pdf": 98,
+      "pagina_libro": 98
+    },
+    {
+      "id": "bio_031",
+      "tema": "Energía y enzimas",
+      "titulo": "Zimógenos",
+      "alias": [
+        "precursor",
+        "activación"
+      ],
+      "preguntas": [
+        "¿Por qué algunas enzimas empiezan inactivas?"
+      ],
+      "respuesta": "Un zimógeno es una forma que necesita un cambio para activarse. Así el cuerpo puede controlar dónde empiezan a actuar ciertas enzimas digestivas.",
+      "detalle": "",
+      "pagina_pdf": 104,
+      "pagina_libro": 104
+    },
+    {
+      "id": "bio_138",
+      "tema": "Evolución",
+      "titulo": "Adaptación",
+      "alias": [
+        "cactus",
+        "adaptarse"
+      ],
+      "preguntas": [
+        "¿Por qué los cactus tienen espinas?"
+      ],
+      "respuesta": "Las espinas de muchos cactus son hojas modificadas que ayudan a defenderlos. Una adaptación es un rasgo heredable favorecido durante generaciones en un ambiente determinado.",
+      "detalle": "",
+      "pagina_pdf": 250,
+      "pagina_libro": 250
+    },
+    {
+      "id": "bio_141",
+      "tema": "Evolución",
+      "titulo": "Aislamiento reproductivo",
+      "alias": [
+        "barreras reproductivas",
+        "híbridos"
+      ],
+      "preguntas": [
+        "¿Qué impide que dos poblaciones tengan descendencia juntas?"
+      ],
+      "respuesta": "Pueden reproducirse en épocas distintas o usar cantos diferentes para atraer pareja. En otros casos, sus crías no pueden tener descendencia.",
+      "detalle": "",
+      "pagina_pdf": 252,
+      "pagina_libro": 252
+    },
+    {
+      "id": "bio_130",
+      "tema": "Evolución",
+      "titulo": "Anagénesis y cladogénesis",
+      "alias": [
+        "linaje",
+        "ramificación"
+      ],
+      "preguntas": [
+        "¿Cómo se ramifica el árbol de la vida?"
+      ],
+      "respuesta": "La anagénesis es el cambio dentro de un linaje. La cladogénesis ocurre cuando un linaje se divide en ramas que evolucionan por separado.",
+      "detalle": "",
+      "pagina_pdf": 243,
+      "pagina_libro": 243
+    },
+    {
+      "id": "bio_136",
+      "tema": "Evolución",
+      "titulo": "Apareamiento no aleatorio",
+      "alias": [
+        "elección de pareja",
+        "apareamiento"
+      ],
+      "preguntas": [
+        "¿Qué pasa si los animales eligen pareja por un rasgo?"
+      ],
+      "respuesta": "Algunas combinaciones de alelos pueden aparecer más o menos de lo esperado al azar. Un ejemplo es preferir parejas con una coloración parecida.",
+      "detalle": "",
+      "pagina_pdf": 249,
+      "pagina_libro": 249
+    },
+    {
+      "id": "bio_124",
+      "tema": "Evolución",
+      "titulo": "biodiversidad",
+      "alias": [
+        "Ecología",
+        "diversidad de especies",
+        "Amazonía"
+      ],
+      "preguntas": [
+        "¿Qué significa biodiversidad?"
+      ],
+      "respuesta": "Es la variedad de vida. Incluye diferencias genéticas, variedad de especies y diversidad de ecosistemas, desde la puna hasta la Amazonía.",
+      "detalle": "La biodiversidad es la variedad de seres vivos que habitan un lugar o todo el planeta.",
+      "pagina_pdf": 238,
+      "pagina_libro": 238
+    },
+    {
+      "id": "bio_125",
+      "tema": "Evolución",
+      "titulo": "Biogeografía",
+      "alias": [
+        "islas",
+        "distribución geográfica"
+      ],
+      "preguntas": [
+        "¿Por qué hay animales que solo viven en una isla?"
+      ],
+      "respuesta": "La biogeografía estudia dónde viven las especies y por qué. El aislamiento de una isla puede hacer que sus poblaciones evolucionen por caminos propios.",
+      "detalle": "",
+      "pagina_pdf": 239,
+      "pagina_libro": 239
+    },
+    {
+      "id": "bio_119",
+      "tema": "Evolución",
+      "titulo": "Charles Darwin",
+      "alias": [
+        "Darwin",
+        "Wallace",
+        "naturalista"
+      ],
+      "preguntas": [
+        "¿Quién fue Darwin?"
+      ],
+      "respuesta": "Fue un naturalista que explicó cómo la selección natural puede cambiar las poblaciones. Alfred Russel Wallace llegó de forma independiente a una idea parecida.",
+      "detalle": "",
+      "pagina_pdf": 232,
+      "pagina_libro": 232
+    },
+    {
+      "id": "bio_127",
+      "tema": "Evolución",
+      "titulo": "Coevolución",
+      "alias": [
+        "polinización",
+        "colibrí"
+      ],
+      "preguntas": [
+        "¿Pueden dos especies influir en su evolución?"
+      ],
+      "respuesta": "Sí. Las flores y sus polinizadores pueden influir mutuamente en qué rasgos se vuelven frecuentes, como la profundidad de una flor y la longitud de un pico.",
+      "detalle": "",
+      "pagina_pdf": 241,
+      "pagina_libro": 241
+    },
+    {
+      "id": "bio_135",
+      "tema": "Evolución",
+      "titulo": "Deriva genética",
+      "alias": [
+        "azar",
+        "cuello de botella"
+      ],
+      "preguntas": [
+        "¿Puede cambiar una población por casualidad?"
+      ],
+      "respuesta": "Sí. Si una tormenta deja al azar pocos sobrevivientes, algunas variantes pueden volverse más comunes o desaparecer. El azar pesa más en poblaciones pequeñas.",
+      "detalle": "",
+      "pagina_pdf": 249,
+      "pagina_libro": 249
+    },
+    {
+      "id": "bio_133",
+      "tema": "Evolución",
+      "titulo": "Equilibrio de Hardy-Weinberg",
+      "alias": [
+        "genética de poblaciones",
+        "Hardy Weinberg"
+      ],
+      "preguntas": [
+        "¿Puede mantenerse igual la frecuencia de los alelos?"
+      ],
+      "respuesta": "Sí, en un modelo ideal con población muy grande, apareamiento al azar y sin selección, mutaciones ni migración. Sirve para comparar lo esperado con lo observado.",
+      "detalle": "",
+      "pagina_pdf": 246,
+      "pagina_libro": 246
+    },
+    {
+      "id": "bio_140",
+      "tema": "Evolución",
+      "titulo": "Especiación",
+      "alias": [
+        "nuevas especies",
+        "aislamiento geográfico"
+      ],
+      "preguntas": [
+        "¿Cómo aparecen especies nuevas?"
+      ],
+      "respuesta": "Si dos poblaciones quedan separadas, por ejemplo por una montaña, pueden acumular tantas diferencias que dejan de intercambiar genes. Con el tiempo pueden formar especies distintas.",
+      "detalle": "",
+      "pagina_pdf": 251,
+      "pagina_libro": 251
+    },
+    {
+      "id": "bio_139",
+      "tema": "Evolución",
+      "titulo": "Especie",
+      "alias": [
+        "especies",
+        "descendencia fértil"
+      ],
+      "preguntas": [
+        "¿Qué es una especie?"
+      ],
+      "respuesta": "Una forma de reconocer muchas especies es ver si sus miembros pueden reproducirse entre sí y tener descendencia fértil en la naturaleza. Para otros organismos se usan criterios adicionales.",
+      "detalle": "",
+      "pagina_pdf": 250,
+      "pagina_libro": 250
+    },
+    {
+      "id": "bio_120",
+      "tema": "Evolución",
+      "titulo": "Evidencias de la evolución",
+      "alias": [
+        "pruebas",
+        "parentesco"
+      ],
+      "preguntas": [
+        "¿Cómo sabemos que las especies cambian?"
+      ],
+      "respuesta": "Los fósiles, las semejanzas del ADN, la distribución de las especies y las estructuras que comparten aportan pistas que podemos comparar.",
+      "detalle": "",
+      "pagina_pdf": 234,
+      "pagina_libro": 234
+    },
+    {
+      "id": "bio_118",
+      "tema": "Evolución",
+      "titulo": "Evolución biológica",
+      "alias": [
+        "evolucionar",
+        "cambio de especies"
+      ],
+      "preguntas": [
+        "¿Qué es la evolución?"
+      ],
+      "respuesta": "Es el cambio de las características heredables de una población a lo largo de generaciones. Ocurre en poblaciones y puede dar lugar a especies nuevas.",
+      "detalle": "",
+      "pagina_pdf": 229,
+      "pagina_libro": 229
+    },
+    {
+      "id": "bio_128",
+      "tema": "Evolución",
+      "titulo": "Evolución convergente",
+      "alias": [
+        "convergencia",
+        "analogía"
+      ],
+      "preguntas": [
+        "¿Por qué se parecen un tiburón y un delfín?"
+      ],
+      "respuesta": "Sus antepasados desarrollaron de manera independiente formas que facilitan nadar. El tiburón es un pez y el delfín es un mamífero.",
+      "detalle": "",
+      "pagina_pdf": 242,
+      "pagina_libro": 242
+    },
+    {
+      "id": "bio_129",
+      "tema": "Evolución",
+      "titulo": "Evolución divergente",
+      "alias": [
+        "divergencia",
+        "pinzones"
+      ],
+      "preguntas": [
+        "¿Cómo llegan a ser diferentes especies emparentadas?"
+      ],
+      "respuesta": "Poblaciones con un antepasado común pueden acumular diferencias. Por ejemplo, en ambientes con alimentos distintos pueden favorecerse picos de formas diferentes.",
+      "detalle": "",
+      "pagina_pdf": 243,
+      "pagina_libro": 243
+    },
+    {
+      "id": "bio_132",
+      "tema": "Evolución",
+      "titulo": "Extinción",
+      "alias": [
+        "desaparición",
+        "dodo"
+      ],
+      "preguntas": [
+        "¿Qué significa que una especie se extinguió?"
+      ],
+      "respuesta": "Ya no queda ningún individuo vivo de esa especie en el mundo. El dodo, un ave de la isla Mauricio, es un ejemplo.",
+      "detalle": "",
+      "pagina_pdf": 245,
+      "pagina_libro": 245
+    },
+    {
+      "id": "bio_134",
+      "tema": "Evolución",
+      "titulo": "Flujo génico",
+      "alias": [
+        "migración",
+        "flujo de genes"
+      ],
+      "preguntas": [
+        "¿Qué pasa cuando llegan nuevos individuos y tienen crías?"
+      ],
+      "respuesta": "Pueden introducir variantes genéticas en la población que los recibe. Ese intercambio entre poblaciones se llama flujo génico.",
+      "detalle": "",
+      "pagina_pdf": 248,
+      "pagina_libro": 248
+    },
+    {
+      "id": "bio_123",
+      "tema": "Evolución",
+      "titulo": "Fósiles",
+      "alias": [
+        "huellas",
+        "registro fósil",
+        "dinosaurios"
+      ],
+      "preguntas": [
+        "¿Qué es un fósil?"
+      ],
+      "respuesta": "Es un resto o una señal conservada de vida pasada. Un hueso, una hoja marcada en roca o una huella pueden contar cómo era la vida hace mucho tiempo.",
+      "detalle": "",
+      "pagina_pdf": 237,
+      "pagina_libro": 237
+    },
+    {
+      "id": "bio_126",
+      "tema": "Evolución",
+      "titulo": "Homología",
+      "alias": [
+        "ancestro común",
+        "huesos"
+      ],
+      "preguntas": [
+        "¿Qué tienen en común un brazo y un ala de murciélago?"
+      ],
+      "respuesta": "Sus huesos siguen un patrón heredado de antepasados compartidos. Son estructuras homólogas aunque hoy sirvan para tareas distintas.",
+      "detalle": "",
+      "pagina_pdf": 239,
+      "pagina_libro": 239
+    },
+    {
+      "id": "bio_122",
+      "tema": "Evolución",
+      "titulo": "Macroevolución",
+      "alias": [
+        "grandes cambios",
+        "linajes"
+      ],
+      "preguntas": [
+        "¿Qué cambios se observan a lo largo de millones de años?"
+      ],
+      "respuesta": "Se estudian grandes patrones como la aparición de grupos de especies, su diversificación y su desaparición.",
+      "detalle": "",
+      "pagina_pdf": 237,
+      "pagina_libro": 237
+    },
+    {
+      "id": "bio_121",
+      "tema": "Evolución",
+      "titulo": "Microevolución",
+      "alias": [
+        "frecuencia",
+        "variantes"
+      ],
+      "preguntas": [
+        "¿Qué cambios pequeños estudia la evolución?"
+      ],
+      "respuesta": "Estudia cómo cambia la frecuencia de variantes genéticas dentro de una población. Por ejemplo, puede aumentar la proporción de escarabajos de cierto color.",
+      "detalle": "",
+      "pagina_pdf": 236,
+      "pagina_libro": 236
+    },
+    {
+      "id": "bio_131",
+      "tema": "Evolución",
+      "titulo": "Radiación adaptativa",
+      "alias": [
+        "Galápagos",
+        "pinzones"
+      ],
+      "preguntas": [
+        "¿Cómo surgen muchas especies de un antepasado común?"
+      ],
+      "respuesta": "Un grupo puede diversificarse al ocupar distintos ambientes o aprovechar recursos diferentes. Los pinzones de las Galápagos son un ejemplo.",
+      "detalle": "",
+      "pagina_pdf": 244,
+      "pagina_libro": 244
+    },
+    {
+      "id": "bio_137",
+      "tema": "Evolución",
+      "titulo": "Selección natural",
+      "alias": [
+        "camuflaje",
+        "supervivencia"
+      ],
+      "preguntas": [
+        "¿Cómo funciona la selección natural?"
+      ],
+      "respuesta": "Si un rasgo heredable ayuda a dejar más descendientes en cierto ambiente, puede hacerse más común. Por ejemplo, insectos mejor camuflados pueden escapar de más aves y dejar más crías.",
+      "detalle": "",
+      "pagina_pdf": 250,
+      "pagina_libro": 250
+    },
+    {
+      "id": "bio_072",
+      "tema": "Fotosíntesis",
+      "titulo": "Ciclo de Calvin",
+      "alias": [
+        "fijación del carbono",
+        "fase oscura",
+        "CO2"
+      ],
+      "preguntas": [
+        "¿Cómo se convierte el carbono del aire en alimento?"
+      ],
+      "respuesta": "La planta incorpora carbono del dióxido de carbono a moléculas pequeñas. Usa energía de la fase luminosa para formar piezas con las que construye azúcares.",
+      "detalle": "",
+      "pagina_pdf": 171,
+      "pagina_libro": 171
+    },
+    {
+      "id": "bio_069",
+      "tema": "Fotosíntesis",
+      "titulo": "clorofila",
+      "alias": [
+        "Pigmento",
+        "hojas verdes",
+        "color verde"
+      ],
+      "preguntas": [
+        "¿Por qué las hojas son verdes?"
+      ],
+      "respuesta": "La clorofila es un pigmento que capta luz para la fotosíntesis. Absorbe sobre todo luz roja y azul. Parte de la luz verde llega a nuestros ojos.",
+      "detalle": "La clorofila es el pigmento verde que capta la luz necesaria para la fotosíntesis.",
+      "pagina_pdf": 169,
+      "pagina_libro": 169
+    },
+    {
+      "id": "bio_070",
+      "tema": "Fotosíntesis",
+      "titulo": "Cloroplastos",
+      "alias": [
+        "cloroplasto",
+        "hojas"
+      ],
+      "preguntas": [
+        "¿Dónde ocurre la fotosíntesis en las plantas?"
+      ],
+      "respuesta": "Ocurre en los cloroplastos, pequeñas estructuras de las células verdes que contienen clorofila. Son abundantes en las hojas.",
+      "detalle": "",
+      "pagina_pdf": 169,
+      "pagina_libro": 169
+    },
+    {
+      "id": "bio_071",
+      "tema": "Fotosíntesis",
+      "titulo": "Fase luminosa",
+      "alias": [
+        "fotólisis",
+        "tilacoides",
+        "luz"
+      ],
+      "preguntas": [
+        "¿De dónde sale el oxígeno de las plantas?"
+      ],
+      "respuesta": "La energía de la luz permite separar moléculas de agua. Se libera oxígeno y se forman ATP y NADPH, que ayudan a fabricar azúcares.",
+      "detalle": "",
+      "pagina_pdf": 170,
+      "pagina_libro": 170
+    },
+    {
+      "id": "bio_068",
+      "tema": "Fotosíntesis",
+      "titulo": "fotosíntesis",
+      "alias": [
+        "Proceso biológico",
+        "alimentación de las plantas",
+        "qué comen las plantas",
+        "fotosintesis",
+        "luz solar"
+      ],
+      "preguntas": [
+        "¿Cómo fabrican las plantas su alimento?"
+      ],
+      "respuesta": "Las plantas usan la energía de la luz para fabricar azúcares con agua y dióxido de carbono del aire. En el proceso liberan oxígeno. Así pueden crecer y almacenar energía.",
+      "detalle": "Durante la fotosíntesis, las plantas usan luz, agua y dióxido de carbono para fabricar alimento y liberar oxígeno.",
+      "pagina_pdf": 169,
+      "pagina_libro": 169
+    },
+    {
+      "id": "bio_073",
+      "tema": "Fotosíntesis",
+      "titulo": "Plantas C4",
+      "alias": [
+        "maíz",
+        "vía C4"
+      ],
+      "preguntas": [
+        "¿Qué tienen de especial el maíz y la caña de azúcar?"
+      ],
+      "respuesta": "Primero capturan carbono en moléculas de cuatro carbonos. Así concentran dióxido de carbono cerca del ciclo de Calvin, algo útil en ambientes cálidos y luminosos.",
+      "detalle": "",
+      "pagina_pdf": 172,
+      "pagina_libro": 172
+    },
+    {
+      "id": "bio_074",
+      "tema": "Fotosíntesis",
+      "titulo": "Respiración de las plantas",
+      "alias": [
+        "plantas de noche",
+        "respiran las plantas"
+      ],
+      "preguntas": [
+        "¿Las plantas respiran de noche?"
+      ],
+      "respuesta": "Sí. Las plantas realizan respiración celular de día y de noche para obtener energía de los azúcares. La fotosíntesis necesita luz.",
+      "detalle": "",
+      "pagina_pdf": 169,
+      "pagina_libro": 169
+    },
+    {
+      "id": "bio_102",
+      "tema": "Herencia",
+      "titulo": "Alelos",
+      "alias": [
+        "homocigoto",
+        "heterocigoto"
+      ],
+      "preguntas": [
+        "¿Qué son los alelos?"
+      ],
+      "respuesta": "Son versiones de un mismo gen. En muchos genes recibimos una versión de cada progenitor. Si son iguales decimos homocigoto y si son distintas, heterocigoto.",
+      "detalle": "",
+      "pagina_pdf": 212,
+      "pagina_libro": 212
+    },
+    {
+      "id": "bio_106",
+      "tema": "Herencia",
+      "titulo": "Distribución independiente",
+      "alias": [
+        "segunda ley",
+        "independencia"
+      ],
+      "preguntas": [
+        "¿Se heredan juntos todos los rasgos?"
+      ],
+      "respuesta": "Los alelos de genes situados en cromosomas distintos suelen repartirse de manera independiente. Heredar una variante de uno no determina cuál se recibe del otro.",
+      "detalle": "",
+      "pagina_pdf": 213,
+      "pagina_libro": 213
+    },
+    {
+      "id": "bio_109",
+      "tema": "Herencia",
+      "titulo": "Dominancia incompleta y codominancia",
+      "alias": [
+        "codominancia",
+        "grupo sanguíneo",
+        "flores rosadas"
+      ],
+      "preguntas": [
+        "¿Siempre se oculta uno de los alelos?"
+      ],
+      "respuesta": "A veces aparece un rasgo intermedio, como flores rosadas en ciertos cruces de flores rojas y blancas. En la codominancia se manifiestan ambos, como A y B en la sangre AB.",
+      "detalle": "",
+      "pagina_pdf": 215,
+      "pagina_libro": 215
+    },
+    {
+      "id": "bio_103",
+      "tema": "Herencia",
+      "titulo": "Dominante y recesivo",
+      "alias": [
+        "dominancia",
+        "recesivo"
+      ],
+      "preguntas": [
+        "¿Qué significa que un alelo sea dominante?"
+      ],
+      "respuesta": "En la dominancia completa, una copia del alelo dominante basta para que se observe ese rasgo. El recesivo puede quedar oculto y reaparecer en otra generación.",
+      "detalle": "",
+      "pagina_pdf": 212,
+      "pagina_libro": 212
+    },
+    {
+      "id": "bio_100",
+      "tema": "Herencia",
+      "titulo": "Genética",
+      "alias": [
+        "herencia genética",
+        "parecido",
+        "padres"
+      ],
+      "preguntas": [
+        "¿Por qué me parezco a mi familia?"
+      ],
+      "respuesta": "La genética estudia cómo se transmiten características entre generaciones. Heredamos variantes de genes y el ambiente también influye en muchos rasgos.",
+      "detalle": "",
+      "pagina_pdf": 211,
+      "pagina_libro": 211
+    },
+    {
+      "id": "bio_104",
+      "tema": "Herencia",
+      "titulo": "Genotipo y fenotipo",
+      "alias": [
+        "genotipo",
+        "fenotipo",
+        "rasgos"
+      ],
+      "preguntas": [
+        "¿Qué diferencia hay entre genotipo y fenotipo?"
+      ],
+      "respuesta": "El genotipo describe las variantes genéticas. El fenotipo reúne características observables. Dos plantas con genes parecidos pueden alcanzar alturas distintas si reciben diferente cantidad de agua.",
+      "detalle": "",
+      "pagina_pdf": 212,
+      "pagina_libro": 212
+    },
+    {
+      "id": "bio_101",
+      "tema": "Herencia",
+      "titulo": "Gregor Mendel",
+      "alias": [
+        "guisantes",
+        "arvejas",
+        "leyes de Mendel"
+      ],
+      "preguntas": [
+        "¿Quién fue Mendel?"
+      ],
+      "respuesta": "Estudió cómo pasaban rasgos de una generación de plantas de arveja a otra. Al contar semillas y comparar sus características encontró patrones de herencia.",
+      "detalle": "",
+      "pagina_pdf": 211,
+      "pagina_libro": 211
+    },
+    {
+      "id": "bio_108",
+      "tema": "Herencia",
+      "titulo": "Herencia ligada al sexo",
+      "alias": [
+        "cromosoma X",
+        "daltonismo"
+      ],
+      "preguntas": [
+        "¿Qué tiene de especial un gen del cromosoma X?"
+      ],
+      "respuesta": "Su transmisión depende de qué cromosomas sexuales se heredan. Algunas formas de daltonismo siguen este patrón.",
+      "detalle": "",
+      "pagina_pdf": 214,
+      "pagina_libro": 214
+    },
+    {
+      "id": "bio_110",
+      "tema": "Herencia",
+      "titulo": "Herencia poligénica",
+      "alias": [
+        "altura",
+        "estatura",
+        "muchos genes"
+      ],
+      "preguntas": [
+        "¿Un solo gen decide cuánto voy a medir?"
+      ],
+      "respuesta": "Muchos genes influyen en la estatura. También intervienen factores del ambiente, como la alimentación durante el crecimiento.",
+      "detalle": "",
+      "pagina_pdf": 216,
+      "pagina_libro": 216
+    },
+    {
+      "id": "bio_107",
+      "tema": "Herencia",
+      "titulo": "Ligamiento genético",
+      "alias": [
+        "genes ligados",
+        "mismo cromosoma"
+      ],
+      "preguntas": [
+        "¿Qué genes suelen viajar juntos?"
+      ],
+      "respuesta": "Los genes que están cerca en un mismo cromosoma tienden a heredarse juntos. La recombinación puede separarlos.",
+      "detalle": "",
+      "pagina_pdf": 214,
+      "pagina_libro": 214
+    },
+    {
+      "id": "bio_105",
+      "tema": "Herencia",
+      "titulo": "Segregación",
+      "alias": [
+        "primera ley",
+        "separación"
+      ],
+      "preguntas": [
+        "¿Por qué un gameto recibe solo un alelo de cada par?"
+      ],
+      "respuesta": "Al formarse los gametos, las dos versiones de un gen se separan. Cada gameto recibe una de ellas. Es la ley de segregación de Mendel.",
+      "detalle": "",
+      "pagina_pdf": 212,
+      "pagina_libro": 212
+    },
+    {
+      "id": "bio_051",
+      "tema": "La célula",
+      "titulo": "Aparato de Golgi",
+      "alias": [
+        "Golgi",
+        "empaquetar"
+      ],
+      "preguntas": [
+        "¿Cómo se reparten los productos de la célula?"
+      ],
+      "respuesta": "El aparato de Golgi modifica y clasifica moléculas. Las envía en pequeñas bolsas llamadas vesículas hacia distintos destinos.",
+      "detalle": "",
+      "pagina_pdf": 133,
+      "pagina_libro": 133
+    },
+    {
+      "id": "bio_040",
+      "tema": "La célula",
+      "titulo": "célula",
+      "alias": [
+        "Unidad de vida",
+        "células",
+        "unidad de la vida"
+      ],
+      "preguntas": [
+        "¿Qué es una célula?"
+      ],
+      "respuesta": "Es la unidad más pequeña de la vida. Tiene una membrana que la separa del exterior. Una bacteria es una sola célula y tu cuerpo reúne muchísimas.",
+      "detalle": "La célula es la unidad más pequeña de los seres vivos. Si se estirara por completo, el ADN de una célula humana mediría cerca de 2 metros, aunque cabe en su núcleo.",
+      "pagina_pdf": 127,
+      "pagina_libro": 127
+    },
+    {
+      "id": "bio_045",
+      "tema": "La célula",
+      "titulo": "Célula animal y vegetal",
+      "alias": [
+        "diferencias",
+        "célula vegetal",
+        "célula animal"
+      ],
+      "preguntas": [
+        "¿En qué se diferencian las células animales y vegetales?"
+      ],
+      "respuesta": "Ambas tienen membrana y suelen tener núcleo. La vegetal posee pared celular y suele tener una gran vacuola. Sus partes verdes tienen cloroplastos. La animal carece de pared y cloroplastos.",
+      "detalle": "",
+      "pagina_pdf": 133,
+      "pagina_libro": 133
+    },
+    {
+      "id": "bio_047",
+      "tema": "La célula",
+      "titulo": "Citoplasma",
+      "alias": [
+        "citosol",
+        "interior"
+      ],
+      "preguntas": [
+        "¿Qué hay entre el núcleo y la membrana?"
+      ],
+      "respuesta": "El citoplasma incluye un líquido llamado citosol y estructuras celulares. Allí suceden muchas reacciones necesarias para vivir.",
+      "detalle": "",
+      "pagina_pdf": 133,
+      "pagina_libro": 133
+    },
+    {
+      "id": "bio_056",
+      "tema": "La célula",
+      "titulo": "Difusión",
+      "alias": [
+        "transporte pasivo",
+        "concentración"
+      ],
+      "preguntas": [
+        "¿Cómo se reparte un olor por una habitación?"
+      ],
+      "respuesta": "Las moléculas se mueven y tienden a repartirse desde donde hay más hacia donde hay menos. En las células, la difusión es un transporte pasivo.",
+      "detalle": "",
+      "pagina_pdf": 142,
+      "pagina_libro": 142
+    },
+    {
+      "id": "bio_059",
+      "tema": "La célula",
+      "titulo": "Endocitosis y exocitosis",
+      "alias": [
+        "vesículas",
+        "endocitosis",
+        "exocitosis"
+      ],
+      "preguntas": [
+        "¿Cómo entran y salen paquetes grandes de la célula?"
+      ],
+      "respuesta": "En la endocitosis la membrana rodea material y forma una bolsa hacia dentro. En la exocitosis una bolsa se une a la membrana y libera su contenido afuera.",
+      "detalle": "",
+      "pagina_pdf": 143,
+      "pagina_libro": 143
+    },
+    {
+      "id": "bio_044",
+      "tema": "La célula",
+      "titulo": "Eucariotas",
+      "alias": [
+        "eucarionte",
+        "núcleo celular"
+      ],
+      "preguntas": [
+        "¿Qué células tienen núcleo?"
+      ],
+      "respuesta": "Las células eucariotas suelen guardar la mayor parte de su ADN en un núcleo. Los animales, las plantas y los hongos son eucariotas.",
+      "detalle": "",
+      "pagina_pdf": 133,
+      "pagina_libro": 133
+    },
+    {
+      "id": "bio_052",
+      "tema": "La célula",
+      "titulo": "Lisosomas",
+      "alias": [
+        "reciclaje",
+        "digestión celular"
+      ],
+      "preguntas": [
+        "¿Cómo recicla la célula sus partes gastadas?"
+      ],
+      "respuesta": "Los lisosomas contienen enzimas que descomponen materiales. La célula puede reutilizar muchas de las piezas resultantes.",
+      "detalle": "",
+      "pagina_pdf": 133,
+      "pagina_libro": 133
+    },
+    {
+      "id": "bio_055",
+      "tema": "La célula",
+      "titulo": "Membrana celular",
+      "alias": [
+        "membrana plasmática",
+        "bicapa"
+      ],
+      "preguntas": [
+        "¿Qué controla lo que entra y sale de la célula?"
+      ],
+      "respuesta": "Una capa flexible de lípidos y proteínas rodea la célula. Deja pasar algunas sustancias y regula el paso de otras.",
+      "detalle": "",
+      "pagina_pdf": 139,
+      "pagina_libro": 139
+    },
+    {
+      "id": "bio_041",
+      "tema": "La célula",
+      "titulo": "Microscopio",
+      "alias": [
+        "Hooke",
+        "Leeuwenhoek"
+      ],
+      "preguntas": [
+        "¿Cómo podemos ver las células?"
+      ],
+      "respuesta": "El microscopio permite distinguir detalles diminutos. Robert Hooke observó pequeñas cavidades en el corcho y las llamó células.",
+      "detalle": "",
+      "pagina_pdf": 130,
+      "pagina_libro": 130
+    },
+    {
+      "id": "bio_048",
+      "tema": "La célula",
+      "titulo": "Mitocondrias",
+      "alias": [
+        "energía celular",
+        "respiración"
+      ],
+      "preguntas": [
+        "¿Para qué sirve la mitocondria?"
+      ],
+      "respuesta": "Ayuda a transformar la energía de los nutrientes en ATP que la célula puede usar. Las plantas también tienen mitocondrias.",
+      "detalle": "",
+      "pagina_pdf": 133,
+      "pagina_libro": 133
+    },
+    {
+      "id": "bio_046",
+      "tema": "La célula",
+      "titulo": "Núcleo celular",
+      "alias": [
+        "núcleo",
+        "envoltura nuclear"
+      ],
+      "preguntas": [
+        "¿Dónde se guarda el ADN de la célula?"
+      ],
+      "respuesta": "En las células eucariotas, el núcleo protege la mayor parte del ADN. Tiene una envoltura con poros por los que pasan ciertas moléculas.",
+      "detalle": "",
+      "pagina_pdf": 133,
+      "pagina_libro": 133
+    },
+    {
+      "id": "bio_057",
+      "tema": "La célula",
+      "titulo": "Ósmosis",
+      "alias": [
+        "pasas",
+        "osmosis",
+        "agua"
+      ],
+      "preguntas": [
+        "¿Por qué se hincha una pasa en agua?"
+      ],
+      "respuesta": "El agua puede cruzar una membrana que limita el paso de algunas sustancias. Tiende a ir hacia el lado con mayor concentración de esas sustancias, como el interior de la pasa.",
+      "detalle": "",
+      "pagina_pdf": 142,
+      "pagina_libro": 142
+    },
+    {
+      "id": "bio_054",
+      "tema": "La célula",
+      "titulo": "Pared celular",
+      "alias": [
+        "celulosa",
+        "soporte"
+      ],
+      "preguntas": [
+        "¿Qué da firmeza a las células vegetales?"
+      ],
+      "respuesta": "Una capa resistente rodea su membrana. En las plantas contiene celulosa y ayuda a conservar la forma de la célula.",
+      "detalle": "",
+      "pagina_pdf": 133,
+      "pagina_libro": 133
+    },
+    {
+      "id": "bio_043",
+      "tema": "La célula",
+      "titulo": "Procariotas",
+      "alias": [
+        "bacteria",
+        "arquea",
+        "nucleoide"
+      ],
+      "preguntas": [
+        "¿Tienen núcleo las bacterias?"
+      ],
+      "respuesta": "Las bacterias y las arqueas son procariotas. Su ADN se encuentra en una región de la célula sin una membrana nuclear alrededor.",
+      "detalle": "",
+      "pagina_pdf": 133,
+      "pagina_libro": 133
+    },
+    {
+      "id": "bio_050",
+      "tema": "La célula",
+      "titulo": "Retículo endoplasmático",
+      "alias": [
+        "retículo liso",
+        "retículo rugoso"
+      ],
+      "preguntas": [
+        "¿Por qué hay un retículo rugoso y otro liso?"
+      ],
+      "respuesta": "El rugoso tiene ribosomas y ayuda a fabricar ciertas proteínas. El liso participa en la fabricación de lípidos, entre otras tareas.",
+      "detalle": "",
+      "pagina_pdf": 133,
+      "pagina_libro": 133
+    },
+    {
+      "id": "bio_049",
+      "tema": "La célula",
+      "titulo": "Ribosomas",
+      "alias": [
+        "ribosoma",
+        "fábrica de proteínas"
+      ],
+      "preguntas": [
+        "¿Dónde se fabrican las proteínas?"
+      ],
+      "respuesta": "Los ribosomas leen instrucciones del ARN mensajero y unen aminoácidos en el orden indicado.",
+      "detalle": "",
+      "pagina_pdf": 133,
+      "pagina_libro": 133
+    },
+    {
+      "id": "bio_042",
+      "tema": "La célula",
+      "titulo": "Teoría celular",
+      "alias": [
+        "origen de las células",
+        "teoría"
+      ],
+      "preguntas": [
+        "¿Qué dice la teoría celular?"
+      ],
+      "respuesta": "Todos los seres vivos están formados por una o más células. La célula es la unidad básica de la vida y cada célula actual procede de otra.",
+      "detalle": "",
+      "pagina_pdf": 130,
+      "pagina_libro": 130
+    },
+    {
+      "id": "bio_058",
+      "tema": "La célula",
+      "titulo": "Transporte activo",
+      "alias": [
+        "bombas",
+        "energía"
+      ],
+      "preguntas": [
+        "¿Cómo mueve la célula sustancias contra su tendencia natural?"
+      ],
+      "respuesta": "Usa energía y proteínas de transporte. Así puede acumular una sustancia donde ya hay mucha, como al subir agua con una bomba.",
+      "detalle": "",
+      "pagina_pdf": 142,
+      "pagina_libro": 142
+    },
+    {
+      "id": "bio_053",
+      "tema": "La célula",
+      "titulo": "Vacuola",
+      "alias": [
+        "marchitar",
+        "turgencia"
+      ],
+      "preguntas": [
+        "¿Por qué se marchita una planta sin agua?"
+      ],
+      "respuesta": "La gran vacuola vegetal guarda agua y ayuda a mantener la presión contra la pared celular. Cuando pierde agua, las hojas pueden quedar flácidas.",
+      "detalle": "",
+      "pagina_pdf": 133,
+      "pagina_libro": 133
+    },
+    {
+      "id": "bio_001",
+      "tema": "La vida",
+      "titulo": "Biología",
+      "alias": [
+        "biólogo",
+        "ciencia de la vida"
+      ],
+      "preguntas": [
+        "¿Qué estudia la biología?"
+      ],
+      "respuesta": "Estudia los seres vivos, cómo funcionan, de dónde vienen y cómo se relacionan. Investigar por qué germina una semilla es hacer biología.",
+      "detalle": "",
+      "pagina_pdf": 31,
+      "pagina_libro": 31
+    },
+    {
+      "id": "bio_005",
+      "tema": "La vida",
+      "titulo": "Hipótesis",
+      "alias": [
+        "predicción",
+        "pruebas"
+      ],
+      "preguntas": [
+        "¿Qué es una hipótesis?"
+      ],
+      "respuesta": "Es una posible explicación que podemos poner a prueba. Si una planta se inclina hacia la ventana, podemos preguntar si crece hacia la luz.",
+      "detalle": "",
+      "pagina_pdf": 32,
+      "pagina_libro": 32
+    },
+    {
+      "id": "bio_003",
+      "tema": "La vida",
+      "titulo": "Homeostasis",
+      "alias": [
+        "temperatura",
+        "equilibrio interno"
+      ],
+      "preguntas": [
+        "¿Por qué sudamos cuando hace calor?"
+      ],
+      "respuesta": "El cuerpo intenta mantener estables sus condiciones internas. Al evaporarse, el sudor ayuda a enfriar la piel. Ese equilibrio se llama homeostasis.",
+      "detalle": "",
+      "pagina_pdf": 25,
+      "pagina_libro": 25
+    },
+    {
+      "id": "bio_004",
+      "tema": "La vida",
+      "titulo": "Método científico",
+      "alias": [
+        "experimento",
+        "investigar"
+      ],
+      "preguntas": [
+        "¿Cómo investigan los científicos?"
+      ],
+      "respuesta": "Observan, hacen preguntas, proponen explicaciones y las comparan con pruebas. Si los datos contradicen su idea, la revisan.",
+      "detalle": "",
+      "pagina_pdf": 32,
+      "pagina_libro": 32
+    },
+    {
+      "id": "bio_002",
+      "tema": "La vida",
+      "titulo": "Seres vivos",
+      "alias": [
+        "vida",
+        "organismos"
+      ],
+      "preguntas": [
+        "¿Cómo sé si algo tiene vida?"
+      ],
+      "respuesta": "Los seres vivos están formados por células, usan energía y responden a su entorno. Una planta está viva aunque permanezca en el mismo lugar.",
+      "detalle": "",
+      "pagina_pdf": 25,
+      "pagina_libro": 25
+    },
+    {
+      "id": "bio_099",
+      "tema": "Meiosis y ciclos de vida",
+      "titulo": "Ciclos de vida",
+      "alias": [
+        "haploide",
+        "diploide",
+        "alternancia"
+      ],
+      "preguntas": [
+        "¿Qué significan haploide y diploide?"
+      ],
+      "respuesta": "Una célula haploide tiene un juego de cromosomas y una diploide tiene dos. En las plantas se alternan generaciones con uno y dos juegos.",
+      "detalle": "",
+      "pagina_pdf": 207,
+      "pagina_libro": 207
+    },
+    {
+      "id": "bio_096",
+      "tema": "Meiosis y ciclos de vida",
+      "titulo": "Cromosomas",
+      "alias": [
+        "cromosoma",
+        "46",
+        "23 pares"
+      ],
+      "preguntas": [
+        "¿Cuántos cromosomas tenemos?"
+      ],
+      "respuesta": "Un cromosoma es ADN organizado con proteínas. La mayoría de las células humanas con núcleo tienen 46 cromosomas, en 23 pares. Los gametos suelen tener 23.",
+      "detalle": "",
+      "pagina_pdf": 205,
+      "pagina_libro": 205
+    },
+    {
+      "id": "bio_097",
+      "tema": "Meiosis y ciclos de vida",
+      "titulo": "Gametos y fecundación",
+      "alias": [
+        "óvulo",
+        "espermatozoide",
+        "cigoto",
+        "fecundación"
+      ],
+      "preguntas": [
+        "¿Qué pasa cuando se unen el óvulo y el espermatozoide?"
+      ],
+      "respuesta": "Estas células reproductoras se llaman gametos. Al unirse forman una primera célula llamada cigoto, que recibe un juego de cromosomas de cada gameto.",
+      "detalle": "",
+      "pagina_pdf": 205,
+      "pagina_libro": 205
+    },
+    {
+      "id": "bio_094",
+      "tema": "Meiosis y ciclos de vida",
+      "titulo": "Meiosis",
+      "alias": [
+        "división reduccional",
+        "reproducción sexual"
+      ],
+      "preguntas": [
+        "¿Para qué sirve la meiosis?"
+      ],
+      "respuesta": "Reduce a la mitad el número de juegos de cromosomas mediante dos divisiones. En los seres humanos permite formar óvulos y espermatozoides y favorece la diversidad.",
+      "detalle": "",
+      "pagina_pdf": 205,
+      "pagina_libro": 205
+    },
+    {
+      "id": "bio_095",
+      "tema": "Meiosis y ciclos de vida",
+      "titulo": "Mitosis y meiosis",
+      "alias": [
+        "comparación",
+        "diferencia entre meiosis y mitosis"
+      ],
+      "preguntas": [
+        "¿Cuál es la diferencia entre mitosis y meiosis?"
+      ],
+      "respuesta": "La mitosis conserva el número de cromosomas en cada núcleo nuevo. La meiosis reduce ese número a la mitad y suele generar combinaciones genéticas distintas.",
+      "detalle": "",
+      "pagina_pdf": 205,
+      "pagina_libro": 205
+    },
+    {
+      "id": "bio_093",
+      "tema": "Meiosis y ciclos de vida",
+      "titulo": "Mutaciones heredables",
+      "alias": [
+        "herencia",
+        "mutación somática"
+      ],
+      "preguntas": [
+        "¿Se heredan todos los cambios del ADN?"
+      ],
+      "respuesta": "En las personas, un cambio puede pasar a un hijo si está en el óvulo o el espermatozoide que lo origina. Un cambio limitado a una célula de la piel no pasa así.",
+      "detalle": "",
+      "pagina_pdf": 204,
+      "pagina_libro": 204
+    },
+    {
+      "id": "bio_098",
+      "tema": "Meiosis y ciclos de vida",
+      "titulo": "Recombinación",
+      "alias": [
+        "entrecruzamiento",
+        "crossing over"
+      ],
+      "preguntas": [
+        "¿Cómo se mezclan los genes en la meiosis?"
+      ],
+      "respuesta": "Los cromosomas de un mismo par pueden intercambiar fragmentos de ADN. Así aparecen combinaciones nuevas de variantes que ya existían.",
+      "detalle": "",
+      "pagina_pdf": 206,
+      "pagina_libro": 206
+    },
+    {
+      "id": "bio_092",
+      "tema": "Meiosis y ciclos de vida",
+      "titulo": "Variabilidad genética",
+      "alias": [
+        "hermanos",
+        "diversidad genética"
+      ],
+      "preguntas": [
+        "¿Por qué los hermanos suelen ser diferentes?"
+      ],
+      "respuesta": "Cada hijo recibe una combinación de variantes genéticas de sus padres. Además, las experiencias y el ambiente también influyen en cómo se desarrolla.",
+      "detalle": "",
+      "pagina_pdf": 204,
+      "pagina_libro": 204
+    },
+    {
+      "id": "bio_061",
+      "tema": "Metabolismo",
+      "titulo": "ATP",
+      "alias": [
+        "adenosín trifosfato",
+        "energía"
+      ],
+      "preguntas": [
+        "¿Cómo usa energía una célula?"
+      ],
+      "respuesta": "El ATP es una molécula que transfiere energía a tareas como mover músculos o transportar sustancias. Las células lo vuelven a formar continuamente.",
+      "detalle": "",
+      "pagina_pdf": 147,
+      "pagina_libro": 147
+    },
+    {
+      "id": "bio_065",
+      "tema": "Metabolismo",
+      "titulo": "Ciclo de Krebs",
+      "alias": [
+        "ácido cítrico",
+        "citrato"
+      ],
+      "preguntas": [
+        "¿Qué pasa en el ciclo de Krebs?"
+      ],
+      "respuesta": "Una serie de reacciones libera dióxido de carbono y carga moléculas que llevan energía a la siguiente etapa de la respiración. También se recupera la molécula que inicia el ciclo.",
+      "detalle": "",
+      "pagina_pdf": 154,
+      "pagina_libro": 154
+    },
+    {
+      "id": "bio_064",
+      "tema": "Metabolismo",
+      "titulo": "Fermentación",
+      "alias": [
+        "levadura",
+        "pan",
+        "yogur",
+        "láctica"
+      ],
+      "preguntas": [
+        "¿Por qué se infla la masa del pan?"
+      ],
+      "respuesta": "Al fermentar azúcares, las levaduras liberan dióxido de carbono. Las burbujas quedan atrapadas en la masa y la hacen crecer. Otra fermentación da al yogur su sabor ácido.",
+      "detalle": "",
+      "pagina_pdf": 153,
+      "pagina_libro": 153
+    },
+    {
+      "id": "bio_066",
+      "tema": "Metabolismo",
+      "titulo": "Fosforilación oxidativa",
+      "alias": [
+        "cadena respiratoria",
+        "ATP sintasa"
+      ],
+      "preguntas": [
+        "¿Cómo se fabrica gran parte del ATP en las mitocondrias?"
+      ],
+      "respuesta": "Una cadena de transporte de electrones ayuda a acumular protones a un lado de una membrana. Cuando regresan por una proteína llamada ATP sintasa, esta produce ATP.",
+      "detalle": "",
+      "pagina_pdf": 158,
+      "pagina_libro": 158
+    },
+    {
+      "id": "bio_063",
+      "tema": "Metabolismo",
+      "titulo": "Glucólisis",
+      "alias": [
+        "piruvato",
+        "glucolisis"
+      ],
+      "preguntas": [
+        "¿Cómo empieza la célula a aprovechar la glucosa?"
+      ],
+      "respuesta": "En el citoplasma, una glucosa se divide en dos moléculas de piruvato. La célula gana un poco de ATP. Esta etapa puede ocurrir sin oxígeno.",
+      "detalle": "",
+      "pagina_pdf": 149,
+      "pagina_libro": 149
+    },
+    {
+      "id": "bio_060",
+      "tema": "Metabolismo",
+      "titulo": "Metabolismo",
+      "alias": [
+        "anabolismo",
+        "catabolismo"
+      ],
+      "preguntas": [
+        "¿Qué es el metabolismo?"
+      ],
+      "respuesta": "Es el conjunto de reacciones que mantienen viva a una célula. Algunas desarman moléculas para aprovechar su energía y otras construyen materiales nuevos.",
+      "detalle": "",
+      "pagina_pdf": 147,
+      "pagina_libro": 147
+    },
+    {
+      "id": "bio_067",
+      "tema": "Metabolismo",
+      "titulo": "Oxidación de grasas",
+      "alias": [
+        "beta oxidación",
+        "ácidos grasos"
+      ],
+      "preguntas": [
+        "¿Cómo se aprovecha la grasa almacenada?"
+      ],
+      "respuesta": "Las células pueden separar los ácidos grasos en fragmentos pequeños que entran en rutas de obtención de energía.",
+      "detalle": "",
+      "pagina_pdf": 161,
+      "pagina_libro": 161
+    },
+    {
+      "id": "bio_062",
+      "tema": "Metabolismo",
+      "titulo": "Respiración celular",
+      "alias": [
+        "respirar",
+        "oxígeno",
+        "aeróbica"
+      ],
+      "preguntas": [
+        "¿Para qué necesitamos oxígeno?"
+      ],
+      "respuesta": "En la respiración celular aeróbica, las células aprovechan los nutrientes y el oxígeno para producir ATP. También se forman agua y dióxido de carbono.",
+      "detalle": "",
+      "pagina_pdf": 147,
+      "pagina_libro": 147
+    },
+    {
+      "id": "bio_038",
+      "tema": "Origen de la vida",
+      "titulo": "Endosimbiosis",
+      "alias": [
+        "simbiosis",
+        "origen eucariota"
+      ],
+      "preguntas": [
+        "¿De dónde vienen las mitocondrias y los cloroplastos?"
+      ],
+      "respuesta": "Sus antepasados fueron bacterias que vivieron dentro de otras células. Con el paso de muchas generaciones se volvieron partes de ellas. Todavía conservan ADN propio.",
+      "detalle": "",
+      "pagina_pdf": 122,
+      "pagina_libro": 122
+    },
+    {
+      "id": "bio_035",
+      "tema": "Origen de la vida",
+      "titulo": "Generación espontánea",
+      "alias": [
+        "Redi",
+        "Pasteur",
+        "biogénesis"
+      ],
+      "preguntas": [
+        "¿Los gusanos nacen de la carne?"
+      ],
+      "respuesta": "Las larvas que aparecen en la carne expuesta nacen de huevos de moscas. Observaciones como esta ayudaron a descartar la antigua idea de la generación espontánea.",
+      "detalle": "",
+      "pagina_pdf": 112,
+      "pagina_libro": 112
+    },
+    {
+      "id": "bio_039",
+      "tema": "Origen de la vida",
+      "titulo": "Multicelularidad",
+      "alias": [
+        "pluricelular",
+        "especialización"
+      ],
+      "preguntas": [
+        "¿Cómo pueden vivir juntas tantas células?"
+      ],
+      "respuesta": "En un organismo multicelular las células cooperan y pueden especializarse. En tu cuerpo, unas transmiten señales y otras se contraen para moverte.",
+      "detalle": "",
+      "pagina_pdf": 122,
+      "pagina_libro": 122
+    },
+    {
+      "id": "bio_036",
+      "tema": "Origen de la vida",
+      "titulo": "Mundo de ARN",
+      "alias": [
+        "primer ADN",
+        "ribozima"
+      ],
+      "preguntas": [
+        "¿Por qué se piensa que el ARN pudo aparecer antes del ADN?"
+      ],
+      "respuesta": "El ARN puede guardar información y algunas moléculas de ARN aceleran reacciones. Esa doble capacidad inspira una hipótesis sobre la vida temprana.",
+      "detalle": "",
+      "pagina_pdf": 121,
+      "pagina_libro": 121
+    },
+    {
+      "id": "bio_034",
+      "tema": "Origen de la vida",
+      "titulo": "Origen de la vida",
+      "alias": [
+        "abiogénesis",
+        "primera vida"
+      ],
+      "preguntas": [
+        "¿Cómo apareció la vida en la Tierra?"
+      ],
+      "respuesta": "Todavía se investiga. Una posibilidad es que moléculas sencillas formaran sistemas cada vez más complejos, capaces de mantenerse y copiar información.",
+      "detalle": "",
+      "pagina_pdf": 112,
+      "pagina_libro": 112
+    },
+    {
+      "id": "bio_037",
+      "tema": "Origen de la vida",
+      "titulo": "Primeras células",
+      "alias": [
+        "protocélulas",
+        "vida primitiva"
+      ],
+      "preguntas": [
+        "¿Cómo eran las primeras células?"
+      ],
+      "respuesta": "Probablemente eran muy sencillas y microscópicas. Una envoltura permitía separar su interior del ambiente. Aún se investiga cómo surgieron.",
+      "detalle": "",
+      "pagina_pdf": 121,
+      "pagina_libro": 121
+    },
+    {
+      "id": "",
+      "tema": "Parte de la planta",
+      "titulo": "raíz",
+      "alias": [],
+      "preguntas": [],
+      "respuesta": "La raíz fija la planta al suelo y absorbe agua y minerales.",
+      "detalle": ""
+    },
+    {
+      "id": "",
+      "tema": "Proceso biológico",
+      "titulo": "polinización",
+      "alias": [],
+      "preguntas": [],
+      "respuesta": "La polinización traslada polen entre flores y permite que muchas plantas formen semillas.",
+      "detalle": ""
+    },
+    {
+      "id": "bio_019",
+      "tema": "Química de la vida",
+      "titulo": "Ácidos nucleicos",
+      "alias": [
+        "nucleótidos",
+        "material genético"
+      ],
+      "preguntas": [
+        "¿Qué tienen en común el ADN y el ARN?"
+      ],
+      "respuesta": "Ambos son cadenas de piezas llamadas nucleótidos. El ADN guarda instrucciones y distintos tipos de ARN ayudan a utilizarlas.",
+      "detalle": "",
+      "pagina_pdf": 64,
+      "pagina_libro": 64
+    },
+    {
+      "id": "bio_011",
+      "tema": "Química de la vida",
+      "titulo": "Agua",
+      "alias": [
+        "beber",
+        "disolvente"
+      ],
+      "preguntas": [
+        "¿Por qué necesitamos agua?"
+      ],
+      "respuesta": "El agua disuelve muchas sustancias, ayuda a transportarlas y participa en reacciones dentro de las células. También ayuda a regular la temperatura.",
+      "detalle": "",
+      "pagina_pdf": 42,
+      "pagina_libro": 42
+    },
+    {
+      "id": "bio_018",
+      "tema": "Química de la vida",
+      "titulo": "Almidón",
+      "alias": [
+        "papa",
+        "polisacárido"
+      ],
+      "preguntas": [
+        "¿Dónde guardan energía las papas?"
+      ],
+      "respuesta": "Las papas almacenan muchas unidades de glucosa unidas en forma de almidón. El arroz y el maíz también contienen almidón.",
+      "detalle": "",
+      "pagina_pdf": 61,
+      "pagina_libro": 61
+    },
+    {
+      "id": "bio_006",
+      "tema": "Química de la vida",
+      "titulo": "Átomo",
+      "alias": [
+        "materia",
+        "protones",
+        "neutrones"
+      ],
+      "preguntas": [
+        "¿De qué está hecha la materia?"
+      ],
+      "respuesta": "La materia que nos rodea está formada por átomos. Cada uno tiene un núcleo y electrones a su alrededor.",
+      "detalle": "",
+      "pagina_pdf": 38,
+      "pagina_libro": 38
+    },
+    {
+      "id": "bio_014",
+      "tema": "Química de la vida",
+      "titulo": "Biomoléculas",
+      "alias": [
+        "moléculas de la vida",
+        "nutrientes"
+      ],
+      "preguntas": [
+        "¿Qué sustancias forman a los seres vivos?"
+      ],
+      "respuesta": "Entre las moléculas más importantes están los carbohidratos, lípidos, proteínas y ácidos nucleicos. Ayudan a obtener energía, construir partes de la célula y guardar información.",
+      "detalle": "",
+      "pagina_pdf": 58,
+      "pagina_libro": 58
+    },
+    {
+      "id": "bio_016",
+      "tema": "Química de la vida",
+      "titulo": "Carbohidratos",
+      "alias": [
+        "glúcidos",
+        "hidratos de carbono"
+      ],
+      "preguntas": [
+        "¿Para qué sirven los carbohidratos?"
+      ],
+      "respuesta": "Son sustancias como los azúcares y el almidón. Muchos aportan energía. Otros, como la celulosa, dan firmeza a las plantas.",
+      "detalle": "",
+      "pagina_pdf": 61,
+      "pagina_libro": 61
+    },
+    {
+      "id": "bio_010",
+      "tema": "Química de la vida",
+      "titulo": "Carbono",
+      "alias": [
+        "química orgánica",
+        "cadenas"
+      ],
+      "preguntas": [
+        "¿Por qué es importante el carbono?"
+      ],
+      "respuesta": "Puede formar cuatro enlaces y construir cadenas y anillos. Por eso aparece en tantas sustancias de los seres vivos, desde azúcares hasta proteínas.",
+      "detalle": "",
+      "pagina_pdf": 40,
+      "pagina_libro": 40
+    },
+    {
+      "id": "bio_012",
+      "tema": "Química de la vida",
+      "titulo": "Cohesión del agua",
+      "alias": [
+        "tensión superficial",
+        "puentes de hidrógeno"
+      ],
+      "preguntas": [
+        "¿Por qué se forman gotas?"
+      ],
+      "respuesta": "Las moléculas de agua se atraen. Esa atracción las mantiene juntas y ayuda a que las gotas pequeñas sean redondeadas.",
+      "detalle": "",
+      "pagina_pdf": 42,
+      "pagina_libro": 42
+    },
+    {
+      "id": "bio_007",
+      "tema": "Química de la vida",
+      "titulo": "Elemento químico",
+      "alias": [
+        "tabla periódica",
+        "elementos"
+      ],
+      "preguntas": [
+        "¿Qué diferencia al oro del oxígeno?"
+      ],
+      "respuesta": "Cada elemento tiene átomos con un número propio de protones. El oxígeno tiene ocho y el oro tiene setenta y nueve.",
+      "detalle": "",
+      "pagina_pdf": 38,
+      "pagina_libro": 38
+    },
+    {
+      "id": "bio_009",
+      "tema": "Química de la vida",
+      "titulo": "Enlaces químicos",
+      "alias": [
+        "ión",
+        "iónico",
+        "covalente"
+      ],
+      "preguntas": [
+        "¿Cómo se unen los átomos?"
+      ],
+      "respuesta": "En un enlace covalente comparten electrones. En uno iónico se atraen partículas con cargas opuestas, como ocurre en la sal.",
+      "detalle": "",
+      "pagina_pdf": 39,
+      "pagina_libro": 39
+    },
+    {
+      "id": "bio_017",
+      "tema": "Química de la vida",
+      "titulo": "Glucosa",
+      "alias": [
+        "azúcar",
+        "combustible celular"
+      ],
+      "preguntas": [
+        "¿Qué es la glucosa?"
+      ],
+      "respuesta": "Es un azúcar sencillo que las células pueden usar para obtener energía. Las plantas producen azúcares gracias a la luz.",
+      "detalle": "",
+      "pagina_pdf": 61,
+      "pagina_libro": 61
+    },
+    {
+      "id": "bio_020",
+      "tema": "Química de la vida",
+      "titulo": "Lípidos",
+      "alias": [
+        "aceites",
+        "grasas",
+        "fosfolípidos"
+      ],
+      "preguntas": [
+        "¿Para qué sirven las grasas?"
+      ],
+      "respuesta": "Las grasas almacenan energía y ayudan a conservar el calor. Otros lípidos, como los fosfolípidos, forman gran parte de las membranas celulares.",
+      "detalle": "",
+      "pagina_pdf": 67,
+      "pagina_libro": 67
+    },
+    {
+      "id": "bio_008",
+      "tema": "Química de la vida",
+      "titulo": "Molécula",
+      "alias": [
+        "H2O",
+        "átomos unidos"
+      ],
+      "preguntas": [
+        "¿Qué es una molécula?"
+      ],
+      "respuesta": "Es un grupo de átomos unidos por enlaces. Una molécula de agua tiene dos átomos de hidrógeno y uno de oxígeno.",
+      "detalle": "",
+      "pagina_pdf": 39,
+      "pagina_libro": 39
+    },
+    {
+      "id": "bio_013",
+      "tema": "Química de la vida",
+      "titulo": "pH",
+      "alias": [
+        "acidez",
+        "bases",
+        "alcalino"
+      ],
+      "preguntas": [
+        "¿Qué significa que algo sea ácido?"
+      ],
+      "respuesta": "El pH indica qué tan ácida o básica es una solución. A temperatura ambiente, 7 es neutro. El limón está por debajo de 7 y el agua jabonosa suele estar por encima.",
+      "detalle": "",
+      "pagina_pdf": 47,
+      "pagina_libro": 47
+    },
+    {
+      "id": "bio_015",
+      "tema": "Química de la vida",
+      "titulo": "Proteínas",
+      "alias": [
+        "aminoácidos",
+        "queratina"
+      ],
+      "preguntas": [
+        "¿Para qué sirven las proteínas?"
+      ],
+      "respuesta": "Son cadenas de aminoácidos que se pliegan. Algunas forman estructuras como el pelo y otras transportan sustancias o aceleran reacciones.",
+      "detalle": "",
+      "pagina_pdf": 60,
+      "pagina_libro": 60
+    },
+    {
+      "id": "",
+      "tema": "Ser vivo",
+      "titulo": "microorganismo",
+      "alias": [],
+      "preguntas": [],
+      "respuesta": "Un microorganismo es un ser vivo tan pequeño que normalmente se necesita un microscopio para observarlo.",
+      "detalle": ""
+    }
+  ]
+}

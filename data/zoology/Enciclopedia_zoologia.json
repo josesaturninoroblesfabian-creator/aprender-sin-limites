@@ -1,0 +1,3732 @@
+{
+  "titulo": "Zoología · El mundo animal",
+  "idioma": "es",
+  "fuentes": [
+    [
+      "OpenStax · Biology 2e, invertebrados",
+      "https://openstax.org/books/biology-2e/pages/28-introduction"
+    ],
+    [
+      "Animal Diversity Web · University of Michigan",
+      "https://animaldiversity.org/"
+    ],
+    [
+      "Cornell Lab of Ornithology",
+      "https://www.birds.cornell.edu/home/"
+    ],
+    [
+      "NOAA · Corales",
+      "https://oceanservice.noaa.gov/facts/coral.html"
+    ],
+    [
+      "Instituto Geográfico Nacional · Atlas Digital del Perú, áreas de conservación",
+      "https://app4.ign.gob.pe/capitulos/cuatro/conservacion.php"
+    ],
+    {
+      "titulo": "Zoología para gestión ambiental",
+      "autor": "Jorge Pablo Cadena A.",
+      "edicion": "Primera, 2020",
+      "archivo": "ZOOLOGIA.pdf",
+      "nota": "Las fichas son adaptaciones infantiles con ejemplos y explicaciones complementarias. pagina_libro y pagina_pdf usan el número del visor desde 1. Orientan al tema relacionado y no implican que cada ejemplo aparezca literalmente en esa página."
+    }
+  ],
+  "fichas": [
+    {
+      "id": "zoo_016",
+      "tema": "Alimentación y funciones vitales",
+      "titulo": "Alimentación",
+      "alias": [
+        "nutrición",
+        "energía"
+      ],
+      "preguntas": [
+        "¿Por qué necesitan comer los animales?"
+      ],
+      "respuesta": "La comida aporta energía para moverse y mantener el cuerpo en funcionamiento. También aporta materiales para crecer y reparar tejidos.",
+      "detalle": "",
+      "pagina_pdf": 92,
+      "pagina_libro": 92
+    },
+    {
+      "id": "zoo_020",
+      "tema": "Alimentación y funciones vitales",
+      "titulo": "Cadena alimentaria",
+      "alias": [
+        "cadena trófica",
+        "red trófica"
+      ],
+      "preguntas": [
+        "¿Cómo pasa la energía de un animal a otro?"
+      ],
+      "respuesta": "Cuando un saltamontes come hierba y una rana come al saltamontes, parte de la energía pasa de un ser vivo al siguiente. Muchas cadenas conectadas forman una red alimentaria.",
+      "detalle": "",
+      "pagina_pdf": 94,
+      "pagina_libro": 94
+    },
+    {
+      "id": "zoo_018",
+      "tema": "Alimentación y funciones vitales",
+      "titulo": "Carnívoros",
+      "alias": [
+        "carnívoro",
+        "depredador",
+        "carroñero"
+      ],
+      "preguntas": [
+        "¿Qué animales comen a otros animales?"
+      ],
+      "respuesta": "Los carnívoros se alimentan principalmente de otros animales. Algunos capturan presas vivas y otros aprovechan restos de animales muertos.",
+      "detalle": "",
+      "pagina_pdf": 93,
+      "pagina_libro": 93
+    },
+    {
+      "id": "zoo_014",
+      "tema": "Alimentación y funciones vitales",
+      "titulo": "Excreción",
+      "alias": [
+        "riñones",
+        "orina"
+      ],
+      "preguntas": [
+        "¿Cómo eliminan desechos los animales?"
+      ],
+      "respuesta": "Al funcionar, las células producen sustancias que deben salir del cuerpo. Los riñones de muchos vertebrados filtran la sangre y eliminan parte de esos desechos en la orina.",
+      "detalle": "",
+      "pagina_pdf": 89,
+      "pagina_libro": 89
+    },
+    {
+      "id": "zoo_017",
+      "tema": "Alimentación y funciones vitales",
+      "titulo": "Herbívoros",
+      "alias": [
+        "herbívoro"
+      ],
+      "preguntas": [
+        "¿Qué animales comen plantas?"
+      ],
+      "respuesta": "Los herbívoros comen principalmente plantas o algas. Las vacas pastan y muchos insectos se alimentan de hojas.",
+      "detalle": "",
+      "pagina_pdf": 93,
+      "pagina_libro": 93
+    },
+    {
+      "id": "zoo_019",
+      "tema": "Alimentación y funciones vitales",
+      "titulo": "Omnívoros",
+      "alias": [
+        "omnívoro",
+        "osos"
+      ],
+      "preguntas": [
+        "¿Qué significa que un animal sea omnívoro?"
+      ],
+      "respuesta": "Come alimentos de origen vegetal y animal. Muchos osos, por ejemplo, comen frutos y también peces o insectos.",
+      "detalle": "",
+      "pagina_pdf": 93,
+      "pagina_libro": 93
+    },
+    {
+      "id": "zoo_015",
+      "tema": "Alimentación y funciones vitales",
+      "titulo": "Osmorregulación",
+      "alias": [
+        "sales",
+        "agua dulce"
+      ],
+      "preguntas": [
+        "¿Cómo mantienen los animales la cantidad de agua que necesitan?"
+      ],
+      "respuesta": "Regulan la entrada y salida de agua y sales. Por ejemplo, muchos peces de agua dulce eliminan bastante orina diluida porque el agua entra continuamente en su cuerpo.",
+      "detalle": "",
+      "pagina_pdf": 89,
+      "pagina_libro": 89
+    },
+    {
+      "id": "zoo_021",
+      "tema": "Alimentación y funciones vitales",
+      "titulo": "Respiración animal",
+      "alias": [
+        "respirar",
+        "oxígeno"
+      ],
+      "preguntas": [
+        "¿Todos los animales necesitan pulmones?"
+      ],
+      "respuesta": "Muchos peces usan branquias, los insectos tienen tubos llamados tráqueas y las lombrices intercambian gases por la piel húmeda.",
+      "detalle": "",
+      "pagina_pdf": 95,
+      "pagina_libro": 95
+    },
+    {
+      "id": "agua_sales_y_excrecion",
+      "tema": "Anatomía, fisiología y sentidos",
+      "titulo": "Agua, sales y excreción",
+      "alias": [
+        "osmorregulación",
+        "riñones",
+        "ácido úrico"
+      ],
+      "preguntas": [
+        "¿Por qué un pez de río y uno marino tienen problemas diferentes con el agua?"
+      ],
+      "respuesta": "Un pez óseo de agua dulce suele ganar agua por ósmosis y perder sales. Muchos peces óseos marinos tienden a perder agua y deben eliminar sales sobrantes.",
+      "detalle": "Branquias, intestino y riñones participan en estos ajustes según el grupo. En tierra también hay compromisos: muchas aves eliminan desechos nitrogenados principalmente como ácido úrico, lo que permite reducir el agua necesaria para expulsarlos."
+    },
+    {
+      "id": "cambio_de_color_en_cefalopodos",
+      "tema": "Anatomía, fisiología y sentidos",
+      "titulo": "Cambio de color en cefalópodos",
+      "alias": [
+        "cromatóforos",
+        "calamar",
+        "pulpo",
+        "camuflarse"
+      ],
+      "preguntas": [
+        "¿Cómo cambia de dibujo un pulpo en tan poco tiempo?",
+        "¿Cómo se camufla un pulpo?"
+      ],
+      "respuesta": "Su piel contiene órganos llamados cromatóforos. Pequeños músculos, bajo control nervioso, expanden sacos de pigmento y modifican el patrón visible.",
+      "detalle": "Otras células reflejan la luz y algunas especies también modifican el relieve de la piel. El mismo conjunto de mecanismos puede ocultar al animal sobre una roca o volverlo llamativo durante una interacción."
+    },
+    {
+      "id": "camuflaje_mimetismo_y_advertencia",
+      "tema": "Anatomía, fisiología y sentidos",
+      "titulo": "Camuflaje, mimetismo y advertencia",
+      "alias": [
+        "camuflaje",
+        "mimetismo",
+        "aposematismo",
+        "criptismo"
+      ],
+      "preguntas": [
+        "¿Por qué un insecto parece una hoja y otro muestra colores llamativos?"
+      ],
+      "respuesta": "Parecerse al fondo puede dificultar la detección. Un color conspicuo puede advertir de una defensa que un depredador aprende a evitar. En el mimetismo, el parecido con otro organismo influye en la respuesta del observador.",
+      "detalle": "La eficacia depende de quién mira, de la luz y de la experiencia. Un animal que para nosotros destaca puede confundirse con el fondo para una especie que distingue colores diferentes."
+    },
+    {
+      "id": "circulacion_abierta_y_cerrada",
+      "tema": "Anatomía, fisiología y sentidos",
+      "titulo": "Circulación abierta y cerrada",
+      "alias": [
+        "corazón",
+        "sangre",
+        "hemolinfa"
+      ],
+      "preguntas": [
+        "¿La sangre circula por tubos en todos los animales?"
+      ],
+      "respuesta": "En un sistema cerrado, como el de un pez, la sangre permanece en vasos. En muchos artrópodos, la hemolinfa sale de ciertos vasos y baña directamente órganos antes de regresar al corazón.",
+      "detalle": "Un pulpo posee circulación cerrada, aunque sea invertebrado. Dos corazones branquiales impulsan sangre hacia las branquias y un corazón sistémico la envía al resto del cuerpo. El tipo de circulación no coincide simplemente con tener o no columna."
+    },
+    {
+      "id": "desarrollo_y_metamorfosis",
+      "tema": "Anatomía, fisiología y sentidos",
+      "titulo": "Desarrollo y metamorfosis",
+      "alias": [
+        "larva",
+        "pupa",
+        "oruga",
+        "ninfa",
+        "adulto"
+      ],
+      "preguntas": [
+        "¿Son la oruga y la mariposa el mismo animal?"
+      ],
+      "respuesta": "Sí. En la metamorfosis completa se suceden huevo, larva, pupa y adulto. La oruga se alimenta y crece, y durante la fase de pupa se reorganizan tejidos.",
+      "detalle": "En un saltamontes se pasa de huevo a ninfas que, tras mudas, alcanzan el estado adulto sin fase de pupa. Diferentes dietas entre crías y adultos pueden reducir la competencia por alimento dentro de una especie."
+    },
+    {
+      "id": "dietas_y_denticion",
+      "tema": "Anatomía, fisiología y sentidos",
+      "titulo": "Dietas y dentición",
+      "alias": [
+        "herbívoro",
+        "carnívoro",
+        "omnívoro",
+        "rumiante"
+      ],
+      "preguntas": [
+        "¿Por qué no tienen la misma dentadura una llama y un felino?"
+      ],
+      "respuesta": "Procesar fibras vegetales exige movimientos y superficies distintos de los empleados para sujetar y cortar carne. La forma de los dientes da pistas sobre cómo se obtiene y procesa la comida.",
+      "detalle": "La dieta se estudia también con observaciones, restos de alimento y desgaste dental. Los microorganismos digestivos ayudan a numerosos herbívoros a aprovechar la fibra. Un solo diente raras veces identifica por sí mismo todo lo que come una especie."
+    },
+    {
+      "id": "digestion_y_absorcion",
+      "tema": "Anatomía, fisiología y sentidos",
+      "titulo": "Digestión y absorción",
+      "alias": [
+        "sistema digestivo",
+        "enzimas",
+        "intestino"
+      ],
+      "preguntas": [
+        "¿Cómo se convierte el alimento de un animal en parte de su cuerpo?"
+      ],
+      "respuesta": "Las piezas bucales, los movimientos digestivos y las enzimas ayudan a liberar moléculas pequeñas. Estas atraviesan superficies de absorción y llegan a tejidos donde se usan para crecer o conseguir energía.",
+      "detalle": "Una proteína de una presa puede descomponerse en aminoácidos. El depredador puede reutilizarlos para fabricar proteínas propias. Algunos animales procesan alimento en un tubo con boca y ano, mientras otros tienen una cavidad con una sola abertura."
+    },
+    {
+      "id": "ecolocalizacion",
+      "tema": "Anatomía, fisiología y sentidos",
+      "titulo": "Ecolocalización",
+      "alias": [
+        "eco",
+        "ultrasonido",
+        "delfín",
+        "murciélago"
+      ],
+      "preguntas": [
+        "¿Cómo puede un murciélago encontrar un insecto en la oscuridad?",
+        "¿Cómo se orientan los murciélagos?"
+      ],
+      "respuesta": "Muchos murciélagos emiten sonidos y escuchan sus ecos. El retraso entre emisión y regreso aporta información sobre la distancia; otras diferencias ayudan a determinar dirección y movimiento.",
+      "detalle": "Los delfines dentados también usan ecos bajo el agua. La ecolocalización no exige carecer de visión. Un animal puede combinar oído, vista y otras señales según la distancia y las condiciones ambientales."
+    },
+    {
+      "id": "esqueletos_y_locomocion",
+      "tema": "Anatomía, fisiología y sentidos",
+      "titulo": "Esqueletos y locomoción",
+      "alias": [
+        "endosqueleto",
+        "exoesqueleto",
+        "hidroesqueleto"
+      ],
+      "preguntas": [
+        "¿Cómo se mueven un pez, un escarabajo y una lombriz con soportes tan distintos?"
+      ],
+      "respuesta": "En el pez, los músculos actúan sobre piezas internas; en el escarabajo tiran de estructuras unidas al exoesqueleto. En la lombriz cambian la forma de segmentos llenos de líquido.",
+      "detalle": "Estos sistemas transmiten fuerzas de maneras diferentes. Un artrópodo suele necesitar mudar su cubierta para crecer, mientras que un vertebrado puede remodelar sus huesos a medida que aumenta de tamaño."
+    },
+    {
+      "id": "hormonas_y_ciclos_estacionales",
+      "tema": "Anatomía, fisiología y sentidos",
+      "titulo": "Hormonas y ciclos estacionales",
+      "alias": [
+        "endocrinología",
+        "melatonina",
+        "fotoperiodo"
+      ],
+      "preguntas": [
+        "¿Cómo se preparan algunos animales para un cambio de estación antes de que llegue el frío?"
+      ],
+      "respuesta": "El cambio en la duración del día aporta una señal predecible. El sistema nervioso y las hormonas pueden coordinar cambios de plumaje, reproducción o preparación migratoria.",
+      "detalle": "La respuesta depende de la especie y se combina con temperatura y disponibilidad de alimento. Una hormona viaja hasta células con receptores adecuados, lo que permite coordinar órganos distantes."
+    },
+    {
+      "id": "linea_lateral_de_los_peces",
+      "tema": "Anatomía, fisiología y sentidos",
+      "titulo": "Línea lateral de los peces",
+      "alias": [
+        "vibraciones",
+        "neuromastos",
+        "sentidos de los peces"
+      ],
+      "preguntas": [
+        "¿Cómo nota un pez que se mueve algo cerca aunque el agua esté turbia?"
+      ],
+      "respuesta": "La línea lateral reúne sensores sensibles al movimiento local del agua. Sus células transforman una pequeña deformación mecánica en señales nerviosas.",
+      "detalle": "Puede ayudar a detectar corrientes, obstáculos o movimientos de otros peces. Su alcance y utilidad dependen de la fuente y del ambiente. Complementa la vista y el oído, que recogen información distinta."
+    },
+    {
+      "id": "morfologia_anatomia_y_fisiologia",
+      "tema": "Anatomía, fisiología y sentidos",
+      "titulo": "Morfología, anatomía y fisiología",
+      "alias": [
+        "forma externa",
+        "órganos",
+        "función",
+        "tejidos"
+      ],
+      "preguntas": [
+        "¿Cómo estudian los zoólogos el cuerpo de un pez?"
+      ],
+      "respuesta": "La morfología permite describir su forma; la anatomía examina estructuras como los filamentos de las branquias. La fisiología pregunta, entre otras cosas, cómo esas estructuras intercambian gases.",
+      "detalle": "Un esquema muestra que las láminas branquiales son finas y numerosas. Las mediciones de agua y sangre ayudan a explicar por qué tanta superficie y tan poca distancia permiten captar oxígeno con eficacia."
+    },
+    {
+      "id": "musculos_y_palancas",
+      "tema": "Anatomía, fisiología y sentidos",
+      "titulo": "Músculos y palancas",
+      "alias": [
+        "flexores",
+        "extensores",
+        "articulación"
+      ],
+      "preguntas": [
+        "¿Cómo doblan y estiran una pata los vertebrados?"
+      ],
+      "respuesta": "Los músculos producen tensión y transmiten fuerza, muchas veces mediante tendones. Como la contracción tira, distintos músculos suelen intervenir para doblar o estirar una articulación.",
+      "detalle": "Al aterrizar después de un salto, algunos músculos generan tensión mientras se alargan. Así controlan el movimiento y absorben energía. La posición de los puntos de inserción afecta a la fuerza y velocidad de la extremidad."
+    },
+    {
+      "id": "pulmones_de_las_aves",
+      "tema": "Anatomía, fisiología y sentidos",
+      "titulo": "Pulmones de las aves",
+      "alias": [
+        "sacos aéreos",
+        "parabronquios",
+        "ventilación"
+      ],
+      "preguntas": [
+        "¿Para qué sirven los sacos aéreos de un ave?"
+      ],
+      "respuesta": "Ayudan a mover el aire a través de pulmones relativamente rígidos. La mayor parte del intercambio de gases tiene lugar en el pulmón, junto a capilares sanguíneos.",
+      "detalle": "La ventilación mantiene flujo predominantemente unidireccional por numerosos parabronquios durante distintas fases de la respiración. Este diseño sostiene las elevadas demandas de oxígeno que se dan, por ejemplo, durante el vuelo activo."
+    },
+    {
+      "id": "reproduccion_asexual_y_regeneracion",
+      "tema": "Anatomía, fisiología y sentidos",
+      "titulo": "Reproducción asexual y regeneración",
+      "alias": [
+        "gemación",
+        "fragmentación",
+        "regenerar"
+      ],
+      "preguntas": [
+        "¿Si una lagartija repone la cola ha producido otra lagartija?"
+      ],
+      "respuesta": "Ha regenerado una parte de su cuerpo. Para que exista reproducción debe originarse un nuevo individuo. Reponer una estructura y multiplicarse son procesos distintos.",
+      "detalle": "Algunas hidras producen pequeñas yemas que se separan como nuevos individuos. Algunas especies también se reproducen por fragmentación seguida de regeneración, pero esa capacidad no se extiende a todos los animales que reponen partes."
+    },
+    {
+      "id": "reproduccion_y_fecundacion",
+      "tema": "Anatomía, fisiología y sentidos",
+      "titulo": "Reproducción y fecundación",
+      "alias": [
+        "reproducción sexual",
+        "asexual",
+        "fecundación externa",
+        "interna"
+      ],
+      "preguntas": [
+        "¿Por qué algunas especies liberan sus gametos en el agua?"
+      ],
+      "respuesta": "La fecundación externa ocurre cuando los gametos se encuentran fuera del cuerpo. En numerosas especies acuáticas, liberar gametos de manera sincronizada aumenta la posibilidad de encuentro.",
+      "detalle": "En la fecundación interna se unen dentro del aparato reproductor. Esto es distinto de dónde crece el embrión. Un ave tiene fecundación interna y deposita huevos que completan su desarrollo fuera del cuerpo."
+    },
+    {
+      "id": "respirar_en_agua_y_en_aire",
+      "tema": "Anatomía, fisiología y sentidos",
+      "titulo": "Respirar en agua y en aire",
+      "alias": [
+        "respiración",
+        "branquias",
+        "pulmones",
+        "tráqueas",
+        "piel"
+      ],
+      "preguntas": [
+        "¿Cómo respiran un pez, un saltamontes y una rana?",
+        "¿Cómo respiran los peces?"
+      ],
+      "respuesta": "El pez toma oxígeno disuelto por las branquias. El saltamontes lleva aire por tubos internos llamados tráqueas. Una rana adulta puede intercambiar gases por pulmones y piel húmeda.",
+      "detalle": "Todas estas superficies reducen la distancia que deben atravesar los gases. El pulmón y la branquia suelen conectarse con la circulación; en los insectos, las ramas más finas del sistema traqueal acercan el aire directamente a los tejidos."
+    },
+    {
+      "id": "sistema_nervioso_y_reflejos",
+      "tema": "Anatomía, fisiología y sentidos",
+      "titulo": "Sistema nervioso y reflejos",
+      "alias": [
+        "neuronas",
+        "ganglios",
+        "red nerviosa",
+        "estímulo"
+      ],
+      "preguntas": [
+        "¿Todos los animales necesitan cerebro para responder al entorno?"
+      ],
+      "respuesta": "Algunos coordinan movimientos mediante redes nerviosas distribuidas. Una anémona puede responder al contacto sin un cerebro central. Otros animales concentran neuronas en ganglios o en un encéfalo.",
+      "detalle": "Un reflejo relaciona señales sensoriales con una respuesta mediante circuitos nerviosos. Las decisiones más flexibles pueden integrar experiencia, estado interno e información de distintos sentidos."
+    },
+    {
+      "id": "tejidos_y_organos",
+      "tema": "Anatomía, fisiología y sentidos",
+      "titulo": "Tejidos y órganos",
+      "alias": [
+        "epitelio",
+        "tejido conectivo",
+        "músculo",
+        "tejido nervioso"
+      ],
+      "preguntas": [
+        "¿De qué está hecha la pared del intestino de un mamífero?"
+      ],
+      "respuesta": "Contiene epitelio que absorbe nutrientes, tejido conectivo que sostiene y nutre, músculo que mueve el contenido y tejido nervioso que coordina respuestas.",
+      "detalle": "Una vellosidad intestinal aumenta el área disponible para absorber. Su epitelio y los vasos situados cerca colaboran para pasar sustancias digeridas hacia el interior del organismo. Un órgano funciona gracias a tejidos con tareas complementarias."
+    },
+    {
+      "id": "termorregulacion",
+      "tema": "Anatomía, fisiología y sentidos",
+      "titulo": "Termorregulación",
+      "alias": [
+        "sangre fría",
+        "sangre caliente",
+        "ectotermo",
+        "endotermo"
+      ],
+      "preguntas": [
+        "¿Por qué una lagartija pasa del sol a la sombra?"
+      ],
+      "respuesta": "Como ectoterma, obtiene gran parte de su calor del ambiente. Seleccionar un sitio soleado o sombreado cambia su temperatura y con ella su capacidad de moverse o digerir.",
+      "detalle": "Aves y mamíferos producen mucho calor mediante su metabolismo y suelen regular su pérdida mediante aislamiento o cambios de circulación. También usan la conducta. Ser ectotermo no significa estar siempre frío ni carecer de control térmico."
+    },
+    {
+      "id": "venenos_y_defensas_quimicas",
+      "tema": "Anatomía, fisiología y sentidos",
+      "titulo": "Venenos y defensas químicas",
+      "alias": [
+        "ponzoña",
+        "toxinas",
+        "defensa animal",
+        "cnidocitos"
+      ],
+      "preguntas": [
+        "¿Qué diferencia hay entre una sustancia que se inyecta y una que protege la piel?",
+        "¿Para qué usan veneno los animales?"
+      ],
+      "respuesta": "La vía de entrega cumple una función ecológica. Una abeja puede introducir una secreción mediante el aguijón. En otros animales, las sustancias defensivas actúan cuando un depredador intenta morderlos o ingerirlos.",
+      "detalle": "Una defensa química puede reducir la probabilidad de que el encuentro termine en depredación. Su estudio abarca las estructuras que la portan, su costo para el animal y el comportamiento de depredadores y presas."
+    },
+    {
+      "id": "vision_olfato_y_senales_quimicas",
+      "tema": "Anatomía, fisiología y sentidos",
+      "titulo": "Visión, olfato y señales químicas",
+      "alias": [
+        "ojo compuesto",
+        "feromonas",
+        "quimiorrecepción"
+      ],
+      "preguntas": [
+        "¿Los animales perciben un bosque de la misma forma que nosotros?"
+      ],
+      "respuesta": "Cada especie detecta una parte diferente de las señales disponibles. Una abeja percibe patrones ultravioletas de algunas flores y una polilla puede localizar señales químicas transportadas por el aire.",
+      "detalle": "Un ojo compuesto muestrea la escena con numerosas unidades. Una antena puede llevar receptores de moléculas. Para saber qué señal usa un animal, se estudia su conducta y la sensibilidad de sus receptores."
+    },
+    {
+      "id": "vuelo_y_planeo",
+      "tema": "Anatomía, fisiología y sentidos",
+      "titulo": "Vuelo y planeo",
+      "alias": [
+        "ala",
+        "sustentación",
+        "planeador",
+        "albatros"
+      ],
+      "preguntas": [
+        "¿Cómo puede un ave recorrer distancia sin batir las alas a cada instante?"
+      ],
+      "respuesta": "Sus alas desvían aire y generan fuerzas que sostienen parte de su peso. Al planear en aire quieto pierde altura; en corrientes ascendentes puede mantenerse o ganar altura.",
+      "detalle": "El cóndor aprovecha aire ascendente sobre el relieve para elevarse. Un colibrí, en cambio, bate las alas con rapidez para mantenerse frente a una flor. La forma y el movimiento de las alas responden a tareas diferentes."
+    },
+    {
+      "id": "zoo_119",
+      "tema": "Arácnidos y otros artrópodos",
+      "titulo": "Ácaros",
+      "alias": [
+        "ácaro",
+        "garrapata"
+      ],
+      "preguntas": [
+        "¿Qué son los ácaros?"
+      ],
+      "respuesta": "Son arácnidos, muchos tan pequeños que cuesta verlos. Hay especies que viven en el suelo y ayudan a descomponer restos, mientras otras viven sobre plantas o animales.",
+      "detalle": "",
+      "pagina_pdf": 433,
+      "pagina_libro": 433
+    },
+    {
+      "id": "aracnidos",
+      "tema": "Arácnidos y otros artrópodos",
+      "titulo": "Arácnidos",
+      "alias": [
+        "araña",
+        "escorpión",
+        "ácaro",
+        "garrapata",
+        "Diversidad de invertebrados",
+        "ocho patas",
+        "diferencia entre arañas e insectos",
+        "cuántas patas tiene una araña",
+        "arañas",
+        "patas de araña"
+      ],
+      "preguntas": [
+        "¿Una araña es un insecto?",
+        "¿Cuántas patas tiene una araña?",
+        "¿Las arañas son insectos?"
+      ],
+      "respuesta": "Las arañas son arácnidos. Tienen ocho patas y carecen de antenas. Los insectos adultos suelen tener seis patas y dos antenas.",
+      "detalle": "En muchas arañas se distinguen dos grandes regiones corporales. Las hileras del abdomen producen seda, utilizada para tareas como proteger huevos o formar refugios. Muchas arañas cazan sin construir una red de captura.",
+      "pagina_pdf": 429,
+      "pagina_libro": 429
+    },
+    {
+      "id": "zoo_120",
+      "tema": "Arácnidos y otros artrópodos",
+      "titulo": "Ciempiés y milpiés",
+      "alias": [
+        "miriápodos",
+        "quilópodos",
+        "diplópodos"
+      ],
+      "preguntas": [
+        "¿Cómo distingo un ciempiés de un milpiés?"
+      ],
+      "respuesta": "El ciempiés tiene un par de patas por segmento del tronco. El milpiés tiene dos pares en la mayoría de los segmentos visibles. Sus nombres no indican una cantidad exacta.",
+      "detalle": "",
+      "pagina_pdf": 436,
+      "pagina_libro": 436
+    },
+    {
+      "id": "zoo_117",
+      "tema": "Arácnidos y otros artrópodos",
+      "titulo": "Escorpiones",
+      "alias": [
+        "alacrán",
+        "escorpión",
+        "pedipalpos"
+      ],
+      "preguntas": [
+        "¿Los alacranes y los escorpiones son el mismo animal?"
+      ],
+      "respuesta": "Sí. Son dos nombres para el mismo grupo de arácnidos. Sus grandes pinzas son apéndices llamados pedipalpos y tienen además cuatro pares de patas para caminar.",
+      "detalle": "",
+      "pagina_pdf": 430,
+      "pagina_libro": 430
+    },
+    {
+      "id": "zoo_115",
+      "tema": "Arácnidos y otros artrópodos",
+      "titulo": "Quelicerados",
+      "alias": [
+        "quelíceros",
+        "cangrejo herradura"
+      ],
+      "preguntas": [
+        "¿Qué son los quelíceros?"
+      ],
+      "respuesta": "Son un par de apéndices situados cerca de la boca. Dan nombre al grupo de los quelicerados, que incluye arañas, escorpiones y cangrejos herradura.",
+      "detalle": "",
+      "pagina_pdf": 425,
+      "pagina_libro": 425
+    },
+    {
+      "id": "zoo_118",
+      "tema": "Arácnidos y otros artrópodos",
+      "titulo": "Telarañas",
+      "alias": [
+        "seda",
+        "telaraña"
+      ],
+      "preguntas": [
+        "¿Cómo hacen las arañas sus telas?"
+      ],
+      "respuesta": "Producen seda en glándulas del abdomen y la liberan por estructuras llamadas hileras. También usan la seda para proteger huevos o desplazarse. Solo algunas tejen redes de captura.",
+      "detalle": "",
+      "pagina_pdf": 432,
+      "pagina_libro": 432
+    },
+    {
+      "id": "zoo_093",
+      "tema": "Artrópodos",
+      "titulo": "Artrópodos",
+      "alias": [
+        "artrópodo",
+        "patas articuladas"
+      ],
+      "preguntas": [
+        "¿Qué tienen en común los insectos, las arañas y los cangrejos?"
+      ],
+      "respuesta": "Son artrópodos. Tienen una cubierta externa de sostén, cuerpo segmentado y apéndices con articulaciones que pueden doblarse.",
+      "detalle": "",
+      "pagina_pdf": 363,
+      "pagina_libro": 363
+    },
+    {
+      "id": "zoo_094",
+      "tema": "Artrópodos",
+      "titulo": "Exoesqueleto y muda",
+      "alias": [
+        "muda",
+        "ecdisis",
+        "quitar caparazón"
+      ],
+      "preguntas": [
+        "¿Por qué algunos animales cambian de cubierta al crecer?"
+      ],
+      "respuesta": "El exoesqueleto protege y sostiene el cuerpo, pero su parte rígida limita el crecimiento. Durante la muda el animal se desprende de la cubierta anterior y expande la nueva antes de que se endurezca.",
+      "detalle": "",
+      "pagina_pdf": 367,
+      "pagina_libro": 367
+    },
+    {
+      "id": "zoo_095",
+      "tema": "Artrópodos",
+      "titulo": "Hemolinfa",
+      "alias": [
+        "circulación abierta",
+        "hemolinfa"
+      ],
+      "preguntas": [
+        "¿Los insectos tienen sangre?"
+      ],
+      "respuesta": "Tienen un líquido llamado hemolinfa que distribuye nutrientes y baña los órganos. En la mayoría de los insectos el oxígeno llega a los tejidos por tubos separados.",
+      "detalle": "",
+      "pagina_pdf": 370,
+      "pagina_libro": 370
+    },
+    {
+      "id": "zoo_040",
+      "tema": "Clasificación y parentesco",
+      "titulo": "Árbol filogenético",
+      "alias": [
+        "filogenia",
+        "árbol evolutivo"
+      ],
+      "preguntas": [
+        "¿Cómo sabemos qué animales son parientes?"
+      ],
+      "respuesta": "Se comparan rasgos del cuerpo, fósiles y ADN. En un árbol de parentesco, cada punto donde se separan ramas representa un antepasado común.",
+      "detalle": "",
+      "pagina_pdf": 159,
+      "pagina_libro": 159
+    },
+    {
+      "id": "zoo_038",
+      "tema": "Clasificación y parentesco",
+      "titulo": "Clasificación animal",
+      "alias": [
+        "taxonomía",
+        "clasificación"
+      ],
+      "preguntas": [
+        "¿Para qué clasificamos a los animales?"
+      ],
+      "respuesta": "Agruparlos ayuda a comparar características, reconocer especies y entender su parentesco. Una clasificación puede cambiar cuando aparecen nuevas pruebas.",
+      "detalle": "",
+      "pagina_pdf": 141,
+      "pagina_libro": 141
+    },
+    {
+      "id": "zoo_041",
+      "tema": "Clasificación y parentesco",
+      "titulo": "Filo animal",
+      "alias": [
+        "phylum",
+        "filos"
+      ],
+      "preguntas": [
+        "¿Qué es un filo?"
+      ],
+      "respuesta": "Es un grupo grande de animales emparentados que comparten una historia evolutiva y rasgos importantes. Los moluscos y los artrópodos son ejemplos de filos.",
+      "detalle": "",
+      "pagina_pdf": 166,
+      "pagina_libro": 166
+    },
+    {
+      "id": "zoo_039",
+      "tema": "Clasificación y parentesco",
+      "titulo": "Fósiles",
+      "alias": [
+        "paleontología",
+        "huellas"
+      ],
+      "preguntas": [
+        "¿Cómo sabemos qué animales vivieron hace millones de años?"
+      ],
+      "respuesta": "Los fósiles conservan restos o señales de vida antigua. Un hueso puede revelar el tamaño de un animal y unas huellas pueden mostrar cómo caminaba.",
+      "detalle": "",
+      "pagina_pdf": 148,
+      "pagina_libro": 148
+    },
+    {
+      "id": "zoo_042",
+      "tema": "Clasificación y parentesco",
+      "titulo": "Invertebrados",
+      "alias": [
+        "sin huesos",
+        "invertebrado"
+      ],
+      "preguntas": [
+        "¿Qué animales no tienen columna vertebral?"
+      ],
+      "respuesta": "Se llaman invertebrados. Incluyen grupos tan distintos como esponjas, medusas, caracoles, arañas y mariposas. Algunos tienen una cubierta dura que sostiene su cuerpo.",
+      "detalle": "",
+      "pagina_pdf": 176,
+      "pagina_libro": 176
+    },
+    {
+      "id": "zoo_080",
+      "tema": "Cordados",
+      "titulo": "Anfioxo",
+      "alias": [
+        "cefalocordados"
+      ],
+      "preguntas": [
+        "¿Qué es un anfioxo?"
+      ],
+      "respuesta": "Es un pequeño cordado marino de cuerpo alargado. Conserva la notocorda toda la vida y carece de columna vertebral. Suele vivir parcialmente enterrado en arena.",
+      "detalle": "",
+      "pagina_pdf": 328,
+      "pagina_libro": 328
+    },
+    {
+      "id": "zoo_079",
+      "tema": "Cordados",
+      "titulo": "Ascidias",
+      "alias": [
+        "tunicados",
+        "ascidia"
+      ],
+      "preguntas": [
+        "¿Qué animal nada cuando es joven y luego vive pegado a una roca?"
+      ],
+      "respuesta": "Muchas ascidias tienen una larva nadadora parecida a un renacuajo. Al crecer se fijan a una superficie y filtran agua para alimentarse.",
+      "detalle": "",
+      "pagina_pdf": 328,
+      "pagina_libro": 328
+    },
+    {
+      "id": "zoo_078",
+      "tema": "Cordados",
+      "titulo": "Cordados",
+      "alias": [
+        "notocorda"
+      ],
+      "preguntas": [
+        "¿Qué tienen en común los cordados?"
+      ],
+      "respuesta": "En alguna etapa poseen una varilla flexible de sostén llamada notocorda y un cordón nervioso dorsal. Los vertebrados pertenecen a este grupo.",
+      "detalle": "",
+      "pagina_pdf": 324,
+      "pagina_libro": 324
+    },
+    {
+      "id": "zoo_097",
+      "tema": "Crustáceos",
+      "titulo": "Branquias de los crustáceos",
+      "alias": [
+        "respiración de cangrejos"
+      ],
+      "preguntas": [
+        "¿Cómo respiran los cangrejos?"
+      ],
+      "respuesta": "La mayoría usa branquias. El oxígeno pasa de la superficie húmeda de las branquias al líquido que circula por su cuerpo.",
+      "detalle": "",
+      "pagina_pdf": 379,
+      "pagina_libro": 379
+    },
+    {
+      "id": "zoo_101",
+      "tema": "Crustáceos",
+      "titulo": "Copépodos",
+      "alias": [
+        "zooplancton",
+        "copépodo"
+      ],
+      "preguntas": [
+        "¿Qué animales diminutos forman parte del plancton?"
+      ],
+      "respuesta": "Muchos copépodos son pequeños crustáceos que flotan y nadan en el agua. Son alimento de numerosos animales y conectan distintas partes de la red alimentaria.",
+      "detalle": "",
+      "pagina_pdf": 402,
+      "pagina_libro": 402
+    },
+    {
+      "id": "crustaceos",
+      "tema": "Crustáceos",
+      "titulo": "Crustáceos",
+      "alias": [
+        "camarón",
+        "cangrejo",
+        "copépodo",
+        "cochinilla",
+        "Diversidad de invertebrados",
+        "crustáceo"
+      ],
+      "preguntas": [
+        "¿Todos los crustáceos viven en el mar?",
+        "¿Qué es un crustáceo?"
+      ],
+      "respuesta": "Es un artrópodo como el cangrejo, el camarón o la langosta de mar. La mayoría vive en el agua y suele tener dos pares de antenas.",
+      "detalle": "El plan corporal suele incluir dos pares de antenas. Distintos apéndices sirven para detectar señales, manipular alimento, caminar o nadar. Los copépodos forman parte importante del zooplancton y alimentan a numerosos peces.",
+      "pagina_pdf": 376,
+      "pagina_libro": 376
+    },
+    {
+      "id": "zoo_098",
+      "tema": "Crustáceos",
+      "titulo": "Malacostráceos",
+      "alias": [
+        "cochinilla de humedad"
+      ],
+      "preguntas": [
+        "¿Son parientes los camarones y las cochinillas de humedad?"
+      ],
+      "respuesta": "Sí. Ambos son crustáceos del grupo de los malacostráceos. Aunque muchos viven en el agua, las cochinillas de humedad pueden vivir en lugares húmedos de tierra firme.",
+      "detalle": "",
+      "pagina_pdf": 386,
+      "pagina_libro": 386
+    },
+    {
+      "id": "zoo_099",
+      "tema": "Crustáceos",
+      "titulo": "Ostrácodos",
+      "alias": [
+        "ostrácodo"
+      ],
+      "preguntas": [
+        "¿Qué crustáceo parece una semilla diminuta?"
+      ],
+      "respuesta": "El ostrácodo tiene una cubierta de dos piezas que rodea gran parte de su cuerpo. Puede sacar pequeños apéndices para moverse y buscar alimento.",
+      "detalle": "",
+      "pagina_pdf": 391,
+      "pagina_libro": 391
+    },
+    {
+      "id": "zoo_100",
+      "tema": "Crustáceos",
+      "titulo": "Pulgas de agua",
+      "alias": [
+        "dafnia",
+        "daphnia",
+        "branquiópodos"
+      ],
+      "preguntas": [
+        "¿Las pulgas de agua son insectos?"
+      ],
+      "respuesta": "Son crustáceos diminutos. Muchas nadan dando pequeños saltos con sus antenas y sirven de alimento a peces y otros animales acuáticos.",
+      "detalle": "",
+      "pagina_pdf": 397,
+      "pagina_libro": 397
+    },
+    {
+      "id": "anelidos_y_lombrices",
+      "tema": "Diversidad de invertebrados",
+      "titulo": "Anélidos y lombrices",
+      "alias": [
+        "lombriz",
+        "gusano segmentado",
+        "quetas"
+      ],
+      "preguntas": [
+        "¿Cómo avanza una lombriz si no tiene patas?",
+        "¿Cómo se mueve una lombriz?"
+      ],
+      "respuesta": "Alarga unos segmentos y acorta otros. Pequeñas cerdas ayudan a sujetar partes del cuerpo al suelo mientras los músculos actúan contra el líquido interno.",
+      "detalle": "La segmentación permite controlar regiones del cuerpo en secuencia. Muchos anélidos viven en el mar y presentan expansiones laterales que intervienen en el movimiento o intercambio de gases. Las lombrices terrestres son solo una parte del grupo."
+    },
+    {
+      "id": "artropodos_y_muda",
+      "tema": "Diversidad de invertebrados",
+      "titulo": "Artrópodos y muda",
+      "alias": [
+        "exoesqueleto",
+        "apéndices articulados",
+        "ecdisis"
+      ],
+      "preguntas": [
+        "¿Cómo crece un cangrejo si su caparazón es duro?"
+      ],
+      "respuesta": "Forma una cubierta nueva debajo de la anterior y se desprende de la vieja. Mientras la cubierta nueva aún es flexible, el cuerpo puede expandirse.",
+      "detalle": "El exoesqueleto sostiene y protege, y sus articulaciones permiten movimiento. Insectos, arácnidos, crustáceos y miriápodos son artrópodos. La muda crea períodos en que el animal es más vulnerable y puede buscar refugio."
+    },
+    {
+      "id": "cnidarios_polipos_y_medusas",
+      "tema": "Diversidad de invertebrados",
+      "titulo": "Cnidarios: pólipos y medusas",
+      "alias": [
+        "medusa",
+        "anémona",
+        "cnidocitos"
+      ],
+      "preguntas": [
+        "¿Qué tienen en común una medusa y una anémona?"
+      ],
+      "respuesta": "Ambas poseen células especializadas llamadas cnidocitos, que ayudan a capturar alimento y a defenderse. Sus tentáculos rodean la región de la boca.",
+      "detalle": "Una anémona tiene la forma de pólipo, con el cuerpo generalmente sujeto a una superficie. Una medusa tiene una campana y suele nadar. En algunas especies ambas formas aparecen en distintas etapas de la vida."
+    },
+    {
+      "id": "corales_y_arrecifes",
+      "tema": "Diversidad de invertebrados",
+      "titulo": "Corales y arrecifes",
+      "alias": [
+        "coral",
+        "pólipos",
+        "arrecife"
+      ],
+      "preguntas": [
+        "¿Qué parte de un coral está viva?"
+      ],
+      "respuesta": "Los pólipos son los pequeños animales vivos. En muchos corales forman colonias conectadas y depositan un esqueleto de carbonato de calcio que permanece bajo sus tejidos.",
+      "detalle": "Muchos corales de aguas someras albergan socios microscópicos fotosintéticos. Los pólipos también capturan alimento. A lo largo de generaciones, los esqueletos de organismos constructores contribuyen al relieve del arrecife."
+    },
+    {
+      "id": "cordados_sin_vertebras",
+      "tema": "Diversidad de invertebrados",
+      "titulo": "Cordados sin vértebras",
+      "alias": [
+        "anfioxo",
+        "tunicado",
+        "notocorda"
+      ],
+      "preguntas": [
+        "¿Todos los cordados son vertebrados?"
+      ],
+      "respuesta": "Los cordados presentan, al menos en alguna etapa, una estructura longitudinal de sostén llamada notocorda y un cordón nervioso dorsal. Incluyen también anfioxos y tunicados.",
+      "detalle": "La larva de una ascidia nada y lleva una notocorda en la cola. En el adulto fijo algunas de esas estructuras desaparecen. Estudiar el desarrollo ayuda a reconocer su parentesco."
+    },
+    {
+      "id": "gasteropodos",
+      "tema": "Diversidad de invertebrados",
+      "titulo": "Gasterópodos",
+      "alias": [
+        "caracol",
+        "babosa",
+        "rádula"
+      ],
+      "preguntas": [
+        "¿Cómo come un caracol una hoja?"
+      ],
+      "respuesta": "Muchos caracoles raspan superficies con una rádula, una cinta provista de diminutas piezas semejantes a dientes. La forma de estas piezas depende de la dieta.",
+      "detalle": "Los gasterópodos incluyen especies marinas, dulceacuícolas y terrestres. Algunos son herbívoros y otros depredadores. Las babosas muestran que la concha exterior prominente no es indispensable para reconocer este linaje."
+    },
+    {
+      "id": "miriapodos",
+      "tema": "Diversidad de invertebrados",
+      "titulo": "Miriápodos",
+      "alias": [
+        "ciempiés",
+        "milpiés",
+        "quilópodos",
+        "diplópodos"
+      ],
+      "preguntas": [
+        "¿Cómo distingo un ciempiés de un milpiés?"
+      ],
+      "respuesta": "Un ciempiés suele tener un par de patas por segmento portador de patas. En los milpiés, muchos de los anillos aparentes corresponden a segmentos dobles con dos pares.",
+      "detalle": "Muchos ciempiés son depredadores y muchos milpiés consumen restos vegetales. Los nombres comunes no indican una cifra fija de patas. Su número varía con la especie y puede cambiar durante el desarrollo."
+    },
+    {
+      "id": "moluscos_y_manto",
+      "tema": "Diversidad de invertebrados",
+      "titulo": "Moluscos y manto",
+      "alias": [
+        "molusco",
+        "concha",
+        "pie muscular"
+      ],
+      "preguntas": [
+        "¿Qué comparten un pulpo, una almeja y un caracol?"
+      ],
+      "respuesta": "Tienen un plan corporal con manto, masa visceral y estructuras derivadas de un pie muscular. El manto forma una concha en muchas especies.",
+      "detalle": "En un caracol, el pie funciona como superficie de desplazamiento. En un pulpo, estructuras derivadas de la región del pie incluyen brazos y embudo. Un molusco puede carecer de concha externa y seguir perteneciendo al grupo."
+    },
+    {
+      "id": "poriferos_o_esponjas",
+      "tema": "Diversidad de invertebrados",
+      "titulo": "Poríferos o esponjas",
+      "alias": [
+        "esponja",
+        "poros",
+        "coanocitos"
+      ],
+      "preguntas": [
+        "¿Cómo come una esponja sin boca?",
+        "¿Cómo se alimentan las esponjas?"
+      ],
+      "respuesta": "Entra agua por muchos poros. Células con un filamento móvil generan corrientes y capturan partículas diminutas. El agua sale por aberturas mayores.",
+      "detalle": "La red de canales lleva alimento y oxígeno al interior. Muchas esponjas se sostienen gracias a pequeñas espículas minerales, fibras de espongina o ambas. Tienen células especializadas, aunque carecen de órganos como corazón, cerebro e intestino."
+    },
+    {
+      "id": "aves",
+      "tema": "Diversidad de vertebrados",
+      "titulo": "Aves",
+      "alias": [
+        "ornitología",
+        "plumas",
+        "pico",
+        "huevos"
+      ],
+      "preguntas": [
+        "¿Un pingüino es un ave si no vuela?"
+      ],
+      "respuesta": "Sí. Tiene plumas, pico y otros rasgos heredados de las aves. Sus alas modificadas le permiten impulsarse bajo el agua.",
+      "detalle": "Las plumas retienen aire y contribuyen al aislamiento. Según su posición, también intervienen en vuelo, señales visuales o impermeabilización. Ni el vuelo ni la presencia de un solo rasgo aislado bastan para reconstruir todo el parentesco."
+    },
+    {
+      "id": "marsupiales_y_placentarios",
+      "tema": "Diversidad de vertebrados",
+      "titulo": "Marsupiales y placentarios",
+      "alias": [
+        "marsupio",
+        "zarigüeya",
+        "crías"
+      ],
+      "preguntas": [
+        "¿Por qué la cría de una zarigüeya nace tan pequeña?"
+      ],
+      "respuesta": "En los marsupiales, gran parte del desarrollo ocurre después del nacimiento mientras la cría recibe leche. En numerosas especies un marsupio ofrece protección adicional.",
+      "detalle": "En los placentarios suele haber una conexión placentaria más prolongada antes del nacimiento. También existen placentas en marsupiales y no todos poseen una bolsa bien formada. La historia del desarrollo ayuda a distinguir estos grupos."
+    },
+    {
+      "id": "peces_oseos",
+      "tema": "Diversidad de vertebrados",
+      "titulo": "Peces óseos",
+      "alias": [
+        "peces",
+        "ictiología",
+        "aletas",
+        "opérculo"
+      ],
+      "preguntas": [
+        "¿Cómo se mueve un pez sin hundirse o subir todo el tiempo?"
+      ],
+      "respuesta": "Muchos peces óseos combinan el movimiento del cuerpo y las aletas con una vejiga natatoria que ayuda a ajustar la flotabilidad. Hay especies que carecen de ella.",
+      "detalle": "Las branquias extraen oxígeno del agua. En muchos peces óseos están protegidas por un opérculo. Aletas con formas diferentes ayudan a frenar, girar o mantener velocidad según se viva en un arrecife, un río o mar abierto."
+    },
+    {
+      "id": "tiburones_y_rayas",
+      "tema": "Diversidad de vertebrados",
+      "titulo": "Tiburones y rayas",
+      "alias": [
+        "peces cartilaginosos",
+        "condrictios",
+        "electrorrecepción"
+      ],
+      "preguntas": [
+        "¿Por qué un tiburón es vertebrado si su esqueleto es de cartílago?"
+      ],
+      "respuesta": "Su cráneo y columna están formados principalmente por cartílago, un tejido de sostén que puede contener depósitos minerales. Pertenece al linaje de peces cartilaginosos.",
+      "detalle": "Tiburones y rayas poseen receptores capaces de detectar débiles campos eléctricos. Una raya puede utilizarlos para localizar animales ocultos en el sedimento, donde la visión ofrece poca información."
+    },
+    {
+      "id": "tortugas",
+      "tema": "Diversidad de vertebrados",
+      "titulo": "Tortugas",
+      "alias": [
+        "caparazón",
+        "plastrón",
+        "quelonios"
+      ],
+      "preguntas": [
+        "¿Puede una tortuga salir de su caparazón?"
+      ],
+      "respuesta": "El caparazón forma parte de su esqueleto. Su región dorsal incorpora costillas y vértebras modificadas y la región ventral se llama plastrón.",
+      "detalle": "En muchas especies las placas óseas están recubiertas por escudos de queratina. Las tortugas marinas transformaron sus extremidades anteriores en aletas, mientras que numerosas tortugas terrestres se sostienen sobre patas robustas."
+    },
+    {
+      "id": "barreras_islas_y_endemismo",
+      "tema": "Ecología y zoogeografía",
+      "titulo": "Barreras, islas y endemismo",
+      "alias": [
+        "biogeografía",
+        "endémico",
+        "dispersión"
+      ],
+      "preguntas": [
+        "¿Por qué hay animales que viven solo en una isla o en un valle?"
+      ],
+      "respuesta": "El aislamiento y una historia evolutiva propia pueden originar especies con distribución restringida. La capacidad de atravesar una barrera depende del animal.",
+      "detalle": "Un río ancho puede separar poblaciones de pequeños mamíferos terrestres y ofrecer una ruta para aves acuáticas. Endémico se refiere a una región concreta. Una especie puede ser común dentro de esa pequeña región y faltar en el resto del planeta."
+    },
+    {
+      "id": "competencia_y_particion_de_recursos",
+      "tema": "Ecología y zoogeografía",
+      "titulo": "Competencia y partición de recursos",
+      "alias": [
+        "competencia",
+        "coexistencia",
+        "recursos"
+      ],
+      "preguntas": [
+        "¿Cómo pueden vivir varias aves insectívoras en un mismo bosque?"
+      ],
+      "respuesta": "Pueden buscar alimento en zonas distintas, capturar presas de tamaños diferentes o alimentarse a distintas horas. Ese reparto reduce el solapamiento en el uso de recursos limitados.",
+      "detalle": "Una especie puede explorar el suelo y otra la copa del mismo árbol. Para probar que compiten habría que observar cómo cambia el acceso a un recurso escaso o el éxito de una especie cuando varía la presencia de la otra."
+    },
+    {
+      "id": "conservacion_y_corredores",
+      "tema": "Ecología y zoogeografía",
+      "titulo": "Conservación y corredores",
+      "alias": [
+        "fragmentación",
+        "conectividad",
+        "conservación animal"
+      ],
+      "preguntas": [
+        "¿Por qué conectar dos fragmentos de bosque puede ayudar a la fauna?"
+      ],
+      "respuesta": "Una conexión adecuada facilita desplazarse entre zonas de alimento y reproducción. También puede permitir intercambio de individuos y genes entre poblaciones antes aisladas.",
+      "detalle": "La eficacia depende de la especie. Un pasaje útil para aves del dosel puede ser poco adecuado para un anfibio que necesita humedad a nivel del suelo. Se evalúa su uso efectivo además de su aspecto en un mapa."
+    },
+    {
+      "id": "depredacion_y_defensas",
+      "tema": "Ecología y zoogeografía",
+      "titulo": "Depredación y defensas",
+      "alias": [
+        "depredador",
+        "presa",
+        "coevolución"
+      ],
+      "preguntas": [
+        "¿Cómo puede una presa reducir el riesgo de ser comida?"
+      ],
+      "respuesta": "Puede evitar el encuentro, pasar inadvertida, escapar o disuadir al depredador. Cada defensa tiene costos y su utilidad depende de cómo detecta y ataca el depredador.",
+      "detalle": "Vivir en grupo puede facilitar la detección de peligro, pero también atraer atención o aumentar la competencia por alimento. Los ecólogos comparan riesgos y beneficios en situaciones concretas."
+    },
+    {
+      "id": "habitat_nicho_y_distribucion",
+      "tema": "Ecología y zoogeografía",
+      "titulo": "Hábitat, nicho y distribución",
+      "alias": [
+        "hábitat",
+        "nicho",
+        "rango geográfico",
+        "zoogeografía"
+      ],
+      "preguntas": [
+        "¿Por qué un mapa de distribución no indica exactamente dónde veré un animal?"
+      ],
+      "respuesta": "El mapa delimita una región donde se ha registrado o se espera una especie. Dentro puede faltar su alimento, refugio o sitio de cría. Además, no todos los lugares se han estudiado igual.",
+      "detalle": "El hábitat es el ambiente utilizado. El nicho incluye las condiciones toleradas y la manera de usar recursos. Dos especies del mismo bosque pueden ocupar nichos diferentes si una come néctar en la copa y otra busca larvas bajo cortezas."
+    },
+    {
+      "id": "poblaciones_y_muestreo",
+      "tema": "Ecología y zoogeografía",
+      "titulo": "Poblaciones y muestreo",
+      "alias": [
+        "censo",
+        "abundancia",
+        "transección",
+        "cámara trampa"
+      ],
+      "preguntas": [
+        "¿Ver menos animales en una caminata significa que su población disminuyó?"
+      ],
+      "respuesta": "Es una posibilidad, pero también pueden haber cambiado su actividad o su detectabilidad. Hay que comparar observaciones con esfuerzo, horarios y métodos equivalentes.",
+      "detalle": "Las cámaras trampa permiten reconocer algunas especies discretas. Varios registros pueden corresponder al mismo individuo. Una estimación de abundancia necesita tener en cuenta ese problema y la posibilidad de que haya animales que nadie detectó."
+    },
+    {
+      "id": "redes_alimentarias_y_carroneros",
+      "tema": "Ecología y zoogeografía",
+      "titulo": "Redes alimentarias y carroñeros",
+      "alias": [
+        "cadena alimentaria",
+        "niveles tróficos",
+        "carroña"
+      ],
+      "preguntas": [
+        "¿Qué papel cumple un cóndor en una red alimentaria?"
+      ],
+      "respuesta": "Como carroñero obtiene energía de animales muertos. El carbono y otros nutrientes contenidos en los restos pasan en parte a su cuerpo y en parte al ambiente.",
+      "detalle": "Una cadena podría conectar una planta, un herbívoro y un carroñero. La red real incluye muchos caminos, competidores y descomponedores. Los nutrientes pueden circular, mientras que parte de la energía se dispersa como calor en cada transferencia."
+    },
+    {
+      "id": "regiones_zoogeograficas",
+      "tema": "Ecología y zoogeografía",
+      "titulo": "Regiones zoogeográficas",
+      "alias": [
+        "Neotrópico",
+        "Afrotropical",
+        "Australasia",
+        "fauna mundial"
+      ],
+      "preguntas": [
+        "¿Por qué la fauna de dos bosques tropicales de continentes distintos puede ser tan diferente?"
+      ],
+      "respuesta": "El clima influye, pero cada continente tiene una historia de aislamiento, conexión y evolución. Las regiones zoogeográficas resumen grandes patrones de parentesco y distribución.",
+      "detalle": "Los tucanes son propios de América y los cálaos son característicos de partes de África y Asia. Picos llamativos y dietas con frutos pueden aparecer en linajes distintos. Los límites entre regiones pueden ser graduales y variar según el grupo."
+    },
+    {
+      "id": "simbiosis_y_relaciones",
+      "tema": "Ecología y zoogeografía",
+      "titulo": "Simbiosis y relaciones",
+      "alias": [
+        "mutualismo",
+        "parasitismo",
+        "comensalismo",
+        "simbiosis"
+      ],
+      "preguntas": [
+        "¿Qué gana una planta cuando un animal visita sus flores?"
+      ],
+      "respuesta": "Si el visitante transfiere polen adecuado, puede favorecer la reproducción de la planta. El animal suele obtener alimento. El resultado depende de la flor, el comportamiento y el contexto.",
+      "detalle": "En el parasitismo una especie se beneficia a costa de su hospedador. En el comensalismo se identifica un beneficio para una y poco efecto detectable sobre la otra. La presencia de dos especies juntas no basta para saber qué relación tienen."
+    },
+    {
+      "id": "zoo_013",
+      "tema": "El reino animal",
+      "titulo": "Animales",
+      "alias": [
+        "animalia",
+        "seres vivos"
+      ],
+      "preguntas": [
+        "¿Qué tienen en común los animales?"
+      ],
+      "respuesta": "Están formados por muchas células y obtienen alimento de otros seres vivos o de sus restos. Algunos se desplazan toda la vida y otros, como muchas esponjas, viven fijos de adultos.",
+      "detalle": "",
+      "pagina_pdf": 87,
+      "pagina_libro": 87
+    },
+    {
+      "id": "zoo_012",
+      "tema": "El reino animal",
+      "titulo": "Zoología",
+      "alias": [
+        "zoólogo",
+        "reino animal"
+      ],
+      "preguntas": [
+        "¿Qué estudia la zoología?"
+      ],
+      "respuesta": "Estudia los animales. Investiga cómo viven, cómo funciona su cuerpo, de dónde vienen y cómo se relacionan con otros seres vivos.",
+      "detalle": "",
+      "pagina_pdf": 86,
+      "pagina_libro": 86
+    },
+    {
+      "id": "equinodermos",
+      "tema": "Equinodermos y hemicordados",
+      "titulo": "Equinodermos",
+      "alias": [
+        "estrella de mar",
+        "erizo",
+        "pepino de mar",
+        "pies ambulacrales",
+        "Diversidad de invertebrados",
+        "equinodermo"
+      ],
+      "preguntas": [
+        "¿Cómo camina una estrella de mar?",
+        "¿La estrella de mar tiene huesos?",
+        "¿Cómo se mueve una estrella de mar?",
+        "¿Qué tienen en común los erizos y las estrellas de mar?"
+      ],
+      "respuesta": "Son equinodermos. Viven en el mar, tienen piezas internas de material calcáreo y muchos presentan cinco partes o múltiplos de cinco al llegar a adultos.",
+      "detalle": "Los equinodermos viven en el mar y poseen un esqueleto interno de piezas calcáreas. En los erizos, muchas piezas forman un caparazón rígido con espinas móviles. La presencia de ese esqueleto es compatible con ser invertebrado. Estas piezas son osículos y su composición y desarrollo difieren de los huesos de un vertebrado.",
+      "pagina_pdf": 302,
+      "pagina_libro": 302
+    },
+    {
+      "id": "zoo_071",
+      "tema": "Equinodermos y hemicordados",
+      "titulo": "Erizos de mar",
+      "alias": [
+        "espinas",
+        "erizo de mar"
+      ],
+      "preguntas": [
+        "¿Para qué sirven las púas del erizo de mar?"
+      ],
+      "respuesta": "Ayudan a protegerlo y, junto con sus pequeños pies, a desplazarse. Las púas se articulan sobre una cubierta dura de placas.",
+      "detalle": "",
+      "pagina_pdf": 302,
+      "pagina_libro": 302
+    },
+    {
+      "id": "zoo_075",
+      "tema": "Equinodermos y hemicordados",
+      "titulo": "Estrellas de mar",
+      "alias": [
+        "estrella de mar",
+        "brazos"
+      ],
+      "preguntas": [
+        "¿Puede una estrella de mar recuperar un brazo perdido?"
+      ],
+      "respuesta": "Muchas pueden regenerar brazos. Solo en algunas especies un brazo separado con suficiente tejido puede originar otra estrella completa.",
+      "detalle": "",
+      "pagina_pdf": 313,
+      "pagina_libro": 313
+    },
+    {
+      "id": "zoo_077",
+      "tema": "Equinodermos y hemicordados",
+      "titulo": "Gusanos bellota",
+      "alias": [
+        "enteropneustos",
+        "hemicordados"
+      ],
+      "preguntas": [
+        "¿Por qué se llaman gusanos bellota?"
+      ],
+      "respuesta": "La parte delantera de su cuerpo recuerda una bellota. Muchos viven en galerías del fondo marino y recogen partículas de alimento.",
+      "detalle": "",
+      "pagina_pdf": 317,
+      "pagina_libro": 317
+    },
+    {
+      "id": "zoo_074",
+      "tema": "Equinodermos y hemicordados",
+      "titulo": "Lirios de mar",
+      "alias": [
+        "crinoideos"
+      ],
+      "preguntas": [
+        "¿Los lirios de mar son plantas?"
+      ],
+      "respuesta": "Son animales llamados crinoideos. Sus brazos ramificados parecen plumas y atrapan pequeñas partículas de alimento que viajan en el agua.",
+      "detalle": "",
+      "pagina_pdf": 312,
+      "pagina_libro": 312
+    },
+    {
+      "id": "zoo_076",
+      "tema": "Equinodermos y hemicordados",
+      "titulo": "Ofiuras",
+      "alias": [
+        "ofiura"
+      ],
+      "preguntas": [
+        "¿Cómo se distingue una ofiura de una estrella de mar?"
+      ],
+      "respuesta": "La ofiura tiene un disco central bien marcado y brazos delgados y flexibles. Usa esos brazos para avanzar sobre el fondo.",
+      "detalle": "",
+      "pagina_pdf": 316,
+      "pagina_libro": 316
+    },
+    {
+      "id": "zoo_073",
+      "tema": "Equinodermos y hemicordados",
+      "titulo": "Pepinos de mar",
+      "alias": [
+        "holoturias"
+      ],
+      "preguntas": [
+        "¿El pepino de mar es una planta?"
+      ],
+      "respuesta": "Es un animal emparentado con las estrellas de mar. Tiene cuerpo alargado y tentáculos alrededor de la boca que ayudan a recoger alimento.",
+      "detalle": "",
+      "pagina_pdf": 305,
+      "pagina_libro": 305
+    },
+    {
+      "id": "zoo_072",
+      "tema": "Equinodermos y hemicordados",
+      "titulo": "Pies ambulacrales",
+      "alias": [
+        "sistema ambulacral",
+        "caminar"
+      ],
+      "preguntas": [
+        "¿Cómo camina una estrella de mar?"
+      ],
+      "respuesta": "Tiene muchos pies diminutos bajo sus brazos. Un sistema de canales con líquido ayuda a moverlos. Al trabajar juntos permiten sujetarse y avanzar.",
+      "detalle": "",
+      "pagina_pdf": 304,
+      "pagina_libro": 304
+    },
+    {
+      "id": "zoo_047",
+      "tema": "Esponjas y otros invertebrados acuáticos",
+      "titulo": "Cnidarios",
+      "alias": [
+        "cnidario",
+        "anémona"
+      ],
+      "preguntas": [
+        "¿Qué tienen en común las medusas y los corales?"
+      ],
+      "respuesta": "Ambos son cnidarios. Tienen células especiales llamadas cnidocitos que les ayudan a capturar alimento y a defenderse. Las anémonas también pertenecen a este grupo.",
+      "detalle": "",
+      "pagina_pdf": 200,
+      "pagina_libro": 200
+    },
+    {
+      "id": "zoo_044",
+      "tema": "Esponjas y otros invertebrados acuáticos",
+      "titulo": "Coanocitos",
+      "alias": [
+        "filtración",
+        "ósculo"
+      ],
+      "preguntas": [
+        "¿Cómo consigue alimento una esponja?"
+      ],
+      "respuesta": "Unas células llamadas coanocitos agitan pequeños filamentos que mueven el agua. También atrapan partículas de alimento. El agua sale por aberturas llamadas ósculos.",
+      "detalle": "",
+      "pagina_pdf": 187,
+      "pagina_libro": 187
+    },
+    {
+      "id": "zoo_051",
+      "tema": "Esponjas y otros invertebrados acuáticos",
+      "titulo": "Corales",
+      "alias": [
+        "coral",
+        "arrecife"
+      ],
+      "preguntas": [
+        "¿Los corales son piedras o animales?"
+      ],
+      "respuesta": "Son animales. Muchos viven en colonias de pequeños pólipos que forman esqueletos duros. Al acumularse durante generaciones pueden construir arrecifes.",
+      "detalle": "",
+      "pagina_pdf": 207,
+      "pagina_libro": 207
+    },
+    {
+      "id": "zoo_052",
+      "tema": "Esponjas y otros invertebrados acuáticos",
+      "titulo": "Ctenóforos",
+      "alias": [
+        "medusas peine",
+        "arcoíris"
+      ],
+      "preguntas": [
+        "¿Por qué algunos animales transparentes del mar parecen arcoíris?"
+      ],
+      "respuesta": "Los ctenóforos nadan con filas de diminutos pelos móviles. Al pasar por esas filas, la luz se separa en colores que parecen recorrer el cuerpo.",
+      "detalle": "",
+      "pagina_pdf": 216,
+      "pagina_libro": 216
+    },
+    {
+      "id": "zoo_046",
+      "tema": "Esponjas y otros invertebrados acuáticos",
+      "titulo": "Espículas",
+      "alias": [
+        "espongina"
+      ],
+      "preguntas": [
+        "¿Qué sostiene el cuerpo de una esponja?"
+      ],
+      "respuesta": "Muchas tienen diminutas piezas minerales llamadas espículas. Otras cuentan con fibras flexibles de una proteína llamada espongina.",
+      "detalle": "",
+      "pagina_pdf": 198,
+      "pagina_libro": 198
+    },
+    {
+      "id": "zoo_043",
+      "tema": "Esponjas y otros invertebrados acuáticos",
+      "titulo": "Esponjas de mar",
+      "alias": [
+        "poríferos",
+        "esponja"
+      ],
+      "preguntas": [
+        "¿Las esponjas son animales o plantas?"
+      ],
+      "respuesta": "Son animales acuáticos. Aunque muchas viven fijas a las rocas, se alimentan capturando partículas que llegan con el agua a través de sus poros.",
+      "detalle": "",
+      "pagina_pdf": 181,
+      "pagina_libro": 181
+    },
+    {
+      "id": "zoo_049",
+      "tema": "Esponjas y otros invertebrados acuáticos",
+      "titulo": "Medusas",
+      "alias": [
+        "medusa",
+        "campana"
+      ],
+      "preguntas": [
+        "¿Cómo nadan las medusas?"
+      ],
+      "respuesta": "Contraen su cuerpo en forma de campana y empujan agua hacia atrás. Ese impulso las mueve, aunque las corrientes también las transportan.",
+      "detalle": "",
+      "pagina_pdf": 204,
+      "pagina_libro": 204
+    },
+    {
+      "id": "zoo_048",
+      "tema": "Esponjas y otros invertebrados acuáticos",
+      "titulo": "Picadura de medusa",
+      "alias": [
+        "picadura",
+        "cnidocitos"
+      ],
+      "preguntas": [
+        "¿Por qué pican las medusas?"
+      ],
+      "respuesta": "En sus tentáculos hay células con cápsulas diminutas. Al activarse pueden liberar un filamento y sustancias que causan irritación. Así capturan pequeñas presas.",
+      "detalle": "",
+      "pagina_pdf": 201,
+      "pagina_libro": 201
+    },
+    {
+      "id": "zoo_053",
+      "tema": "Esponjas y otros invertebrados acuáticos",
+      "titulo": "Placozoos",
+      "alias": [
+        "placozoo"
+      ],
+      "preguntas": [
+        "¿Hay animales planos sin cabeza ni patas?"
+      ],
+      "respuesta": "Sí. Los placozoos son diminutos animales marinos con forma de lámina. Se deslizan sobre superficies y aprovechan partículas de alimento y microorganismos.",
+      "detalle": "",
+      "pagina_pdf": 222,
+      "pagina_libro": 222
+    },
+    {
+      "id": "zoo_050",
+      "tema": "Esponjas y otros invertebrados acuáticos",
+      "titulo": "Pólipos",
+      "alias": [
+        "pólipo",
+        "ciclo de vida"
+      ],
+      "preguntas": [
+        "¿Qué diferencia hay entre un pólipo y una medusa?"
+      ],
+      "respuesta": "El pólipo suele vivir sujeto a una superficie con los tentáculos hacia arriba. La medusa suele nadar libremente. Algunas especies pasan por ambas formas durante su vida.",
+      "detalle": "",
+      "pagina_pdf": 206,
+      "pagina_libro": 206
+    },
+    {
+      "id": "zoo_045",
+      "tema": "Esponjas y otros invertebrados acuáticos",
+      "titulo": "Regeneración de esponjas",
+      "alias": [
+        "regeneración"
+      ],
+      "preguntas": [
+        "¿Puede una esponja recuperar una parte perdida?"
+      ],
+      "respuesta": "Muchas esponjas pueden reparar partes de su cuerpo. En algunas especies un fragmento puede incluso originar otra esponja.",
+      "detalle": "",
+      "pagina_pdf": 196,
+      "pagina_libro": 196
+    },
+    {
+      "id": "aprendizaje_y_memoria",
+      "tema": "Etología y comportamiento",
+      "titulo": "Aprendizaje y memoria",
+      "alias": [
+        "habituación",
+        "condicionamiento",
+        "aprendizaje social"
+      ],
+      "preguntas": [
+        "¿Cómo distingue un animal una señal útil de un ruido repetido?"
+      ],
+      "respuesta": "En la habituación disminuye la respuesta a un estímulo repetido sin consecuencias importantes. En el aprendizaje asociativo, un acontecimiento ayuda a predecir otro.",
+      "detalle": "Un ave puede aprender qué aspecto tiene un fruto comestible y recordar su ubicación. Si aprende observando a otra, interviene aprendizaje social. Para distinguir aprendizaje de cansancio se observa si aún responde a un estímulo distinto."
+    },
+    {
+      "id": "comunicacion_animal",
+      "tema": "Etología y comportamiento",
+      "titulo": "Comunicación animal",
+      "alias": [
+        "llamadas",
+        "gestos",
+        "olor",
+        "vibración"
+      ],
+      "preguntas": [
+        "¿Cómo se comunican los animales si no hablan como nosotros?"
+      ],
+      "respuesta": "Usan sonidos, posturas, colores, sustancias químicas o vibraciones. Una señal del emisor modifica la conducta de quien la recibe y comunica algo relevante en ese contexto.",
+      "detalle": "La danza de algunas abejas melíferas transmite información sobre la dirección y distancia de una fuente de alimento. En un ambiente de vegetación cerrada, un sonido puede llegar más lejos que un gesto visual."
+    },
+    {
+      "id": "cortejo_y_eleccion_de_pareja",
+      "tema": "Etología y comportamiento",
+      "titulo": "Cortejo y elección de pareja",
+      "alias": [
+        "selección sexual",
+        "exhibición",
+        "lek",
+        "gallito de las rocas"
+      ],
+      "preguntas": [
+        "¿Por qué los gallitos de las rocas se reúnen a exhibirse?"
+      ],
+      "respuesta": "Los machos pueden reunirse en áreas de exhibición llamadas leks. Mediante movimientos y vocalizaciones compiten por oportunidades de aparearse y las hembras pueden visitar y elegir.",
+      "detalle": "Un rasgo que aumenta las oportunidades de apareamiento puede extenderse aunque tenga costos, como gastar energía o llamar la atención de depredadores. Se contrasta esa explicación midiendo la conducta y el éxito reproductivo."
+    },
+    {
+      "id": "cuidado_parental",
+      "tema": "Etología y comportamiento",
+      "titulo": "Cuidado parental",
+      "alias": [
+        "incubación",
+        "nidos",
+        "crías",
+        "estrategias reproductivas"
+      ],
+      "preguntas": [
+        "¿Por qué unas crías reciben cuidado y otras se independizan pronto?"
+      ],
+      "respuesta": "Proteger huevos, incubarlos o alimentar crías puede aumentar su supervivencia. Ese cuidado también consume tiempo y energía que podrían dedicarse a otras actividades.",
+      "detalle": "En algunos peces el macho protege una puesta. En numerosas aves ambos adultos llevan alimento. El tamaño de la camada, la disponibilidad de alimento y el riesgo de depredación ayudan a explicar la variedad de estrategias."
+    },
+    {
+      "id": "herramientas_y_resolucion_de_problemas",
+      "tema": "Etología y comportamiento",
+      "titulo": "Herramientas y resolución de problemas",
+      "alias": [
+        "herramienta",
+        "cuervos",
+        "nutria marina",
+        "cognición animal"
+      ],
+      "preguntas": [
+        "¿Puede un animal usar un objeto para conseguir alimento?"
+      ],
+      "respuesta": "Sí. Algunas nutrias marinas golpean presas duras contra una piedra y ciertos cuervos usan objetos para alcanzar alimento. Los casos se estudian observando la secuencia de acciones y su resultado.",
+      "detalle": "Resolver una tarea puede depender de experiencia previa, exploración o aprendizaje social. Para comprender el mecanismo se comparan tareas nuevas y conocidas y se observa si la conducta cambia cuando deja de funcionar."
+    },
+    {
+      "id": "jerarquias_grupos_y_territorio",
+      "tema": "Etología y comportamiento",
+      "titulo": "Jerarquías, grupos y territorio",
+      "alias": [
+        "dominancia",
+        "territorialidad",
+        "manada",
+        "cardumen"
+      ],
+      "preguntas": [
+        "¿El animal dominante dirige todo lo que hace un grupo?"
+      ],
+      "respuesta": "La dominancia describe resultados relativamente repetidos de interacciones, por ejemplo quién accede antes a un recurso. La iniciativa de desplazarse o localizar alimento puede corresponder a otros individuos.",
+      "detalle": "Un cardumen puede girar siguiendo señales de vecinos cercanos sin un líder fijo. Un territorio es un espacio que se defiende; un área de actividad incluye el espacio utilizado aunque no se defienda."
+    },
+    {
+      "id": "migracion_y_orientacion",
+      "tema": "Etología y comportamiento",
+      "titulo": "Migración y orientación",
+      "alias": [
+        "ruta migratoria",
+        "brújula solar",
+        "campo magnético"
+      ],
+      "preguntas": [
+        "¿Cómo encuentran el camino los animales migratorios?"
+      ],
+      "respuesta": "Según la especie, utilizan el Sol, estrellas, olores, referencias del paisaje o información magnética. En algunas rutas también cuenta el aprendizaje de individuos experimentados.",
+      "detalle": "Migrar suele implicar un desplazamiento regular entre áreas usadas en épocas diferentes. Se distingue de la dispersión de un joven que abandona su lugar natal. Seguir individuos identificados revela rutas que un solo avistamiento no puede mostrar."
+    },
+    {
+      "id": "que_pregunta_la_etologia",
+      "tema": "Etología y comportamiento",
+      "titulo": "Qué pregunta la etología",
+      "alias": [
+        "etólogo",
+        "Tinbergen",
+        "causa",
+        "función"
+      ],
+      "preguntas": [
+        "¿Cómo se estudia por qué canta un ave?"
+      ],
+      "respuesta": "Hay varias preguntas compatibles. ¿Qué estímulo inicia el canto? ¿Cómo se desarrolla? ¿Qué consecuencias tiene para la reproducción? ¿Cómo se relaciona con las señales de especies emparentadas?",
+      "detalle": "Una observación puede mostrar que un macho canta al amanecer. Para saber si atrae pareja o marca territorio se comparan respuestas de posibles parejas y rivales, horarios y contextos. Cantar en el mismo momento cada día no resuelve por sí solo su función."
+    },
+    {
+      "id": "aves_y_dinosaurios",
+      "tema": "Evolución animal",
+      "titulo": "Aves y dinosaurios",
+      "alias": [
+        "terópodos",
+        "dinosaurios con plumas"
+      ],
+      "preguntas": [
+        "¿Qué significa decir que las aves son dinosaurios?",
+        "¿Las aves son dinosaurios?"
+      ],
+      "respuesta": "Las aves descienden de dinosaurios terópodos y se incluyen dentro de ese grupo. La extinción de finales del Cretácico acabó con los dinosaurios no avianos; sobrevivieron algunos linajes de aves.",
+      "detalle": "Fósiles con plumas, huesos y posturas de nidificación ayudan a reconstruir ese parentesco. Las plumas aparecieron antes que el vuelo activo de las aves modernas y también pudieron servir para aislamiento o exhibición."
+    },
+    {
+      "id": "especiacion_y_aislamiento",
+      "tema": "Evolución animal",
+      "titulo": "Especiación y aislamiento",
+      "alias": [
+        "nueva especie",
+        "flujo génico",
+        "barrera geográfica"
+      ],
+      "preguntas": [
+        "¿Una cordillera puede contribuir al origen de nuevas especies?"
+      ],
+      "respuesta": "Puede separar poblaciones y reducir el intercambio de genes. La selección, las variantes nuevas y los cambios por azar pueden entonces producir diferencias acumuladas.",
+      "detalle": "La separación geográfica por sí sola no garantiza especies distintas. Para reconstruir el proceso se comparan parentesco, señales de cortejo, hábitats y, cuando corresponde, posibilidades de cruzamiento."
+    },
+    {
+      "id": "fosiles_y_transicion_al_medio_terrestre",
+      "tema": "Evolución animal",
+      "titulo": "Fósiles y transición al medio terrestre",
+      "alias": [
+        "paleozoología",
+        "tetrápodos",
+        "huellas fósiles"
+      ],
+      "preguntas": [
+        "¿Qué puede decir una huella fósil sobre un animal que ya no existe?"
+      ],
+      "respuesta": "Las huellas pueden revelar dirección, apoyo de las extremidades o secuencias de pasos. Los huesos y otros restos ofrecen evidencia diferente sobre anatomía y parentesco.",
+      "detalle": "Los fósiles de antiguos parientes de los tetrápodos muestran combinaciones de rasgos acuáticos y estructuras capaces de servir de apoyo. Una transición reúne cambios en muchos linajes y ambientes a lo largo del tiempo."
+    },
+    {
+      "id": "homologia_y_convergencia",
+      "tema": "Evolución animal",
+      "titulo": "Homología y convergencia",
+      "alias": [
+        "aleta de ballena",
+        "ala de murciélago",
+        "analogía"
+      ],
+      "preguntas": [
+        "¿Por qué se parecen un tiburón y un delfín si no son parientes cercanos?"
+      ],
+      "respuesta": "Sus cuerpos hidrodinámicos facilitan el desplazamiento por agua. La evolución de rasgos similares en linajes distintos se llama convergencia.",
+      "detalle": "Por dentro, la aleta pectoral del delfín conserva el patrón de huesos de una extremidad anterior de mamífero. Su parentesco con el brazo humano es un ejemplo de homología. El parecido externo y la historia de una estructura responden preguntas diferentes."
+    },
+    {
+      "id": "seleccion_natural_y_adaptacion",
+      "tema": "Evolución animal",
+      "titulo": "Selección natural y adaptación",
+      "alias": [
+        "variación heredable",
+        "adaptación",
+        "evolución"
+      ],
+      "preguntas": [
+        "¿Cómo puede cambiar la forma de un pico a lo largo de generaciones?"
+      ],
+      "respuesta": "Si existen diferencias heredables en la forma del pico y algunas ayudan a dejar más descendientes bajo unas condiciones concretas, su frecuencia puede aumentar en la población.",
+      "detalle": "La ventaja depende del entorno. Un pico robusto puede abrir determinadas semillas y otro fino alcanzar insectos en grietas. El cambio evolutivo se mide comparando generaciones, no observando cuánto se esfuerza un ave individual."
+    },
+    {
+      "id": "zoo_006",
+      "tema": "Evolución y animales prehistóricos",
+      "titulo": "Dinosaurios",
+      "alias": [
+        "dinosaurio",
+        "triásico"
+      ],
+      "preguntas": [
+        "¿Qué eran los dinosaurios?"
+      ],
+      "respuesta": "Fueron un grupo muy diverso de reptiles. Algunos comían plantas y otros comían animales. Sus descendientes vivos son las aves.",
+      "detalle": "",
+      "pagina_pdf": 56,
+      "pagina_libro": 56
+    },
+    {
+      "id": "zoo_001",
+      "tema": "Evolución y animales prehistóricos",
+      "titulo": "Evolución animal",
+      "alias": [
+        "evolución",
+        "selección natural"
+      ],
+      "preguntas": [
+        "¿Cómo cambian los animales con el paso del tiempo?"
+      ],
+      "respuesta": "Los individuos de una especie presentan diferencias. Algunas se heredan y pueden hacerse más frecuentes a lo largo de muchas generaciones. Así cambian las poblaciones.",
+      "detalle": "",
+      "pagina_pdf": 15,
+      "pagina_libro": 15
+    },
+    {
+      "id": "zoo_002",
+      "tema": "Evolución y animales prehistóricos",
+      "titulo": "Explosión cámbrica",
+      "alias": [
+        "cámbrico",
+        "primeros animales"
+      ],
+      "preguntas": [
+        "¿Aparecieron todos los animales al mismo tiempo?"
+      ],
+      "respuesta": "Los animales surgieron en distintas épocas. Durante el Cámbrico aparecieron en el registro fósil muchas formas corporales diferentes a lo largo de millones de años.",
+      "detalle": "",
+      "pagina_pdf": 23,
+      "pagina_libro": 23
+    },
+    {
+      "id": "zoo_009",
+      "tema": "Evolución y animales prehistóricos",
+      "titulo": "Extinción de los dinosaurios",
+      "alias": [
+        "asteroide",
+        "extinción",
+        "cretácico",
+        "por qué se extinguieron los dinosaurios"
+      ],
+      "preguntas": [
+        "¿Por qué desaparecieron tantos dinosaurios?"
+      ],
+      "respuesta": "Hace unos 66 millones de años, el impacto de un gran asteroide alteró el clima y la disponibilidad de alimento. Entre los dinosaurios sobrevivieron antepasados de las aves actuales.",
+      "detalle": "",
+      "pagina_pdf": 65,
+      "pagina_libro": 65
+    },
+    {
+      "id": "zoo_008",
+      "tema": "Evolución y animales prehistóricos",
+      "titulo": "Ictiosaurios",
+      "alias": [
+        "reptiles marinos"
+      ],
+      "preguntas": [
+        "¿Los ictiosaurios eran delfines?"
+      ],
+      "respuesta": "Eran reptiles marinos que respiraban aire. Su cuerpo se parecía al de los delfines porque una forma alargada facilita nadar con rapidez.",
+      "detalle": "",
+      "pagina_pdf": 62,
+      "pagina_libro": 62
+    },
+    {
+      "id": "zoo_005",
+      "tema": "Evolución y animales prehistóricos",
+      "titulo": "Insectos gigantes",
+      "alias": [
+        "libélulas gigantes",
+        "carbonífero"
+      ],
+      "preguntas": [
+        "¿Existieron insectos enormes?"
+      ],
+      "respuesta": "Sí. Algunos parientes antiguos de las libélulas medían más de medio metro de punta a punta de las alas. El aire rico en oxígeno pudo favorecer ese tamaño.",
+      "detalle": "",
+      "pagina_pdf": 48,
+      "pagina_libro": 48
+    },
+    {
+      "id": "zoo_011",
+      "tema": "Evolución y animales prehistóricos",
+      "titulo": "Mamíferos del Cenozoico",
+      "alias": [
+        "cenozoico"
+      ],
+      "preguntas": [
+        "¿Qué pasó con los mamíferos después de la gran extinción?"
+      ],
+      "respuesta": "Ya existían mamíferos cuando vivían los grandes dinosaurios. Después se diversificaron y ocuparon muchos ambientes, desde el mar hasta el aire.",
+      "detalle": "",
+      "pagina_pdf": 81,
+      "pagina_libro": 81
+    },
+    {
+      "id": "zoo_010",
+      "tema": "Evolución y animales prehistóricos",
+      "titulo": "Origen de las aves",
+      "alias": [
+        "dinosaurios con plumas",
+        "terópodos"
+      ],
+      "preguntas": [
+        "¿Las aves descienden de los dinosaurios?"
+      ],
+      "respuesta": "Sí. Las aves pertenecen a una rama de dinosaurios llamados terópodos. Algunos de sus parientes ya tenían plumas antes de que apareciera el vuelo de las aves.",
+      "detalle": "",
+      "pagina_pdf": 66,
+      "pagina_libro": 66
+    },
+    {
+      "id": "zoo_003",
+      "tema": "Evolución y animales prehistóricos",
+      "titulo": "Primeros peces",
+      "alias": [
+        "peces sin mandíbula",
+        "lamprea"
+      ],
+      "preguntas": [
+        "¿Todos los peces antiguos tenían mandíbulas?"
+      ],
+      "respuesta": "Algunos de los primeros vertebrados acuáticos carecían de mandíbulas y tenían placas duras que cubrían parte de su cuerpo. Hoy las lampreas también carecen de mandíbulas.",
+      "detalle": "",
+      "pagina_pdf": 26,
+      "pagina_libro": 26
+    },
+    {
+      "id": "zoo_004",
+      "tema": "Evolución y animales prehistóricos",
+      "titulo": "Primeros tetrápodos",
+      "alias": [
+        "salida del agua",
+        "aletas lobuladas"
+      ],
+      "preguntas": [
+        "¿De dónde vienen los vertebrados con cuatro extremidades?"
+      ],
+      "respuesta": "Sus antepasados fueron peces con aletas carnosas y huesos internos. Los primeros tetrápodos aún pasaban mucho tiempo en el agua.",
+      "detalle": "",
+      "pagina_pdf": 41,
+      "pagina_libro": 41
+    },
+    {
+      "id": "zoo_007",
+      "tema": "Evolución y animales prehistóricos",
+      "titulo": "Pterosaurios",
+      "alias": [
+        "pterodáctilo",
+        "reptiles voladores"
+      ],
+      "preguntas": [
+        "¿Los reptiles voladores eran dinosaurios?"
+      ],
+      "respuesta": "Los pterosaurios eran parientes de los dinosaurios. Sus alas tenían una membrana sostenida por un dedo muy largo.",
+      "detalle": "",
+      "pagina_pdf": 61,
+      "pagina_libro": 61
+    },
+    {
+      "id": "bosques_montanos_de_huanuco",
+      "tema": "Fauna y ambientes del Perú",
+      "titulo": "Bosques montanos de Huánuco",
+      "alias": [
+        "Huánuco",
+        "bosque nublado",
+        "gallito de las rocas",
+        "vertiente oriental"
+      ],
+      "preguntas": [
+        "¿Por qué cambia la fauna al viajar desde un valle andino hacia un bosque nublado?"
+      ],
+      "respuesta": "Al cambiar de altitud y de vertiente varían temperatura, humedad y vegetación. Esas condiciones cambian los alimentos y refugios disponibles para cada especie.",
+      "detalle": "En sectores boscosos de la vertiente oriental andina, los frugívoros como el gallito de las rocas conectan árboles al transportar semillas. Buscar una especie requiere considerar la altitud y el tipo de bosque, además del nombre de la región."
+    },
+    {
+      "id": "colibries_y_flores_andinas",
+      "tema": "Fauna y ambientes del Perú",
+      "titulo": "Colibríes y flores andinas",
+      "alias": [
+        "picaflor",
+        "néctar",
+        "polinización"
+      ],
+      "preguntas": [
+        "¿Por qué algunos picaflores quedan suspendidos frente a una flor?"
+      ],
+      "respuesta": "Su batido de alas genera fuerzas que permiten mantener la posición mientras acceden al néctar. También capturan pequeños artrópodos que les aportan nutrientes.",
+      "detalle": "Al visitar flores, la cabeza o el pico pueden recoger y depositar polen. Una visita no siempre poliniza: depende de que el ave toque las estructuras adecuadas y después visite otra flor compatible."
+    },
+    {
+      "id": "condor_andino",
+      "tema": "Fauna y ambientes del Perú",
+      "titulo": "Cóndor andino",
+      "alias": [
+        "Vultur gryphus",
+        "cóndor",
+        "planeo",
+        "carroñero"
+      ],
+      "preguntas": [
+        "¿Por qué un cóndor da vueltas antes de alejarse de una montaña?",
+        "¿Qué come el cóndor andino?"
+      ],
+      "respuesta": "A menudo está aprovechando aire que asciende. Puede ganar altura describiendo círculos y después recorrer distancia en planeo mientras busca alimento.",
+      "detalle": "Sus alas amplias permiten utilizar bien esas corrientes. Como encuentra carroña de manera irregular, explorar grandes superficies con un gasto reducido de energía resulta especialmente importante. Se alimenta principalmente de restos de animales muertos, incluidos grandes herbívoros."
+    },
+    {
+      "id": "delfines_de_rio_amazonicos",
+      "tema": "Fauna y ambientes del Perú",
+      "titulo": "Delfines de río amazónicos",
+      "alias": [
+        "delfín rosado",
+        "bufeo",
+        "Inia",
+        "Amazonía"
+      ],
+      "preguntas": [
+        "¿Cómo encuentra peces un delfín de río en agua turbia?"
+      ],
+      "respuesta": "Puede usar ecolocalización para obtener información de presas y obstáculos, además de otros sentidos. Respira por pulmones y debe subir a la superficie para tomar aire.",
+      "detalle": "La inundación estacional conecta cauces y otros ambientes acuáticos. Cuando cambia la conectividad también cambian las rutas de las presas y los espacios que los delfines pueden explorar."
+    },
+    {
+      "id": "guacharos_de_tingo_maria",
+      "tema": "Fauna y ambientes del Perú",
+      "titulo": "Guácharos de Tingo María",
+      "alias": [
+        "guácharo",
+        "Steatornis caripensis",
+        "Huánuco",
+        "ave de cueva"
+      ],
+      "preguntas": [
+        "¿En Huánuco hay un ave que se oriente con ecos?"
+      ],
+      "respuesta": "Sí. En el Parque Nacional Tingo María habitan guácharos, aves nocturnas que descansan en cuevas. Emiten chasquidos y usan sus ecos para orientarse en la oscuridad.",
+      "detalle": "Salen a buscar frutos y pueden transportar semillas. Compararlos con murciélagos muestra que la ecolocalización apareció en linajes diferentes. Además, descansar en una cueva y alimentarse en el bosque conecta dos ambientes en un solo ciclo diario."
+    },
+    {
+      "id": "mar_de_humboldt_y_anchoveta",
+      "tema": "Fauna y ambientes del Perú",
+      "titulo": "Mar de Humboldt y anchoveta",
+      "alias": [
+        "costa peruana",
+        "afloramiento",
+        "anchoveta",
+        "aves guaneras"
+      ],
+      "preguntas": [
+        "¿Cómo puede el océano frente a una costa desértica alimentar tantas aves?"
+      ],
+      "respuesta": "Los afloramientos llevan hacia la superficie agua rica en nutrientes. Con luz suficiente, estos nutrientes favorecen al fitoplancton, que sostiene redes alimentarias marinas.",
+      "detalle": "La anchoveta consume plancton y sirve de alimento a aves marinas, peces mayores y mamíferos. Los cambios de temperatura y circulación alteran dónde se concentra el alimento y adónde deben desplazarse sus consumidores."
+    },
+    {
+      "id": "pinguino_de_humboldt",
+      "tema": "Fauna y ambientes del Perú",
+      "titulo": "Pingüino de Humboldt",
+      "alias": [
+        "pingüino del Perú",
+        "Spheniscus humboldti",
+        "costa"
+      ],
+      "preguntas": [
+        "¿Hay pingüinos en Perú aunque no haya hielo en sus playas?"
+      ],
+      "respuesta": "Sí. El pingüino de Humboldt habita costas de Perú y Chile. Su vida depende de zonas marinas con alimento y de lugares terrestres adecuados para descansar y reproducirse.",
+      "detalle": "Con las alas se impulsa bajo el agua y con el pico captura presas, entre ellas peces. Visitar la costa para reproducirse y entrar al mar para alimentarse conecta dos ambientes en su ciclo de vida."
+    },
+    {
+      "id": "vicuna_y_puna",
+      "tema": "Fauna y ambientes del Perú",
+      "titulo": "Vicuña y puna",
+      "alias": [
+        "Vicugna vicugna",
+        "camélidos",
+        "puna"
+      ],
+      "preguntas": [
+        "¿Cómo encuentra alimento la vicuña en la puna?"
+      ],
+      "respuesta": "Es un camélido silvestre que se alimenta principalmente de vegetación baja. Usa ambientes altoandinos donde la disponibilidad de pastos y agua cambia con las estaciones.",
+      "detalle": "Su fibra fina contribuye al aislamiento frente al frío. La distribución de grupos depende tanto de los recursos como de la conducta social. Una fotografía del paisaje muestra el hábitat; seguir sus actividades permite estudiar el nicho."
+    },
+    {
+      "id": "zoo_032",
+      "tema": "Forma del cuerpo y adaptaciones",
+      "titulo": "Adaptaciones",
+      "alias": [
+        "adaptación",
+        "hábitat"
+      ],
+      "preguntas": [
+        "¿Cómo se adaptan los animales a su ambiente?"
+      ],
+      "respuesta": "Algunas características heredadas ayudan a sobrevivir y dejar descendencia en cierto ambiente. Por ejemplo, un pelaje espeso ayuda a conservar calor en lugares fríos.",
+      "detalle": "",
+      "pagina_pdf": 134,
+      "pagina_libro": 134
+    },
+    {
+      "id": "zoo_033",
+      "tema": "Forma del cuerpo y adaptaciones",
+      "titulo": "Camuflaje",
+      "alias": [
+        "esconderse",
+        "mimetismo"
+      ],
+      "preguntas": [
+        "¿Por qué algunos animales se parecen a las hojas?"
+      ],
+      "respuesta": "Su forma o color les permite confundirse con el entorno. Así un insecto hoja puede pasar inadvertido ante un ave que busca comida.",
+      "detalle": "",
+      "pagina_pdf": 134,
+      "pagina_libro": 134
+    },
+    {
+      "id": "zoo_037",
+      "tema": "Forma del cuerpo y adaptaciones",
+      "titulo": "Canibalismo animal",
+      "alias": [
+        "canibalismo"
+      ],
+      "preguntas": [
+        "¿Puede un animal comer a otro de su misma especie?"
+      ],
+      "respuesta": "Sí. Ese comportamiento se llama canibalismo. Ocurre en algunas especies y sus causas varían según el alimento disponible y otras condiciones.",
+      "detalle": "",
+      "pagina_pdf": 137,
+      "pagina_libro": 137
+    },
+    {
+      "id": "zoo_031",
+      "tema": "Forma del cuerpo y adaptaciones",
+      "titulo": "Celoma",
+      "alias": [
+        "cavidad corporal"
+      ],
+      "preguntas": [
+        "¿Qué es el celoma?"
+      ],
+      "respuesta": "Es un espacio interno rodeado por un tejido del embrión llamado mesodermo. Puede alojar órganos y en algunos animales ayuda a sostener el cuerpo mediante la presión del líquido.",
+      "detalle": "",
+      "pagina_pdf": 132,
+      "pagina_libro": 132
+    },
+    {
+      "id": "zoo_034",
+      "tema": "Forma del cuerpo y adaptaciones",
+      "titulo": "Hibernación",
+      "alias": [
+        "hibernar",
+        "invierno"
+      ],
+      "preguntas": [
+        "¿Por qué algunos animales duermen durante el invierno?"
+      ],
+      "respuesta": "Durante la hibernación disminuyen mucho la actividad y el gasto de energía. Así algunos mamíferos sobreviven a temporadas de frío y escasez de comida.",
+      "detalle": "",
+      "pagina_pdf": 135,
+      "pagina_libro": 135
+    },
+    {
+      "id": "zoo_035",
+      "tema": "Forma del cuerpo y adaptaciones",
+      "titulo": "Migración animal",
+      "alias": [
+        "migración",
+        "aves migratorias"
+      ],
+      "preguntas": [
+        "¿Por qué viajan tantos animales cada año?"
+      ],
+      "respuesta": "Algunos se desplazan entre regiones para encontrar alimento, reproducirse o pasar una estación difícil. Muchas aves repiten estos viajes cada año.",
+      "detalle": "",
+      "pagina_pdf": 136,
+      "pagina_libro": 136
+    },
+    {
+      "id": "zoo_036",
+      "tema": "Forma del cuerpo y adaptaciones",
+      "titulo": "Reservas de energía",
+      "alias": [
+        "grasa",
+        "reservas"
+      ],
+      "preguntas": [
+        "¿Por qué algunos animales acumulan grasa?"
+      ],
+      "respuesta": "La grasa almacena energía que pueden utilizar cuando escasea el alimento o durante viajes largos. En algunos mamíferos también ayuda a conservar el calor.",
+      "detalle": "",
+      "pagina_pdf": 136,
+      "pagina_libro": 136
+    },
+    {
+      "id": "zoo_029",
+      "tema": "Forma del cuerpo y adaptaciones",
+      "titulo": "Simetría bilateral",
+      "alias": [
+        "derecha",
+        "izquierda"
+      ],
+      "preguntas": [
+        "¿Por qué muchos animales tienen dos lados parecidos?"
+      ],
+      "respuesta": "Su cuerpo sigue un patrón con una mitad derecha y otra izquierda semejantes. Una mariposa con las alas abiertas permite ver esta simetría.",
+      "detalle": "",
+      "pagina_pdf": 122,
+      "pagina_libro": 122
+    },
+    {
+      "id": "zoo_030",
+      "tema": "Forma del cuerpo y adaptaciones",
+      "titulo": "Simetría radial",
+      "alias": [
+        "simetría",
+        "radios"
+      ],
+      "preguntas": [
+        "¿Qué significa que un animal tenga simetría radial?"
+      ],
+      "respuesta": "Sus partes se disponen alrededor de un centro, como los radios de una rueda. Muchas medusas tienen este tipo de organización.",
+      "detalle": "",
+      "pagina_pdf": 122,
+      "pagina_libro": 122
+    },
+    {
+      "id": "zoo_061",
+      "tema": "Gusanos y pequeños invertebrados",
+      "titulo": "Anélidos",
+      "alias": [
+        "gusanos segmentados"
+      ],
+      "preguntas": [
+        "¿Qué animales tienen el cuerpo dividido en anillos?"
+      ],
+      "respuesta": "Los anélidos tienen el cuerpo organizado en segmentos. Entre ellos están las lombrices de tierra, las sanguijuelas y muchos gusanos marinos.",
+      "detalle": "",
+      "pagina_pdf": 266,
+      "pagina_libro": 266
+    },
+    {
+      "id": "zoo_066",
+      "tema": "Gusanos y pequeños invertebrados",
+      "titulo": "Animales entre granos de arena",
+      "alias": [
+        "meiofauna",
+        "gnatostomúlidos"
+      ],
+      "preguntas": [
+        "¿Hay animales que viven entre los granos de arena?"
+      ],
+      "respuesta": "Sí. Algunos son tan pequeños que se desplazan por los espacios llenos de agua entre los granos. Los gnatostomúlidos son un ejemplo marino.",
+      "detalle": "",
+      "pagina_pdf": 280,
+      "pagina_libro": 280
+    },
+    {
+      "id": "zoo_059",
+      "tema": "Gusanos y pequeños invertebrados",
+      "titulo": "Equiúridos",
+      "alias": [
+        "gusano cuchara"
+      ],
+      "preguntas": [
+        "¿Qué gusanos marinos tienen una especie de trompa?"
+      ],
+      "respuesta": "Los equiúridos usan una prolongación flexible para recoger partículas de alimento del fondo. Muchos pasan buena parte de su vida enterrados.",
+      "detalle": "",
+      "pagina_pdf": 256,
+      "pagina_libro": 256
+    },
+    {
+      "id": "zoo_060",
+      "tema": "Gusanos y pequeños invertebrados",
+      "titulo": "Gusanos de tubo",
+      "alias": [
+        "pogonóforos",
+        "simbiosis"
+      ],
+      "preguntas": [
+        "¿Cómo viven algunos gusanos marinos sin boca de adultos?"
+      ],
+      "respuesta": "Algunos alojan bacterias que producen nutrientes usando energía de sustancias del ambiente. El gusano les proporciona un lugar donde vivir y materiales que necesitan.",
+      "detalle": "",
+      "pagina_pdf": 259,
+      "pagina_libro": 259
+    },
+    {
+      "id": "zoo_063",
+      "tema": "Gusanos y pequeños invertebrados",
+      "titulo": "Lombrices de tierra",
+      "alias": [
+        "lombriz",
+        "humus"
+      ],
+      "preguntas": [
+        "¿Por qué las lombrices ayudan al suelo?"
+      ],
+      "respuesta": "Al excavar forman galerías por donde circulan aire y agua. También comen restos orgánicos y contribuyen a devolver nutrientes al suelo.",
+      "detalle": "",
+      "pagina_pdf": 270,
+      "pagina_libro": 270
+    },
+    {
+      "id": "nematodos",
+      "tema": "Gusanos y pequeños invertebrados",
+      "titulo": "Nematodos",
+      "alias": [
+        "gusanos redondos",
+        "nemátodos",
+        "suelo",
+        "Diversidad de invertebrados",
+        "nematodo",
+        "gusano redondo"
+      ],
+      "preguntas": [
+        "¿Qué animales diminutos se mueven en el agua que rodea los granos de suelo?",
+        "¿Qué son los gusanos redondos?"
+      ],
+      "respuesta": "Los nematodos tienen cuerpo alargado y cilíndrico. Muchos viven libres en el suelo o el agua y otros son parásitos de plantas o animales.",
+      "detalle": "Su tubo digestivo tiene boca y ano. En el suelo hay especies que consumen bacterias u hongos, otras que comen animales diminutos y otras asociadas a raíces. Estas dietas los conectan con distintos niveles de la red alimentaria.",
+      "pagina_pdf": 290,
+      "pagina_libro": 290
+    },
+    {
+      "id": "zoo_057",
+      "tema": "Gusanos y pequeños invertebrados",
+      "titulo": "Parásitos externos",
+      "alias": [
+        "ectoparásito",
+        "hospedador"
+      ],
+      "preguntas": [
+        "¿Qué es un ectoparásito?"
+      ],
+      "respuesta": "Es un animal u otro organismo que vive sobre la superficie de un hospedador y obtiene recursos de él. Algunos gusanos viven sobre la piel o las branquias de los peces.",
+      "detalle": "",
+      "pagina_pdf": 245,
+      "pagina_libro": 245
+    },
+    {
+      "id": "zoo_055",
+      "tema": "Gusanos y pequeños invertebrados",
+      "titulo": "Planarias",
+      "alias": [
+        "planaria"
+      ],
+      "preguntas": [
+        "¿Qué son las planarias?"
+      ],
+      "respuesta": "Son pequeños gusanos planos. Muchas viven en agua dulce y se deslizan con ayuda de diminutos cilios. Algunas tienen manchas sensibles a la luz.",
+      "detalle": "",
+      "pagina_pdf": 237,
+      "pagina_libro": 237
+    },
+    {
+      "id": "platelmintos",
+      "tema": "Gusanos y pequeños invertebrados",
+      "titulo": "Platelmintos",
+      "alias": [
+        "gusano plano",
+        "planaria",
+        "simetría bilateral",
+        "Diversidad de invertebrados",
+        "gusanos planos"
+      ],
+      "preguntas": [
+        "¿Cómo respira un gusano plano sin pulmones?",
+        "¿Qué son los gusanos planos?"
+      ],
+      "respuesta": "Son animales de cuerpo aplanado. Algunos viven libremente en el agua o en lugares húmedos y otros son parásitos que dependen de un hospedador.",
+      "detalle": "Las planarias de vida libre se desplazan con músculos y cilios y tienen una región anterior con estructuras sensoriales. Algunas pueden regenerar partes perdidas. Platelminto incluye también animales con otros modos de vida.",
+      "pagina_pdf": 232,
+      "pagina_libro": 232
+    },
+    {
+      "id": "zoo_062",
+      "tema": "Gusanos y pequeños invertebrados",
+      "titulo": "Poliquetos",
+      "alias": [
+        "cerdas",
+        "gusanos marinos"
+      ],
+      "preguntas": [
+        "¿Qué son los poliquetos?"
+      ],
+      "respuesta": "Son gusanos, en su mayoría marinos, que suelen tener numerosas cerdas. Algunas especies nadan o reptan y otras viven dentro de tubos.",
+      "detalle": "",
+      "pagina_pdf": 269,
+      "pagina_libro": 269
+    },
+    {
+      "id": "zoo_056",
+      "tema": "Gusanos y pequeños invertebrados",
+      "titulo": "Regeneración de las planarias",
+      "alias": [
+        "regenerar",
+        "células madre"
+      ],
+      "preguntas": [
+        "¿Puede una planaria volver a formar su cabeza?"
+      ],
+      "respuesta": "Algunas especies pueden regenerar incluso la cabeza gracias a células capaces de originar distintos tejidos. Esa capacidad varía entre especies.",
+      "detalle": "",
+      "pagina_pdf": 240,
+      "pagina_libro": 240
+    },
+    {
+      "id": "zoo_064",
+      "tema": "Gusanos y pequeños invertebrados",
+      "titulo": "Respiración de las lombrices",
+      "alias": [
+        "respiración cutánea",
+        "piel húmeda"
+      ],
+      "preguntas": [
+        "¿Cómo respiran las lombrices si no tienen pulmones?"
+      ],
+      "respuesta": "El oxígeno atraviesa su piel húmeda y llega a la sangre. Por eso la humedad es tan importante para ellas.",
+      "detalle": "",
+      "pagina_pdf": 271,
+      "pagina_libro": 271
+    },
+    {
+      "id": "zoo_067",
+      "tema": "Gusanos y pequeños invertebrados",
+      "titulo": "Rotíferos",
+      "alias": [
+        "rotífero",
+        "microscópico"
+      ],
+      "preguntas": [
+        "¿Qué animal diminuto parece tener ruedas en la cabeza?"
+      ],
+      "respuesta": "Muchos rotíferos tienen una corona de cilios. Al moverse juntos parecen ruedas girando y crean corrientes que acercan alimento a la boca.",
+      "detalle": "",
+      "pagina_pdf": 282,
+      "pagina_libro": 282
+    },
+    {
+      "id": "zoo_065",
+      "tema": "Gusanos y pequeños invertebrados",
+      "titulo": "Sanguijuelas",
+      "alias": [
+        "sanguijuela"
+      ],
+      "preguntas": [
+        "¿Todas las sanguijuelas se alimentan de sangre?"
+      ],
+      "respuesta": "Solo algunas. Otras cazan pequeños invertebrados. Muchas tienen ventosas que les ayudan a sujetarse y desplazarse.",
+      "detalle": "",
+      "pagina_pdf": 274,
+      "pagina_libro": 274
+    },
+    {
+      "id": "zoo_069",
+      "tema": "Gusanos y pequeños invertebrados",
+      "titulo": "Tardígrados",
+      "alias": [
+        "oso de agua",
+        "tardígrado"
+      ],
+      "preguntas": [
+        "¿Qué son los ositos de agua?"
+      ],
+      "respuesta": "Son animales diminutos con cuatro pares de patas. Algunas especies soportan períodos de sequedad reduciendo mucho su actividad y la recuperan cuando vuelve el agua.",
+      "detalle": "",
+      "pagina_pdf": 300,
+      "pagina_libro": 300
+    },
+    {
+      "id": "zoo_058",
+      "tema": "Gusanos y pequeños invertebrados",
+      "titulo": "Tenias",
+      "alias": [
+        "cestodos",
+        "solitaria"
+      ],
+      "preguntas": [
+        "¿Cómo se alimenta una tenia si no tiene boca?"
+      ],
+      "respuesta": "Las tenias son gusanos planos parásitos. Absorben nutrientes directamente por la superficie del cuerpo en el interior de su hospedador.",
+      "detalle": "",
+      "pagina_pdf": 248,
+      "pagina_libro": 248
+    },
+    {
+      "id": "zoo_111",
+      "tema": "Insectos",
+      "titulo": "Abejas y polinización",
+      "alias": [
+        "abeja",
+        "polen",
+        "polinizar"
+      ],
+      "preguntas": [
+        "¿Cómo ayudan las abejas a las flores?"
+      ],
+      "respuesta": "Al visitarlas para buscar alimento, el polen puede pegarse a su cuerpo. Cuando llega a otra flor de la misma especie puede ayudar a que se formen semillas.",
+      "detalle": "",
+      "pagina_pdf": 419,
+      "pagina_libro": 419
+    },
+    {
+      "id": "zoo_104",
+      "tema": "Insectos",
+      "titulo": "Antenas",
+      "alias": [
+        "olfato",
+        "antena"
+      ],
+      "preguntas": [
+        "¿Para qué sirven las antenas de los insectos?"
+      ],
+      "respuesta": "Son órganos de los sentidos. Según la especie, detectan olores, contacto, humedad o vibraciones. Una hormiga puede usarlas para seguir señales de otras hormigas.",
+      "detalle": "",
+      "pagina_pdf": 411,
+      "pagina_libro": 411
+    },
+    {
+      "id": "zoo_105",
+      "tema": "Insectos",
+      "titulo": "Boca de las mariposas",
+      "alias": [
+        "espiritrompa",
+        "néctar"
+      ],
+      "preguntas": [
+        "¿Cómo toman néctar las mariposas?"
+      ],
+      "respuesta": "Muchas tienen una trompa flexible que se enrolla cuando descansan. Al visitar una flor la extienden para absorber líquidos.",
+      "detalle": "",
+      "pagina_pdf": 413,
+      "pagina_libro": 413
+    },
+    {
+      "id": "zoo_109",
+      "tema": "Insectos",
+      "titulo": "Escarabajos",
+      "alias": [
+        "coleópteros",
+        "mariquita",
+        "élitros"
+      ],
+      "preguntas": [
+        "¿Por qué los escarabajos tienen una cubierta dura sobre las alas?"
+      ],
+      "respuesta": "El primer par de alas forma dos cubiertas llamadas élitros. Protegen el abdomen y, en las especies voladoras, las alas que se usan para volar.",
+      "detalle": "",
+      "pagina_pdf": 418,
+      "pagina_libro": 418
+    },
+    {
+      "id": "zoo_114",
+      "tema": "Insectos",
+      "titulo": "Hábitat de los insectos",
+      "alias": [
+        "hábitat de insectos"
+      ],
+      "preguntas": [
+        "¿Dónde viven los insectos?"
+      ],
+      "respuesta": "Viven en ambientes tan distintos como bosques, desiertos, jardines y ríos. Algunas especies cambian de ambiente al crecer, como las libélulas, cuyas crías viven en el agua.",
+      "detalle": "",
+      "pagina_pdf": 424,
+      "pagina_libro": 424
+    },
+    {
+      "id": "zoo_112",
+      "tema": "Insectos",
+      "titulo": "Hormigas",
+      "alias": [
+        "himenópteros",
+        "hormiga",
+        "avispa"
+      ],
+      "preguntas": [
+        "¿Las hormigas son parientes de las abejas?"
+      ],
+      "respuesta": "Sí. Hormigas, abejas y avispas pertenecen al grupo de los himenópteros. Las hormigas viven en colonias y se reparten tareas como buscar alimento y cuidar crías.",
+      "detalle": "",
+      "pagina_pdf": 419,
+      "pagina_libro": 419
+    },
+    {
+      "id": "insectos",
+      "tema": "Insectos",
+      "titulo": "Insectos",
+      "alias": [
+        "entomología",
+        "seis patas",
+        "antenas",
+        "tórax",
+        "Diversidad de invertebrados",
+        "insecto",
+        "cuántas patas tienen los insectos"
+      ],
+      "preguntas": [
+        "¿Cómo reconozco un insecto adulto?",
+        "¿Cuántas patas tiene un insecto?"
+      ],
+      "respuesta": "El cuerpo típico de un insecto adulto tiene seis patas, un par de antenas y tres regiones llamadas cabeza, tórax y abdomen. Las patas se unen al tórax.",
+      "detalle": "Las alas, cuando están presentes, también se insertan en el tórax. Algunas especies carecen de ellas. Las larvas pueden parecer muy distintas del adulto, así que una clave para adultos puede fallar al identificar una oruga.",
+      "pagina_pdf": 409,
+      "pagina_libro": 409
+    },
+    {
+      "id": "zoo_110",
+      "tema": "Insectos",
+      "titulo": "Mariposas y polillas",
+      "alias": [
+        "lepidópteros",
+        "polilla",
+        "escamas",
+        "mariposa",
+        "mariposas"
+      ],
+      "preguntas": [
+        "¿Qué cubre las alas de las mariposas?"
+      ],
+      "respuesta": "Tienen diminutas escamas superpuestas. Sus pigmentos y la forma en que reflejan la luz producen muchos colores y dibujos. Las polillas también son lepidópteros.",
+      "detalle": "",
+      "pagina_pdf": 419,
+      "pagina_libro": 419
+    },
+    {
+      "id": "zoo_107",
+      "tema": "Insectos",
+      "titulo": "Metamorfosis de la mariposa",
+      "alias": [
+        "metamorfosis completa",
+        "oruga",
+        "crisálida",
+        "pupa",
+        "ciclo de la mariposa",
+        "metamorfosis"
+      ],
+      "preguntas": [
+        "¿Cómo se convierte una oruga en mariposa?"
+      ],
+      "respuesta": "Del huevo sale una oruga que come y crece. Después forma una pupa o crisálida. Dentro se reorganiza su cuerpo y finalmente emerge la mariposa adulta.",
+      "detalle": "",
+      "pagina_pdf": 417,
+      "pagina_libro": 417
+    },
+    {
+      "id": "zoo_108",
+      "tema": "Insectos",
+      "titulo": "Metamorfosis incompleta",
+      "alias": [
+        "ninfa",
+        "metamorfosis incompleta"
+      ],
+      "preguntas": [
+        "¿Todos los insectos pasan por una crisálida?"
+      ],
+      "respuesta": "No. En los saltamontes, del huevo sale una ninfa parecida al adulto. Crece mediante varias mudas y llega a adulta sin pasar por una pupa.",
+      "detalle": "",
+      "pagina_pdf": 417,
+      "pagina_libro": 417
+    },
+    {
+      "id": "zoo_103",
+      "tema": "Insectos",
+      "titulo": "Ojos compuestos",
+      "alias": [
+        "visión",
+        "mosca",
+        "omatidios"
+      ],
+      "preguntas": [
+        "¿Cómo ven las moscas?"
+      ],
+      "respuesta": "Cada ojo compuesto contiene muchas unidades diminutas que captan luz desde direcciones distintas. El sistema nervioso combina esas señales y detecta movimientos rápidos.",
+      "detalle": "",
+      "pagina_pdf": 411,
+      "pagina_libro": 411
+    },
+    {
+      "id": "zoo_113",
+      "tema": "Insectos",
+      "titulo": "Saltamontes",
+      "alias": [
+        "ortópteros",
+        "grillos"
+      ],
+      "preguntas": [
+        "¿Por qué saltan tan lejos los saltamontes?"
+      ],
+      "respuesta": "Sus patas traseras son grandes y están adaptadas para impulsar el cuerpo. Pertenecen al mismo grupo de insectos que los grillos.",
+      "detalle": "",
+      "pagina_pdf": 419,
+      "pagina_libro": 419
+    },
+    {
+      "id": "zoo_106",
+      "tema": "Insectos",
+      "titulo": "Tráqueas de los insectos",
+      "alias": [
+        "espiráculos",
+        "tráqueas"
+      ],
+      "preguntas": [
+        "¿Cómo respiran los insectos?"
+      ],
+      "respuesta": "El aire suele entrar por pequeños orificios llamados espiráculos. Desde allí recorre una red de tubos llamados tráqueas que llevan oxígeno a los tejidos.",
+      "detalle": "",
+      "pagina_pdf": 415,
+      "pagina_libro": 415
+    },
+    {
+      "id": "bivalvos",
+      "tema": "Moluscos y otros animales acuáticos",
+      "titulo": "Bivalvos",
+      "alias": [
+        "almeja",
+        "mejillón",
+        "concha de abanico",
+        "filtración",
+        "Diversidad de invertebrados",
+        "ostra"
+      ],
+      "preguntas": [
+        "¿Cómo se alimenta una almeja enterrada en la arena?",
+        "¿Cómo comen las almejas?"
+      ],
+      "respuesta": "Muchas filtran agua con sus branquias y recogen diminutas partículas de alimento. Se llaman bivalvos porque su concha tiene dos piezas llamadas valvas.",
+      "detalle": "Dos valvas unidas por una charnela protegen el cuerpo. Algunas especies excavan con un pie muscular y otras se adhieren a rocas. La concha de abanico puede impulsarse brevemente al cerrar con fuerza sus valvas.",
+      "pagina_pdf": 350,
+      "pagina_libro": 350
+    },
+    {
+      "id": "zoo_092",
+      "tema": "Moluscos y otros animales acuáticos",
+      "titulo": "Braquiópodos",
+      "alias": [
+        "braquiópodo",
+        "valvas"
+      ],
+      "preguntas": [
+        "¿Todos los animales con dos valvas son almejas?"
+      ],
+      "respuesta": "Los braquiópodos también tienen dos valvas. En ellos cubren el dorso y el vientre, mientras que en una almeja cubren los lados izquierdo y derecho.",
+      "detalle": "",
+      "pagina_pdf": 360,
+      "pagina_libro": 360
+    },
+    {
+      "id": "zoo_091",
+      "tema": "Moluscos y otros animales acuáticos",
+      "titulo": "Briozoos",
+      "alias": [
+        "briozoo",
+        "colonia"
+      ],
+      "preguntas": [
+        "¿Qué animales forman colonias que parecen encaje?"
+      ],
+      "respuesta": "Muchos briozoos forman colonias sobre rocas y otras superficies. Cada pequeño individuo usa una corona de tentáculos para recoger alimento del agua.",
+      "detalle": "",
+      "pagina_pdf": 356,
+      "pagina_libro": 356
+    },
+    {
+      "id": "zoo_084",
+      "tema": "Moluscos y otros animales acuáticos",
+      "titulo": "Caracoles y babosas",
+      "alias": [
+        "gasterópodos",
+        "caracol",
+        "babosa"
+      ],
+      "preguntas": [
+        "¿Cómo se mueve un caracol sin patas?"
+      ],
+      "respuesta": "Su pie muscular produce ondas de contracción. El moco facilita el deslizamiento y ayuda a proteger la superficie del pie.",
+      "detalle": "",
+      "pagina_pdf": 343,
+      "pagina_libro": 343
+    },
+    {
+      "id": "cefalopodos",
+      "tema": "Moluscos y otros animales acuáticos",
+      "titulo": "Cefalópodos",
+      "alias": [
+        "pulpo",
+        "calamar",
+        "sepia",
+        "ventosas",
+        "Diversidad de invertebrados",
+        "cefalópodo",
+        "nautilo"
+      ],
+      "preguntas": [
+        "¿Cómo puede un pulpo nadar y explorar grietas con el mismo cuerpo?",
+        "¿Qué animales son parientes del pulpo?"
+      ],
+      "respuesta": "Los calamares, las sepias y los nautilos también son cefalópodos. Todos viven en el mar y tienen apéndices alrededor de la boca.",
+      "detalle": "Los cefalópodos poseen ojos y sistemas nerviosos muy desarrollados. El pulpo tiene ocho brazos; muchos calamares tienen ocho brazos y dos tentáculos especializados en capturar presas. La coordinación cambia con el modo de desplazamiento.",
+      "pagina_pdf": 348,
+      "pagina_libro": 348
+    },
+    {
+      "id": "zoo_082",
+      "tema": "Moluscos y otros animales acuáticos",
+      "titulo": "Conchas de los moluscos",
+      "alias": [
+        "caparazón de caracol",
+        "manto"
+      ],
+      "preguntas": [
+        "¿Cómo crece la concha de un caracol?"
+      ],
+      "respuesta": "El manto produce materiales que se añaden a la concha, especialmente en su borde. Así la concha crece con el animal.",
+      "detalle": "",
+      "pagina_pdf": 333,
+      "pagina_libro": 333
+    },
+    {
+      "id": "zoo_090",
+      "tema": "Moluscos y otros animales acuáticos",
+      "titulo": "Escafópodos",
+      "alias": [
+        "colmillo de mar"
+      ],
+      "preguntas": [
+        "¿Qué molusco tiene una concha parecida a un colmillo?"
+      ],
+      "respuesta": "Los escafópodos viven enterrados en el fondo marino. Su concha es un tubo curvo abierto por los dos extremos.",
+      "detalle": "",
+      "pagina_pdf": 354,
+      "pagina_libro": 354
+    },
+    {
+      "id": "zoo_081",
+      "tema": "Moluscos y otros animales acuáticos",
+      "titulo": "Moluscos",
+      "alias": [
+        "molusco"
+      ],
+      "preguntas": [
+        "¿Qué tienen en común un pulpo y un caracol?"
+      ],
+      "respuesta": "Son moluscos de cuerpo blando. Tienen una región llamada manto y un pie muscular que en los pulpos se transformó en estructuras como los brazos.",
+      "detalle": "",
+      "pagina_pdf": 332,
+      "pagina_libro": 332
+    },
+    {
+      "id": "zoo_088",
+      "tema": "Moluscos y otros animales acuáticos",
+      "titulo": "Propulsión del calamar",
+      "alias": [
+        "sifón",
+        "propulsión"
+      ],
+      "preguntas": [
+        "¿Cómo nada tan rápido un calamar?"
+      ],
+      "respuesta": "Introduce agua en la cavidad del manto y luego la expulsa por un tubo llamado sifón. El chorro impulsa su cuerpo en la dirección contraria.",
+      "detalle": "",
+      "pagina_pdf": 348,
+      "pagina_libro": 348
+    },
+    {
+      "id": "zoo_087",
+      "tema": "Moluscos y otros animales acuáticos",
+      "titulo": "Pulpos y calamares",
+      "alias": [
+        "pulpo",
+        "calamar",
+        "tentáculos",
+        "cuántos tentáculos tiene el pulpo"
+      ],
+      "preguntas": [
+        "¿Cuántos brazos tiene un pulpo?"
+      ],
+      "respuesta": "Un pulpo tiene ocho brazos con ventosas. Un calamar suele tener ocho brazos y además dos tentáculos más largos que le ayudan a capturar alimento.",
+      "detalle": "",
+      "pagina_pdf": 348,
+      "pagina_libro": 348
+    },
+    {
+      "id": "zoo_083",
+      "tema": "Moluscos y otros animales acuáticos",
+      "titulo": "Quitones",
+      "alias": [
+        "quitón",
+        "poliplacóforos"
+      ],
+      "preguntas": [
+        "¿Qué molusco lleva ocho placas en el lomo?"
+      ],
+      "respuesta": "El quitón tiene ocho placas articuladas que protegen su espalda y le permiten doblarse. Con su pie ancho se sujeta a las rocas.",
+      "detalle": "",
+      "pagina_pdf": 339,
+      "pagina_libro": 339
+    },
+    {
+      "id": "zoo_085",
+      "tema": "Moluscos y otros animales acuáticos",
+      "titulo": "Rádula",
+      "alias": [
+        "rádula",
+        "dientes de caracol"
+      ],
+      "preguntas": [
+        "¿Los caracoles tienen dientes?"
+      ],
+      "respuesta": "Muchos tienen una cinta con diminutos dientes llamada rádula. La usan para raspar o cortar alimento. Las almejas carecen de ella.",
+      "detalle": "",
+      "pagina_pdf": 345,
+      "pagina_libro": 345
+    },
+    {
+      "id": "entomologia_y_aracnologia",
+      "tema": "Ramas y métodos de la zoología",
+      "titulo": "Entomología y aracnología",
+      "alias": [
+        "entomólogo",
+        "aracnólogo",
+        "estudio de insectos y arañas"
+      ],
+      "preguntas": [
+        "¿Quién estudia a las mariposas y quién estudia a las arañas?"
+      ],
+      "respuesta": "La entomología estudia insectos y la aracnología se ocupa de arácnidos. Las dos forman parte de la zoología y pueden abordar anatomía, comportamiento, clasificación o ecología.",
+      "detalle": "Para explicar la polinización de una flor, un entomólogo puede identificar qué insectos la visitan y medir si transportan polen. Para explicar una telaraña, un aracnólogo puede estudiar su arquitectura y la reacción de la araña a vibraciones."
+    },
+    {
+      "id": "herpetologia",
+      "tema": "Ramas y métodos de la zoología",
+      "titulo": "Herpetología",
+      "alias": [
+        "herpetólogo",
+        "estudio de anfibios y reptiles"
+      ],
+      "preguntas": [
+        "¿Qué tienen en común un investigador de ranas y uno de lagartijas?"
+      ],
+      "respuesta": "Ambos pueden trabajar en herpetología, disciplina que por tradición estudia anfibios y reptiles no avianos. Cada grupo tiene una historia evolutiva propia.",
+      "detalle": "Comparar cantos ayuda a reconocer algunas ranas que se parecen mucho externamente. Las preferencias térmicas, el tipo de refugio y la reproducción aportan otras pistas sobre cómo viven anfibios y reptiles."
+    },
+    {
+      "id": "ictiologia",
+      "tema": "Ramas y métodos de la zoología",
+      "titulo": "Ictiología",
+      "alias": [
+        "ictiólogo",
+        "estudio de los peces"
+      ],
+      "preguntas": [
+        "¿Qué preguntas hace un investigador de peces?"
+      ],
+      "respuesta": "Puede estudiar parentesco, reproducción, anatomía, abundancia o desplazamientos. La forma del cuerpo y la disposición de las aletas ayudan a reconocer especies y formular preguntas sobre su ambiente.",
+      "detalle": "Comparar qué peces hay aguas arriba y aguas abajo permite explorar el efecto de corrientes, profundidad o barreras. Edad, temporada y esfuerzo de observación influyen en lo que se registra."
+    },
+    {
+      "id": "malacologia_y_carcinologia",
+      "tema": "Ramas y métodos de la zoología",
+      "titulo": "Malacología y carcinología",
+      "alias": [
+        "malacólogo",
+        "carcinólogo",
+        "moluscos",
+        "crustáceos"
+      ],
+      "preguntas": [
+        "¿El mismo especialista estudia almejas y cangrejos por tener ambos cubierta dura?"
+      ],
+      "respuesta": "La malacología estudia moluscos como almejas y pulpos. La carcinología estudia crustáceos como cangrejos y camarones. La semejanza de dos cubiertas no significa que tengan el mismo origen anatómico.",
+      "detalle": "La concha de una almeja crece por material depositado por el manto. Un cangrejo renueva su cubierta mediante la muda. Comparar cómo crecen explica una diferencia que no se aprecia al mirar dos ejemplares quietos."
+    },
+    {
+      "id": "mastozoologia_y_teriologia",
+      "tema": "Ramas y métodos de la zoología",
+      "titulo": "Mastozoología y teriología",
+      "alias": [
+        "mastozoólogo",
+        "mamíferos silvestres",
+        "teriología"
+      ],
+      "preguntas": [
+        "¿Cómo se estudia a un mamífero nocturno y discreto?"
+      ],
+      "respuesta": "La mastozoología o teriología estudia los mamíferos. Huellas, fotos, sonidos y observaciones directas pueden aportar información complementaria sobre su presencia y actividad.",
+      "detalle": "Un registro acústico puede ser especialmente útil con murciélagos, y una cámara con mamíferos terrestres. Si un método detecta mejor a unas especies que a otras, contar sus registros sin esa corrección daría una comparación engañosa."
+    },
+    {
+      "id": "ornitologia",
+      "tema": "Ramas y métodos de la zoología",
+      "titulo": "Ornitología",
+      "alias": [
+        "ornitólogo",
+        "estudio de las aves"
+      ],
+      "preguntas": [
+        "¿Cómo se estudia un ave que se oye pero apenas se ve?"
+      ],
+      "respuesta": "La ornitología combina identificación visual y sonora con observación de conducta, distribución y reproducción. Los cantos y llamadas pueden aportar pistas incluso dentro de vegetación espesa.",
+      "detalle": "Algunas aves imitan sonidos y una especie puede variar su canto entre regiones. Los registros reproducibles incluyen lugar, fecha, ambiente y, cuando existe, evidencia como una grabación para revisar la identificación."
+    },
+    {
+      "id": "identificacion_de_especies",
+      "tema": "Reino animal y clasificación",
+      "titulo": "Identificación de especies",
+      "alias": [
+        "clave dicotómica",
+        "guía de campo",
+        "identificar animales"
+      ],
+      "preguntas": [
+        "¿Cómo puedo distinguir dos animales que se parecen?"
+      ],
+      "respuesta": "Una clave de identificación propone preguntas sobre rasgos observables. Contar patas, reconocer antenas o distinguir plumas de pelo suele aportar más información que comparar solo colores.",
+      "detalle": "Una guía debe corresponder a la región y la etapa de vida. Una oruga y su mariposa adulta pueden aparecer en páginas distintas. Una foto sin detalles diagnósticos puede permitir llegar a la familia aunque quede abierta la especie."
+    },
+    {
+      "id": "que_es_un_animal",
+      "tema": "Reino animal y clasificación",
+      "titulo": "Qué es un animal",
+      "alias": [
+        "animalia",
+        "animales",
+        "zoología"
+      ],
+      "preguntas": [
+        "¿Una esponja de mar es un animal aunque no camine?"
+      ],
+      "respuesta": "Sí. Los animales son eucariotas multicelulares que obtienen materia orgánica de otros seres. Sus células carecen de pared rígida y se organizan de formas muy diversas durante el desarrollo.",
+      "detalle": "Una esponja adulta permanece fija y obtiene alimento haciendo circular agua por su cuerpo. Su modo de alimentación, su desarrollo y su parentesco la sitúan entre los animales. El movimiento visible por sí solo es una mala prueba para decidir si algo es un animal."
+    },
+    {
+      "id": "simetria_y_forma_corporal",
+      "tema": "Reino animal y clasificación",
+      "titulo": "Simetría y forma corporal",
+      "alias": [
+        "bilateral",
+        "radial",
+        "asimetría"
+      ],
+      "preguntas": [
+        "¿Por qué una mariposa tiene dos lados parecidos y una anémona tiene tentáculos alrededor?"
+      ],
+      "respuesta": "La mariposa tiene simetría bilateral, con un lado derecho y otro izquierdo. En una anémona, las estructuras se disponen alrededor del eje que pasa por la boca.",
+      "detalle": "La simetría puede cambiar durante el desarrollo. Una estrella de mar pasa por una larva bilateral y adquiere después una organización adulta que suele repetirse en cinco direcciones. Su forma adulta por sí sola cuenta solo parte de la historia."
+    },
+    {
+      "id": "sistematica_y_arboles_de_parentesco",
+      "tema": "Reino animal y clasificación",
+      "titulo": "Sistemática y árboles de parentesco",
+      "alias": [
+        "filogenia",
+        "clado",
+        "ancestro común"
+      ],
+      "preguntas": [
+        "¿Cómo se lee un árbol evolutivo?"
+      ],
+      "respuesta": "Se sigue cada rama hacia atrás hasta encontrar el punto donde se une con otra. Dos linajes comparten un parentesco más cercano cuando ese punto representa un ancestro común más reciente.",
+      "detalle": "Girar las ramas alrededor de un punto de unión no cambia el parentesco. Los investigadores comparan anatomía, desarrollo, fósiles y secuencias de ADN para poner a prueba qué árbol explica mejor los datos."
+    },
+    {
+      "id": "taxonomia_y_nombres_cientificos",
+      "tema": "Reino animal y clasificación",
+      "titulo": "Taxonomía y nombres científicos",
+      "alias": [
+        "zootaxonomía",
+        "género",
+        "especie",
+        "nomenclatura"
+      ],
+      "preguntas": [
+        "¿Por qué un mismo animal tiene dos palabras en su nombre científico?"
+      ],
+      "respuesta": "La primera indica el género y empieza con mayúscula. La segunda se escribe en minúscula y, junto con la primera, identifica la especie. Panthera onca es el nombre científico del jaguar.",
+      "detalle": "Los nombres comunes cambian de una región a otra. Un nombre científico facilita comparar registros de distintos países. La clasificación organiza grupos anidados, entre ellos filo, clase, orden, familia, género y especie."
+    },
+    {
+      "id": "zoo_026",
+      "tema": "Reproducción y desarrollo",
+      "titulo": "Desarrollo embrionario",
+      "alias": [
+        "embrión",
+        "blástula"
+      ],
+      "preguntas": [
+        "¿Cómo se forma un animal a partir de una célula?"
+      ],
+      "respuesta": "La primera célula se divide muchas veces. Las células se organizan y se especializan hasta formar tejidos y órganos diferentes.",
+      "detalle": "",
+      "pagina_pdf": 116,
+      "pagina_libro": 116
+    },
+    {
+      "id": "zoo_024",
+      "tema": "Reproducción y desarrollo",
+      "titulo": "Fecundación",
+      "alias": [
+        "cigoto",
+        "fecundación"
+      ],
+      "preguntas": [
+        "¿Qué es un cigoto?"
+      ],
+      "respuesta": "Es la primera célula que se forma cuando se unen el óvulo y el espermatozoide. Al dividirse da origen al embrión.",
+      "detalle": "",
+      "pagina_pdf": 105,
+      "pagina_libro": 105
+    },
+    {
+      "id": "zoo_027",
+      "tema": "Reproducción y desarrollo",
+      "titulo": "Gastrulación",
+      "alias": [
+        "gástrula",
+        "capas embrionarias"
+      ],
+      "preguntas": [
+        "¿Cómo se colocan las células de un embrión?"
+      ],
+      "respuesta": "Durante la gastrulación, grupos de células cambian de posición y forman capas. De ellas surgirán distintas partes del cuerpo, como la piel y el tubo digestivo.",
+      "detalle": "",
+      "pagina_pdf": 117,
+      "pagina_libro": 117
+    },
+    {
+      "id": "zoo_028",
+      "tema": "Reproducción y desarrollo",
+      "titulo": "Ovíparos y vivíparos",
+      "alias": [
+        "ovíparo",
+        "vivíparo",
+        "parto"
+      ],
+      "preguntas": [
+        "¿Qué diferencia hay entre poner huevos y tener crías vivas?"
+      ],
+      "respuesta": "Los ovíparos ponen huevos en los que continúa el desarrollo, como las gallinas. En los vivíparos la cría se desarrolla dentro de la madre y nace viva, como en los perros.",
+      "detalle": "",
+      "pagina_pdf": 121,
+      "pagina_libro": 121
+    },
+    {
+      "id": "zoo_023",
+      "tema": "Reproducción y desarrollo",
+      "titulo": "Reproducción asexual",
+      "alias": [
+        "gemación",
+        "hidra"
+      ],
+      "preguntas": [
+        "¿Puede un animal tener crías por sí solo?"
+      ],
+      "respuesta": "Sí. En la reproducción asexual un solo individuo puede originar otro sin unión de gametos. Por ejemplo, en una hidra puede crecer una pequeña yema que luego se separa.",
+      "detalle": "",
+      "pagina_pdf": 96,
+      "pagina_libro": 96
+    },
+    {
+      "id": "zoo_022",
+      "tema": "Reproducción y desarrollo",
+      "titulo": "Reproducción sexual",
+      "alias": [
+        "óvulo",
+        "espermatozoide"
+      ],
+      "preguntas": [
+        "¿Qué es la reproducción sexual?"
+      ],
+      "respuesta": "Se unen dos células reproductoras llamadas gametos. La primera célula del nuevo individuo recibe información hereditaria de ambos gametos.",
+      "detalle": "",
+      "pagina_pdf": 96,
+      "pagina_libro": 96
+    },
+    {
+      "id": "zoo_025",
+      "tema": "Reproducción y desarrollo",
+      "titulo": "Yema del huevo",
+      "alias": [
+        "vitelo",
+        "pollito"
+      ],
+      "preguntas": [
+        "¿Qué come un pollito dentro del huevo?"
+      ],
+      "respuesta": "La yema, también llamada vitelo, guarda nutrientes que el pollito utiliza mientras se desarrolla. La clara también aporta agua y proteínas.",
+      "detalle": "",
+      "pagina_pdf": 109,
+      "pagina_libro": 109
+    },
+    {
+      "id": "anfibios",
+      "tema": "Vertebrados",
+      "titulo": "Anfibios",
+      "alias": [
+        "rana",
+        "sapo",
+        "salamandra",
+        "cecilia",
+        "Diversidad de vertebrados"
+      ],
+      "preguntas": [
+        "¿Todas las ranas empiezan como renacuajos en una charca?",
+        "¿Por qué las ranas tienen la piel húmeda?"
+      ],
+      "respuesta": "Además de usar pulmones cuando son adultas, muchas ranas intercambian gases por la piel. La humedad facilita ese intercambio. Los sapos y las salamandras también son anfibios.",
+      "detalle": "Los anfibios suelen tener piel permeable que participa en el intercambio de agua y gases. Además de ranas y sapos, el grupo incluye salamandras y cecilias, estas últimas alargadas y sin patas.",
+      "pagina_pdf": 443,
+      "pagina_libro": 443
+    },
+    {
+      "id": "zoo_141",
+      "tema": "Vertebrados",
+      "titulo": "Aves que no vuelan",
+      "alias": [
+        "pingüino",
+        "avestruz",
+        "aves"
+      ],
+      "preguntas": [
+        "¿Todos los pájaros pueden volar?"
+      ],
+      "respuesta": "No. Los pingüinos usan las alas para nadar y los avestruces se desplazan corriendo. Ambos son aves y tienen plumas.",
+      "detalle": "",
+      "pagina_pdf": 466,
+      "pagina_libro": 466
+    },
+    {
+      "id": "zoo_143",
+      "tema": "Vertebrados",
+      "titulo": "Ballenas y delfines",
+      "alias": [
+        "ballena",
+        "delfín",
+        "espiráculo"
+      ],
+      "preguntas": [
+        "¿Por qué la ballena sube a la superficie?"
+      ],
+      "respuesta": "Las ballenas y los delfines son mamíferos que respiran aire con pulmones. Suben a la superficie para respirar por los orificios que tienen sobre la cabeza.",
+      "detalle": "",
+      "pagina_pdf": 466,
+      "pagina_libro": 466
+    },
+    {
+      "id": "zoo_139",
+      "tema": "Vertebrados",
+      "titulo": "Cartílago",
+      "alias": [
+        "peces cartilaginosos",
+        "rayas"
+      ],
+      "preguntas": [
+        "¿De qué está hecho el esqueleto de un tiburón?"
+      ],
+      "respuesta": "Principalmente de cartílago, un tejido de sostén que puede ser más flexible que el hueso. Las rayas también tienen un esqueleto cartilaginoso.",
+      "detalle": "",
+      "pagina_pdf": 458,
+      "pagina_libro": 458
+    },
+    {
+      "id": "zoo_125",
+      "tema": "Vertebrados",
+      "titulo": "Color de la piel",
+      "alias": [
+        "cromatóforos",
+        "pigmentos"
+      ],
+      "preguntas": [
+        "¿Cómo cambian de color algunos animales?"
+      ],
+      "respuesta": "En muchos peces y anfibios hay células llamadas cromatóforos. Al cambiar cómo se distribuyen los pigmentos o cómo se refleja la luz puede cambiar el aspecto de la piel.",
+      "detalle": "",
+      "pagina_pdf": 442,
+      "pagina_libro": 442
+    },
+    {
+      "id": "zoo_138",
+      "tema": "Vertebrados",
+      "titulo": "Corazón",
+      "alias": [
+        "circulación",
+        "sangre"
+      ],
+      "preguntas": [
+        "¿Todos los vertebrados tienen el mismo corazón?"
+      ],
+      "respuesta": "El corazón impulsa la sangre, pero su organización varía. Muchos peces tienen dos cavidades principales y las aves y los mamíferos tienen cuatro.",
+      "detalle": "",
+      "pagina_pdf": 457,
+      "pagina_libro": 457
+    },
+    {
+      "id": "zoo_140",
+      "tema": "Vertebrados",
+      "titulo": "Cráneo",
+      "alias": [
+        "cráneo",
+        "encéfalo"
+      ],
+      "preguntas": [
+        "¿Qué protege el cráneo?"
+      ],
+      "respuesta": "Rodea y protege el encéfalo. También da soporte a estructuras relacionadas con los sentidos y la alimentación.",
+      "detalle": "",
+      "pagina_pdf": 459,
+      "pagina_libro": 459
+    },
+    {
+      "id": "zoo_130",
+      "tema": "Vertebrados",
+      "titulo": "Dientes de tiburón",
+      "alias": [
+        "dentadura",
+        "tiburón"
+      ],
+      "preguntas": [
+        "¿Los tiburones reemplazan sus dientes?"
+      ],
+      "respuesta": "Sí. En muchos tiburones se forman dientes nuevos en filas detrás de los que están en uso. Cuando se pierde uno, otro puede ocupar su lugar.",
+      "detalle": "",
+      "pagina_pdf": 447,
+      "pagina_libro": 447
+    },
+    {
+      "id": "zoo_124",
+      "tema": "Vertebrados",
+      "titulo": "Esqueleto",
+      "alias": [
+        "huesos",
+        "esqueleto interno"
+      ],
+      "preguntas": [
+        "¿Para qué sirven los huesos?"
+      ],
+      "respuesta": "Sostienen el cuerpo, protegen órganos y sirven de apoyo a los músculos para movernos. El cráneo, por ejemplo, protege el encéfalo.",
+      "detalle": "",
+      "pagina_pdf": 441,
+      "pagina_libro": 441
+    },
+    {
+      "id": "zoo_131",
+      "tema": "Vertebrados",
+      "titulo": "Lengua",
+      "alias": [
+        "gusto",
+        "lengua"
+      ],
+      "preguntas": [
+        "¿Todos los animales usan la lengua igual?"
+      ],
+      "respuesta": "La lengua puede ayudar a mover alimento, percibir sabores o recoger señales del ambiente. Algunas ranas la usan también para capturar insectos.",
+      "detalle": "",
+      "pagina_pdf": 448,
+      "pagina_libro": 448
+    },
+    {
+      "id": "mamiferos",
+      "tema": "Vertebrados",
+      "titulo": "Mamíferos",
+      "alias": [
+        "mastozoología",
+        "teriología",
+        "leche",
+        "pelo",
+        "Diversidad de vertebrados",
+        "mamífero",
+        "qué es un mamífero"
+      ],
+      "preguntas": [
+        "¿Cómo sabemos que una ballena es mamífero?",
+        "¿La ballena es un pez?",
+        "¿Qué tienen en común los mamíferos?"
+      ],
+      "respuesta": "Las madres producen leche para alimentar a sus crías. También tienen pelo en alguna etapa de la vida, aunque en algunas especies sea muy escaso.",
+      "detalle": "El pelo es característico del grupo, incluso cuando es escaso o aparece al principio del desarrollo. Casi todos los mamíferos paren crías vivas; los monotremas, como el ornitorrinco, ponen huevos y después alimentan a sus crías con leche.",
+      "pagina_pdf": 466,
+      "pagina_libro": 466
+    },
+    {
+      "id": "murcielagos",
+      "tema": "Vertebrados",
+      "titulo": "Murciélagos",
+      "alias": [
+        "quirópteros",
+        "alas membranosas",
+        "vampiros",
+        "frugívoros",
+        "Diversidad de vertebrados",
+        "murciélago",
+        "mamífero volador"
+      ],
+      "preguntas": [
+        "¿Todos los murciélagos comen lo mismo?",
+        "¿El murciélago es un ave?"
+      ],
+      "respuesta": "Es un mamífero. Tiene pelo y las madres alimentan a sus crías con leche. Sus alas están formadas por una membrana sostenida por dedos alargados.",
+      "detalle": "Su ala es una membrana sostenida en gran parte por dedos alargados. Las dietas diferentes llevan a funciones ecológicas distintas: un frugívoro puede dispersar semillas y un nectarívoro puede transportar polen.",
+      "pagina_pdf": 466,
+      "pagina_libro": 466
+    },
+    {
+      "id": "zoo_145",
+      "tema": "Vertebrados",
+      "titulo": "Ornitorrinco",
+      "alias": [
+        "monotremas",
+        "equidna"
+      ],
+      "preguntas": [
+        "¿Hay mamíferos que ponen huevos?"
+      ],
+      "respuesta": "Sí. El ornitorrinco y las equidnas ponen huevos. Cuando las crías nacen, se alimentan de leche. Estos mamíferos se llaman monotremas.",
+      "detalle": "",
+      "pagina_pdf": 466,
+      "pagina_libro": 466
+    },
+    {
+      "id": "zoo_135",
+      "tema": "Vertebrados",
+      "titulo": "Peces y branquias",
+      "alias": [
+        "pez",
+        "peces",
+        "branquias",
+        "cómo respira un pez"
+      ],
+      "preguntas": [
+        "¿Cómo respiran los peces bajo el agua?"
+      ],
+      "respuesta": "Al pasar agua por las branquias, el oxígeno disuelto entra en la sangre y el dióxido de carbono sale hacia el agua. Algunos peces también pueden respirar aire.",
+      "detalle": "",
+      "pagina_pdf": 452,
+      "pagina_libro": 452
+    },
+    {
+      "id": "zoo_129",
+      "tema": "Vertebrados",
+      "titulo": "Pelo de los mamíferos",
+      "alias": [
+        "pelaje",
+        "bigotes",
+        "gato"
+      ],
+      "preguntas": [
+        "¿Para qué sirve el pelo de los animales?"
+      ],
+      "respuesta": "Puede retener una capa de aire que ayuda a conservar el calor. Algunos pelos especializados, como los bigotes de un gato, también detectan el contacto con objetos.",
+      "detalle": "",
+      "pagina_pdf": 445,
+      "pagina_libro": 445
+    },
+    {
+      "id": "zoo_127",
+      "tema": "Vertebrados",
+      "titulo": "Plumas de las aves",
+      "alias": [
+        "pluma",
+        "pájaros"
+      ],
+      "preguntas": [
+        "¿Para qué sirven las plumas además de volar?"
+      ],
+      "respuesta": "Ayudan a conservar el calor, proteger la piel y comunicarse mediante colores y movimientos. Incluso las aves que no vuelan, como los pingüinos, tienen plumas.",
+      "detalle": "",
+      "pagina_pdf": 444,
+      "pagina_libro": 444
+    },
+    {
+      "id": "zoo_134",
+      "tema": "Vertebrados",
+      "titulo": "Renacuajos",
+      "alias": [
+        "renacuajo",
+        "metamorfosis de la rana"
+      ],
+      "preguntas": [
+        "¿Cómo se convierte un renacuajo en rana?"
+      ],
+      "respuesta": "Al principio suele vivir en el agua y respirar con branquias. Durante la metamorfosis aparecen patas, se desarrollan pulmones y el cuerpo reabsorbe la cola.",
+      "detalle": "",
+      "pagina_pdf": 452,
+      "pagina_libro": 452
+    },
+    {
+      "id": "reptiles",
+      "tema": "Vertebrados",
+      "titulo": "Reptiles",
+      "alias": [
+        "tortuga",
+        "lagarto",
+        "serpiente",
+        "cocodrilo",
+        "amniotas",
+        "Diversidad de vertebrados",
+        "serpientes",
+        "lagartijas",
+        "cocodrilos"
+      ],
+      "preguntas": [
+        "¿Qué permitió a muchos reptiles reproducirse lejos del agua?",
+        "¿Las aves son reptiles?",
+        "¿Qué protege la piel de los reptiles?"
+      ],
+      "respuesta": "Las escamas de queratina ayudan a proteger el cuerpo y reducen la pérdida de agua. Serpientes, lagartijas, tortugas y cocodrilos son ejemplos de reptiles.",
+      "detalle": "La piel con estructuras queratinizadas reduce la pérdida de agua. En las guías se suelen separar aves y reptiles por comodidad, aunque evolutivamente las aves forman parte del linaje de los reptiles.",
+      "pagina_pdf": 444,
+      "pagina_libro": 444
+    },
+    {
+      "id": "zoo_136",
+      "tema": "Vertebrados",
+      "titulo": "Respiración de las aves",
+      "alias": [
+        "sacos aéreos",
+        "pulmones"
+      ],
+      "preguntas": [
+        "¿Para qué sirven los sacos aéreos de las aves?"
+      ],
+      "respuesta": "Actúan como fuelles que ayudan a mover el aire por los pulmones. Allí se intercambian gases con la sangre tanto al tomar aire como al expulsarlo.",
+      "detalle": "",
+      "pagina_pdf": 453,
+      "pagina_libro": 453
+    },
+    {
+      "id": "zoo_133",
+      "tema": "Vertebrados",
+      "titulo": "Rumiantes",
+      "alias": [
+        "vaca",
+        "rumiar",
+        "cuatro estómagos"
+      ],
+      "preguntas": [
+        "¿Por qué las vacas vuelven a masticar la comida?"
+      ],
+      "respuesta": "Devuelven parte del alimento a la boca para triturarlo mejor. Su estómago tiene cuatro compartimentos y alberga microorganismos que ayudan a aprovechar las fibras de las plantas.",
+      "detalle": "",
+      "pagina_pdf": 451,
+      "pagina_libro": 451
+    },
+    {
+      "id": "zoo_123",
+      "tema": "Vertebrados",
+      "titulo": "Sistema nervioso",
+      "alias": [
+        "nervios",
+        "tacto",
+        "cerebro"
+      ],
+      "preguntas": [
+        "¿Cómo sabe un animal que algo lo está tocando?"
+      ],
+      "respuesta": "Receptores de la piel detectan el contacto y envían señales por los nervios. El sistema nervioso procesa la información y puede ordenar una respuesta a los músculos.",
+      "detalle": "",
+      "pagina_pdf": 439,
+      "pagina_libro": 439
+    },
+    {
+      "id": "zoo_132",
+      "tema": "Vertebrados",
+      "titulo": "Tipos de dientes",
+      "alias": [
+        "molares",
+        "incisivos",
+        "caninos"
+      ],
+      "preguntas": [
+        "¿Por qué los animales tienen dientes de formas diferentes?"
+      ],
+      "respuesta": "Las formas se relacionan con las tareas que realizan. Los incisivos cortan, los caninos pueden sujetar y los molares anchos ayudan a triturar alimentos.",
+      "detalle": "",
+      "pagina_pdf": 449,
+      "pagina_libro": 449
+    },
+    {
+      "id": "zoo_137",
+      "tema": "Vertebrados",
+      "titulo": "Vasos sanguíneos",
+      "alias": [
+        "arterias",
+        "venas",
+        "capilares"
+      ],
+      "preguntas": [
+        "¿Qué diferencia hay entre arterias y venas?"
+      ],
+      "respuesta": "Las arterias llevan sangre desde el corazón y las venas la devuelven. Los capilares son vasos diminutos donde se intercambian sustancias con los tejidos.",
+      "detalle": "",
+      "pagina_pdf": 454,
+      "pagina_libro": 454
+    },
+    {
+      "id": "zoo_121",
+      "tema": "Vertebrados",
+      "titulo": "Vertebrados",
+      "alias": [
+        "columna vertebral",
+        "vertebrado"
+      ],
+      "preguntas": [
+        "¿Qué es un animal vertebrado?"
+      ],
+      "respuesta": "Pertenece al grupo de animales con cráneo y, por lo general, columna vertebral. Incluye peces, anfibios, reptiles, aves y mamíferos. Nosotros también somos vertebrados.",
+      "detalle": "",
+      "pagina_pdf": 438,
+      "pagina_libro": 438
+    },
+    {
+      "id": "vertebrados_e_invertebrados",
+      "tema": "Vertebrados",
+      "titulo": "Vertebrados e invertebrados",
+      "alias": [
+        "columna vertebral",
+        "espinazo",
+        "endosqueleto",
+        "Reino animal y clasificación",
+        "diferencia vertebrados invertebrados"
+      ],
+      "preguntas": [
+        "¿Un animal sin columna puede tener esqueleto por dentro?",
+        "¿Qué diferencia hay entre vertebrados e invertebrados?",
+        "¿Cuál es la diferencia entre vertebrados e invertebrados?"
+      ],
+      "respuesta": "La columna vertebral es el rasgo que normalmente usamos para distinguirlos. Un perro tiene vértebras y es vertebrado. Un cangrejo tiene cubierta dura, pero carece de columna y es invertebrado.",
+      "detalle": "Los vertebrados incluyen tiburones, cuyos esqueletos son principalmente cartilaginosos. Por eso buscar huesos duros tampoco basta para reconocerlos. La gran mayoría de las especies animales descritas pertenece a los numerosos linajes de invertebrados.",
+      "pagina_pdf": 438,
+      "pagina_libro": 438
+    },
+    {
+      "id": "zoo_146",
+      "tema": "Vocabulario de zoología",
+      "titulo": "Anatomía y fisiología",
+      "alias": [
+        "anatomía",
+        "fisiología"
+      ],
+      "preguntas": [
+        "¿Qué diferencia hay entre anatomía y fisiología?"
+      ],
+      "respuesta": "La anatomía estudia cómo están formadas las partes del cuerpo. La fisiología estudia cómo funcionan. Una describe la forma del corazón y la otra explica cómo bombea sangre.",
+      "detalle": "",
+      "pagina_pdf": 469,
+      "pagina_libro": 469
+    },
+    {
+      "id": "zoo_147",
+      "tema": "Vocabulario de zoología",
+      "titulo": "Especies",
+      "alias": [
+        "especie",
+        "biodiversidad"
+      ],
+      "preguntas": [
+        "¿Qué es una especie?"
+      ],
+      "respuesta": "Es un grupo de organismos que comparten una historia evolutiva. En muchos animales, una pista para reconocer una especie es que sus miembros puedan tener descendencia fértil entre sí.",
+      "detalle": "",
+      "pagina_pdf": 470,
+      "pagina_libro": 470
+    },
+    {
+      "id": "zoo_149",
+      "tema": "Vocabulario de zoología",
+      "titulo": "Holotipo",
+      "alias": [
+        "holotipo",
+        "museo"
+      ],
+      "preguntas": [
+        "¿Por qué los museos guardan ejemplares de animales?"
+      ],
+      "respuesta": "Algunos ejemplares sirven de referencia para identificar especies. El holotipo es el ejemplar elegido como referencia del nombre de una especie al describirla.",
+      "detalle": "",
+      "pagina_pdf": 471,
+      "pagina_libro": 471
+    },
+    {
+      "id": "zoo_150",
+      "tema": "Vocabulario de zoología",
+      "titulo": "Homología",
+      "alias": [
+        "homología",
+        "antepasado común"
+      ],
+      "preguntas": [
+        "¿Qué tienen en común el ala de un murciélago y nuestro brazo?"
+      ],
+      "respuesta": "Comparten un patrón de huesos heredado de un antepasado común. Se llaman estructuras homólogas aunque hoy sirvan para tareas distintas.",
+      "detalle": "",
+      "pagina_pdf": 472,
+      "pagina_libro": 472
+    },
+    {
+      "id": "zoo_148",
+      "tema": "Vocabulario de zoología",
+      "titulo": "Nombre científico",
+      "alias": [
+        "nomenclatura binomial",
+        "género",
+        "jaguar"
+      ],
+      "preguntas": [
+        "¿Por qué los animales tienen nombres en dos palabras?"
+      ],
+      "respuesta": "El nombre científico combina el género y una palabra que distingue la especie dentro de ese género. Por ejemplo, el jaguar es Panthera onca. Así se reconoce aunque tenga varios nombres comunes.",
+      "detalle": "",
+      "pagina_pdf": 471,
+      "pagina_libro": 471
+    }
+  ]
+}

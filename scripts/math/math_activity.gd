@@ -428,6 +428,7 @@ func _submit_number(value: int) -> bool:
 		mistakes[_attempt_key()] = true
 		_persist_attempt()
 		status.text = "Cuenta de nuevo. Cada objeto se cuenta una sola vez." if view == "count" else Rules.feedback(question, value)
+		audio.speak("retry")
 		audio.effect("retry")
 		if view == "quick" and is_instance_valid(balloons): balloons.rejected[value] = true
 		return false
@@ -437,6 +438,7 @@ func _submit_number(value: int) -> bool:
 	solved += 1
 	score += 10 if first else 5
 	audio.stop()
+	audio.speak("correct")
 	audio.effect("correct")
 	status.text = "¡Bien pensado! " + ("Hay %d en total." % int(question.result) if view == "count" else Rules.expression(question, true))
 	if is_instance_valid(model) and view != "count":
@@ -791,12 +793,14 @@ func _answer_gate(value: int) -> bool:
 		gate_feedback.text = Rules.feedback(question, value)
 		for option in gate_options:
 			if option.text == str(value): option.disabled = true
+		audio.speak("retry")
 		audio.effect("retry")
 		return false
 	var index: int = arcade.awaiting_gate
 	route_answers[question.id] = {"answer": value, "first": gate_wrong.is_empty() and not gate_assisted}
 	_close_dialog()
 	arcade.open_gate(index)
+	audio.speak("correct")
 	audio.effect("correct")
 	status.text = "¡Puerta abierta! Sigue el camino y busca la próxima."
 	return true

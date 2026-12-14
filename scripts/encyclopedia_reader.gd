@@ -5,7 +5,28 @@ signal book_opened
 
 const UI = preload("res://scripts/math/math_ui.gd")
 const Backdrop = preload("res://scripts/ui/encyclopedia_backdrop.gd")
+const SectionActivity = preload("res://scripts/encyclopedia/section_activity_screen.gd")
 const LIBRARY := "user://anatomy"
+const ANATOMY_BADGES := [
+	["Preguntas y respuestas", "res://assets/ui/encyclopedia/anatomy_questions.png"],
+	["Juegos didácticos", "res://assets/ui/encyclopedia/anatomy_games.png"],
+]
+const HISTORY_BADGES := [
+	["Curiosidades de historia", "res://assets/ui/encyclopedia/history_questions.png"],
+	["Juegos de historia", "res://assets/ui/encyclopedia/history_games.png"],
+]
+const ASTRONOMY_BADGES := [
+	["Curiosidades de astronomía", "res://assets/ui/encyclopedia/astronomy_questions.png"],
+	["Juegos de astronomía", "res://assets/ui/encyclopedia/astronomy_games.png"],
+]
+const ZOOLOGY_BADGES := [
+	["Curiosidades de zoología", "res://assets/ui/encyclopedia/zoology_questions.png"],
+	["Juegos de zoología", "res://assets/ui/encyclopedia/zoology_games.png"],
+]
+const BIOLOGY_BADGES := [
+	["Curiosidades de biología", "res://assets/ui/encyclopedia/biology_questions.png"],
+	["Aprende jugando", "res://assets/ui/encyclopedia/biology_games.png"],
+]
 const BOOK_BUTTON_COLORS := [Color("#078577"), Color("#9a4bb5"), Color("#d46b14"), Color("#2878b8"), Color("#b83d67")]
 var subject: String
 var catalog: Array
@@ -29,6 +50,7 @@ var total := 0
 var current := 0
 var zoom := 1.0
 var transition: Tween
+var section_activity: SectionActivity
 
 func _ready() -> void:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
@@ -36,10 +58,10 @@ func _ready() -> void:
 	var margin := MarginContainer.new()
 	margin.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	for side in ["top", "bottom", "left", "right"]:
-		margin.add_theme_constant_override("margin_" + side, 20)
+		margin.add_theme_constant_override("margin_" + side, 16)
 	add_child(margin)
 	var column := VBoxContainer.new()
-	column.add_theme_constant_override("separation", 10)
+	column.add_theme_constant_override("separation", 6)
 	margin.add_child(column)
 	var header := HBoxContainer.new()
 	column.add_child(header)
@@ -56,6 +78,16 @@ func _build_shelf(parent: Control) -> void:
 	shelf.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	shelf.add_theme_constant_override("separation", 12)
 	parent.add_child(shelf)
+	if subject == "Anatomía":
+		_add_section_badges(shelf, ANATOMY_BADGES)
+	elif subject == "Historia Universal":
+		_add_section_badges(shelf, HISTORY_BADGES)
+	elif subject == "Astronomía":
+		_add_section_badges(shelf, ASTRONOMY_BADGES)
+	elif subject == "Zoología":
+		_add_section_badges(shelf, ZOOLOGY_BADGES)
+	elif subject == "Biología":
+		_add_section_badges(shelf, BIOLOGY_BADGES)
 	var introduction := HBoxContainer.new()
 	shelf.add_child(introduction)
 	var prompt_label := UI.text(prompt, 20, Color.WHITE)
@@ -63,7 +95,8 @@ func _build_shelf(parent: Control) -> void:
 	introduction.add_child(prompt_label)
 	if repeat_prompt.is_valid():
 		_button("Escuchar a la guía", repeat_prompt, introduction, Color("#8547b5"))
-	shelf_status = UI.text("Elige un libro para empezar a leer.", 21, Color.WHITE)
+	var shelf_message := "Elige una actividad o un libro para empezar." if subject in ["Anatomía", "Historia Universal", "Astronomía", "Zoología", "Biología"] else "Elige un libro para empezar a leer."
+	shelf_status = UI.text(shelf_message, 21, Color.WHITE)
 	shelf.add_child(shelf_status)
 	var books := HBoxContainer.new()
 	books.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -88,6 +121,57 @@ func _build_shelf(parent: Control) -> void:
 		button.disabled = not available
 		if not available:
 			card.add_child(UI.text("Este libro todavía no está disponible.", 18, Color.WHITE))
+
+func _add_section_badges(parent: Control, badge_data_list: Array) -> void:
+	var centered := CenterContainer.new()
+	centered.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	centered.custom_minimum_size.y = 162
+	parent.add_child(centered)
+	var badges := HBoxContainer.new()
+	badges.add_theme_constant_override("separation", 28)
+	centered.add_child(badges)
+	for index in badge_data_list.size():
+		var badge_data: Array = badge_data_list[index]
+		var badge := VBoxContainer.new()
+		badge.custom_minimum_size.x = 230
+		badge.add_theme_constant_override("separation", 2)
+		badges.add_child(badge)
+		var icon_center := CenterContainer.new()
+		icon_center.custom_minimum_size.y = 112
+		badge.add_child(icon_center)
+		var icon := TextureButton.new()
+		icon.texture_normal = load(badge_data[1]) as Texture2D
+		icon.texture_hover = icon.texture_normal
+		icon.texture_pressed = icon.texture_normal
+		icon.ignore_texture_size = true
+		icon.stretch_mode = TextureButton.STRETCH_KEEP_ASPECT_CENTERED
+		icon.custom_minimum_size = Vector2(112, 112)
+		icon.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
+		icon.tooltip_text = badge_data[0]
+		icon.pressed.connect(_open_subject_activity.bind("questions" if index == 0 else "games"))
+		icon_center.add_child(icon)
+		var caption := UI.text(badge_data[0], 17, Color.WHITE)
+		caption.custom_minimum_size = Vector2(230, 44)
+		caption.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		caption.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		caption.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+		badge.add_child(caption)
+
+func _open_subject_activity(activity_type: String) -> void:
+	if subject not in ["Anatomía", "Historia Universal", "Astronomía", "Zoología", "Biología"] or is_instance_valid(section_activity):
+		return
+	shelf.hide()
+	section_activity = SectionActivity.new()
+	section_activity.activity_subject = subject
+	section_activity.activity_type = activity_type
+	section_activity.closed.connect(_close_section_activity)
+	add_child(section_activity)
+
+func _close_section_activity() -> void:
+	if is_instance_valid(section_activity):
+		section_activity.queue_free()
+		section_activity = null
+	shelf.show()
 
 func _build_reader(parent: Control) -> void:
 	reader = VBoxContainer.new()
@@ -245,6 +329,9 @@ func _fit_page() -> void:
 	_size_page()
 
 func back_requested() -> void:
+	if is_instance_valid(section_activity):
+		section_activity.back_requested()
+		return
 	if not reader.visible:
 		closed.emit()
 		return

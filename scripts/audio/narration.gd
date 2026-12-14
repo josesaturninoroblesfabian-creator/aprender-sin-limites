@@ -83,11 +83,12 @@ func speak(clip_id: String, fallback_text: String) -> bool:
 			player.play()
 			return true
 	ensure_voices()
-	if spanish_voice.is_empty() or fallback_text.is_empty() or SoundSettings.tts_volume() == 0:
+	var voice_to_use := spanish_voice if not spanish_voice.is_empty() else spanish_fallback_voice
+	if voice_to_use.is_empty() or fallback_text.is_empty() or SoundSettings.tts_volume() == 0:
 		return false
 	current_clip = clip_id
 	SoundSettings.notify_tts_started()
-	DisplayServer.tts_speak(fallback_text, spanish_voice, SoundSettings.tts_volume(), 1.0, 0.92, utterance, true)
+	DisplayServer.tts_speak(fallback_text, voice_to_use, SoundSettings.tts_volume(), 1.0, 0.92, utterance, true)
 	return true
 
 func speak_letter(clip_id: String, letter_name: String) -> bool:

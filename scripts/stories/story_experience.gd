@@ -455,14 +455,17 @@ func _answer(choice: String) -> void:
 		solved_questions[question_index] = true
 		quiz_points += 5 if mistaken_questions.has(question_index) else 10
 		question_feedback = "¡Bien pensado! " + question.explanation
+		_render()
+		StoryAudio.guide("success", self)
 	else:
 		mistaken_questions[question_index] = true
 		var wrong: Array = wrong_options.get(question_index, [])
 		if choice not in wrong:
 			wrong.append(choice)
 		wrong_options[question_index] = wrong
-		question_feedback = "Todavía no. Revisa la escena o prueba otra respuesta."
-	_render()
+		question_feedback = "Todavía no. Vuelve a intentarlo y presta atención a la escena."
+		_render()
+		StoryAudio.guide("retry", self)
 
 func _next_question() -> void:
 	if not solved_questions.has(question_index):

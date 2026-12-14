@@ -1,0 +1,2721 @@
+{
+  "titulo": "100 conceptos básicos de Astronomía",
+  "idioma": "es",
+  "fuentes": [
+    [
+      "OpenStax · Astronomy 2e",
+      "https://openstax.org/details/books/astronomy-2e"
+    ],
+    [
+      "NASA · Sistema Solar",
+      "https://science.nasa.gov/solar-system/"
+    ],
+    [
+      "NASA · Estrellas",
+      "https://science.nasa.gov/universe/stars/"
+    ],
+    [
+      "NASA · Agujeros negros",
+      "https://science.nasa.gov/universe/black-holes/"
+    ],
+    [
+      "NASA · Galaxias",
+      "https://science.nasa.gov/universe/galaxies/"
+    ],
+    [
+      "NASA · Universo",
+      "https://science.nasa.gov/universe/overview/"
+    ],
+    [
+      "NASA · Materia oscura",
+      "https://science.nasa.gov/dark-matter/"
+    ],
+    [
+      "NASA · Exoplanetas",
+      "https://science.nasa.gov/exoplanets/"
+    ],
+    [
+      "NASA · La búsqueda de vida",
+      "https://science.nasa.gov/exoplanets/search-for-life/"
+    ],
+    [
+      "NASA · Espectro electromagnético",
+      "https://science.nasa.gov/ems/"
+    ],
+    {
+      "edicion": "Diciembre de 2009",
+      "coordinacion": [
+        "Julia Alfonso Garzón",
+        "David Galadí Enríquez",
+        "Carmen Morales Durán"
+      ],
+      "derechos": "Sociedad Española de Astronomía e Instituto Nacional de Técnica Aeroespacial «Esteban Terradas». Consultar el aviso de reproducción del libro antes de distribuir el texto original.",
+      "nota": "Preguntas, respuestas y palabras clave adaptadas. El texto original procede de extracción automática, puede contener errores y conserva datos y previsiones de 2009. Se omiten imágenes, material preliminar e índices."
+    }
+  ],
+  "fichas": [
+    {
+      "id": "astro_001",
+      "tema": "",
+      "titulo": "Agujero negro",
+      "alias": [
+        "hoyo negro",
+        "gravedad"
+      ],
+      "preguntas": [
+        "¿Por qué no sale la luz de un agujero negro?"
+      ],
+      "respuesta": "La gravedad es tan intensa que, al cruzar un límite llamado horizonte de sucesos, ni la luz puede salir. Desde lejos podemos detectarlo por lo que ocurre a su alrededor.",
+      "detalle": "",
+      "pagina_pdf": 15,
+      "pagina_libro": 14
+    },
+    {
+      "id": "astro_002",
+      "tema": "",
+      "titulo": "Año-luz",
+      "alias": [
+        "distancia",
+        "viajar al pasado"
+      ],
+      "preguntas": [
+        "¿Cuánto mide un año luz?"
+      ],
+      "respuesta": "Es la distancia que recorre la luz en un año, unos 9,46 billones de kilómetros. Si una estrella está a cuatro años luz, la vemos como era hace cuatro años.",
+      "detalle": "",
+      "pagina_pdf": 15,
+      "pagina_libro": 14
+    },
+    {
+      "id": "astro_003",
+      "tema": "",
+      "titulo": "Arqueoastronomía",
+      "alias": [
+        "culturas antiguas",
+        "arqueología"
+      ],
+      "preguntas": [
+        "¿Cómo estudiaban el cielo los pueblos antiguos?"
+      ],
+      "respuesta": "La arqueoastronomía busca pistas en construcciones y registros antiguos. Por ejemplo, estudia si una ventana se alineaba con el amanecer en una fecha especial.",
+      "detalle": "",
+      "pagina_pdf": 16,
+      "pagina_libro": 15
+    },
+    {
+      "id": "astro_004",
+      "tema": "",
+      "titulo": "Asteroides",
+      "alias": [
+        "asteroide",
+        "rocas espaciales"
+      ],
+      "preguntas": [
+        "¿Dónde están los asteroides?"
+      ],
+      "respuesta": "Son pequeños cuerpos de roca o metal que giran alrededor del Sol. Muchos están entre Marte y Júpiter, en el cinturón de asteroides.",
+      "detalle": "",
+      "pagina_pdf": 16,
+      "pagina_libro": 15
+    },
+    {
+      "id": "astro_005",
+      "tema": "",
+      "titulo": "Astrobiología",
+      "alias": [
+        "extraterrestres",
+        "alienígenas",
+        "vida fuera de la tierra"
+      ],
+      "preguntas": [
+        "¿Hay vida en otros planetas?"
+      ],
+      "respuesta": "Todavía no se ha confirmado vida fuera de la Tierra. La astrobiología investiga dónde podría existir y qué señales dejaría.",
+      "detalle": "",
+      "pagina_pdf": 17,
+      "pagina_libro": 16
+    },
+    {
+      "id": "astro_006",
+      "tema": "",
+      "titulo": "Astrología",
+      "alias": [
+        "horóscopo",
+        "signos"
+      ],
+      "preguntas": [
+        "¿Pueden los horóscopos predecir el futuro?"
+      ],
+      "respuesta": "La astrología relaciona los astros con la personalidad y el futuro, pero esas predicciones carecen de respaldo científico. La astronomía estudia el cielo mediante observaciones y pruebas.",
+      "detalle": "",
+      "pagina_pdf": 17,
+      "pagina_libro": 16
+    },
+    {
+      "id": "astro_007",
+      "tema": "",
+      "titulo": "Astronauta o cosmonauta",
+      "alias": [
+        "astronauta",
+        "cosmonauta",
+        "viajero espacial"
+      ],
+      "preguntas": [
+        "¿Qué hace un astronauta?"
+      ],
+      "respuesta": "Es una persona entrenada para viajar al espacio. Puede realizar experimentos y cuidar la nave. En la tradición rusa se usa la palabra cosmonauta.",
+      "detalle": "",
+      "pagina_pdf": 17,
+      "pagina_libro": 16
+    },
+    {
+      "id": "astro_008",
+      "tema": "",
+      "titulo": "Astronomía",
+      "alias": [
+        "astrónomo",
+        "estudio del cielo"
+      ],
+      "preguntas": [
+        "¿Qué estudia la astronomía?"
+      ],
+      "respuesta": "Investiga los astros y el universo. Al estudiar la luz de una estrella podemos descubrir de qué está hecha sin viajar hasta ella.",
+      "detalle": "",
+      "pagina_pdf": 18,
+      "pagina_libro": 17
+    },
+    {
+      "id": "astro_009",
+      "tema": "",
+      "titulo": "Astrosismología",
+      "alias": [
+        "asterosismología",
+        "vibraciones"
+      ],
+      "preguntas": [
+        "¿Cómo sabemos qué hay dentro de una estrella?"
+      ],
+      "respuesta": "Las estrellas vibran. Esas vibraciones producen pequeños cambios en su brillo o movimiento que dan pistas sobre su interior, como el sonido de un instrumento revela cómo es.",
+      "detalle": "",
+      "pagina_pdf": 18,
+      "pagina_libro": 17
+    },
+    {
+      "id": "astro_010",
+      "tema": "",
+      "titulo": "Aurora polar",
+      "alias": [
+        "aurora boreal",
+        "aurora austral"
+      ],
+      "preguntas": [
+        "¿Por qué hay luces de colores en el cielo polar?"
+      ],
+      "respuesta": "Partículas con energía chocan con gases de la atmósfera y hacen que emitan luz. En el norte se llama aurora boreal y en el sur, austral.",
+      "detalle": "",
+      "pagina_pdf": 18,
+      "pagina_libro": 17
+    },
+    {
+      "id": "astro_011",
+      "tema": "",
+      "titulo": "Calendario",
+      "alias": [
+        "febrero",
+        "año bisiesto"
+      ],
+      "preguntas": [
+        "¿Por qué hay años bisiestos?"
+      ],
+      "respuesta": "El calendario organiza días, meses y años. La Tierra tarda un poco más de 365 días en dar una vuelta al Sol. Añadir algunos 29 de febrero compensa esa diferencia.",
+      "detalle": "",
+      "pagina_pdf": 19,
+      "pagina_libro": 18
+    },
+    {
+      "id": "astro_012",
+      "tema": "",
+      "titulo": "Cefeida",
+      "alias": [
+        "estrellas pulsantes"
+      ],
+      "preguntas": [
+        "¿Cómo ayuda una estrella a medir distancias?"
+      ],
+      "respuesta": "Una cefeida se hincha y se encoge con ritmo regular. Ese ritmo nos indica cuánto brilla en realidad. Al comparar con el brillo que vemos, calculamos su distancia.",
+      "detalle": "",
+      "pagina_pdf": 20,
+      "pagina_libro": 19
+    },
+    {
+      "id": "astro_013",
+      "tema": "",
+      "titulo": "Ciclo solar",
+      "alias": [
+        "actividad solar",
+        "once años"
+      ],
+      "preguntas": [
+        "¿Cada cuánto cambia la actividad del Sol?"
+      ],
+      "respuesta": "La cantidad de manchas solares sube y baja en ciclos de unos once años. En las etapas más activas suelen verse más manchas.",
+      "detalle": "",
+      "pagina_pdf": 20,
+      "pagina_libro": 19
+    },
+    {
+      "id": "astro_014",
+      "tema": "",
+      "titulo": "Clasificación espectral",
+      "alias": [
+        "colores",
+        "temperatura estelar"
+      ],
+      "preguntas": [
+        "¿Qué significa el color de las estrellas?"
+      ],
+      "respuesta": "El color da pistas sobre su temperatura. Las estrellas azules suelen tener superficies más calientes que las rojas. También se clasifican por las líneas de su luz.",
+      "detalle": "",
+      "pagina_pdf": 21,
+      "pagina_libro": 20
+    },
+    {
+      "id": "astro_015",
+      "tema": "",
+      "titulo": "Cometa",
+      "alias": [
+        "cola de cometa",
+        "hielo"
+      ],
+      "preguntas": [
+        "¿Por qué los cometas tienen cola?"
+      ],
+      "respuesta": "Al acercarse al Sol, parte de su hielo se convierte en gas y libera polvo. La luz y el viento solar empujan ese material y forman colas.",
+      "detalle": "",
+      "pagina_pdf": 22,
+      "pagina_libro": 21
+    },
+    {
+      "id": "astro_016",
+      "tema": "",
+      "titulo": "Constelación",
+      "alias": [
+        "orión",
+        "osa mayor",
+        "cruz del sur"
+      ],
+      "preguntas": [
+        "¿Quién dibujó figuras en las estrellas?"
+      ],
+      "respuesta": "Distintas culturas imaginaron figuras al unir estrellas en el cielo. Hoy se reconocen 88 regiones llamadas constelaciones. Sus estrellas pueden estar muy lejos unas de otras.",
+      "detalle": "",
+      "pagina_pdf": 22,
+      "pagina_libro": 21
+    },
+    {
+      "id": "astro_017",
+      "tema": "",
+      "titulo": "Contaminación lumínica",
+      "alias": [
+        "luces de ciudad",
+        "cielo oscuro"
+      ],
+      "preguntas": [
+        "¿Por qué se ven pocas estrellas en la ciudad?"
+      ],
+      "respuesta": "La luz artificial que se dispersa en el aire aclara el cielo y oculta los astros más débiles. Por eso en un lugar oscuro se ven muchas más estrellas.",
+      "detalle": "",
+      "pagina_pdf": 23,
+      "pagina_libro": 22
+    },
+    {
+      "id": "astro_018",
+      "tema": "",
+      "titulo": "Coordenadas celestes",
+      "alias": [
+        "mapa del cielo",
+        "posición"
+      ],
+      "preguntas": [
+        "¿Cómo se encuentra una estrella en un mapa?"
+      ],
+      "respuesta": "Las coordenadas celestes dan una dirección en el cielo. Dos de ellas, ascensión recta y declinación, funcionan de forma parecida a la longitud y la latitud terrestres.",
+      "detalle": "",
+      "pagina_pdf": 24,
+      "pagina_libro": 23
+    },
+    {
+      "id": "astro_019",
+      "tema": "",
+      "titulo": "Cosmología",
+      "alias": [
+        "origen del cosmos"
+      ],
+      "preguntas": [
+        "¿Quién estudia el origen del universo?"
+      ],
+      "respuesta": "La cosmología estudia el universo en conjunto, cómo comenzó su evolución, qué contiene y cómo cambia con el tiempo.",
+      "detalle": "",
+      "pagina_pdf": 25,
+      "pagina_libro": 24
+    },
+    {
+      "id": "astro_020",
+      "tema": "",
+      "titulo": "Cuásar",
+      "alias": [
+        "quasar",
+        "núcleo brillante"
+      ],
+      "preguntas": [
+        "¿Qué hace brillar tanto a un cuásar?"
+      ],
+      "respuesta": "Es el centro muy luminoso de una galaxia. La materia se calienta al girar y caer hacia un enorme agujero negro. Puede brillar más que todas las estrellas de su galaxia juntas.",
+      "detalle": "",
+      "pagina_pdf": 26,
+      "pagina_libro": 25
+    },
+    {
+      "id": "astro_022",
+      "tema": "",
+      "titulo": "Cúmulo de galaxias",
+      "alias": [
+        "grupo de galaxias"
+      ],
+      "preguntas": [
+        "¿Se pueden juntar muchas galaxias?"
+      ],
+      "respuesta": "Sí. La gravedad puede reunir cientos o miles de galaxias en un cúmulo. Entre ellas también hay gas muy caliente.",
+      "detalle": "",
+      "pagina_pdf": 28,
+      "pagina_libro": 27
+    },
+    {
+      "id": "astro_021",
+      "tema": "",
+      "titulo": "Cúmulo estelar",
+      "alias": [
+        "pléyades",
+        "grupo de estrellas"
+      ],
+      "preguntas": [
+        "¿Las estrellas forman familias?"
+      ],
+      "respuesta": "Muchas nacen juntas en una nube de gas. Si la gravedad las mantiene agrupadas forman un cúmulo estelar. Las Pléyades son un ejemplo.",
+      "detalle": "",
+      "pagina_pdf": 26,
+      "pagina_libro": 25
+    },
+    {
+      "id": "astro_023",
+      "tema": "",
+      "titulo": "Desplazamiento al rojo",
+      "alias": [
+        "corrimiento al rojo",
+        "redshift"
+      ],
+      "preguntas": [
+        "¿Por qué se estira la luz de galaxias lejanas?"
+      ],
+      "respuesta": "Mientras la luz viaja, la expansión del universo puede alargar sus ondas. Sus señales se desplazan hacia el extremo rojo del espectro. El movimiento también puede producir este efecto.",
+      "detalle": "",
+      "pagina_pdf": 29,
+      "pagina_libro": 28
+    },
+    {
+      "id": "astro_024",
+      "tema": "",
+      "titulo": "Diagrama de Hertzsprung-Russell",
+      "alias": [
+        "diagrama hr",
+        "secuencia principal"
+      ],
+      "preguntas": [
+        "¿Cómo se ordenan las estrellas por brillo y temperatura?"
+      ],
+      "respuesta": "El diagrama de Hertzsprung-Russell coloca cada estrella según su luminosidad y temperatura. Su posición ayuda a conocer en qué etapa de su vida está.",
+      "detalle": "",
+      "pagina_pdf": 30,
+      "pagina_libro": 29
+    },
+    {
+      "id": "astro_025",
+      "tema": "",
+      "titulo": "Disco circunestelar",
+      "alias": [
+        "disco protoplanetario"
+      ],
+      "preguntas": [
+        "¿Dónde se forman los planetas?"
+      ],
+      "respuesta": "Alrededor de una estrella joven puede quedar un disco de gas y polvo. Allí se juntan granos pequeños que, con el tiempo, pueden formar planetas.",
+      "detalle": "",
+      "pagina_pdf": 32,
+      "pagina_libro": 31
+    },
+    {
+      "id": "astro_026",
+      "tema": "",
+      "titulo": "Eclipse",
+      "alias": [
+        "eclipse de sol",
+        "eclipse de luna"
+      ],
+      "preguntas": [
+        "¿Cuál es la diferencia entre eclipse solar y lunar?"
+      ],
+      "respuesta": "En un eclipse solar, la Luna pasa entre la Tierra y el Sol y lo tapa en parte o por completo desde algunos lugares. En uno lunar, la Luna entra en la sombra de la Tierra.",
+      "detalle": "",
+      "pagina_pdf": 33,
+      "pagina_libro": 32
+    },
+    {
+      "id": "astro_027",
+      "tema": "",
+      "titulo": "Enana blanca",
+      "alias": [
+        "resto estelar"
+      ],
+      "preguntas": [
+        "¿Qué quedará del Sol cuando envejezca?"
+      ],
+      "respuesta": "Tras perder sus capas exteriores, quedará un núcleo caliente y compacto llamado enana blanca. Tendrá un tamaño parecido al de la Tierra y se enfriará lentamente.",
+      "detalle": "",
+      "pagina_pdf": 34,
+      "pagina_libro": 33
+    },
+    {
+      "id": "astro_028",
+      "tema": "",
+      "titulo": "Enana marrón",
+      "alias": [
+        "enana parda"
+      ],
+      "preguntas": [
+        "¿Puede un astro quedar a medio camino entre planeta y estrella?"
+      ],
+      "respuesta": "Una enana marrón se forma de manera parecida a una estrella, pero tiene muy poca masa para mantener la fusión de hidrógeno como el Sol. Al envejecer se enfría.",
+      "detalle": "",
+      "pagina_pdf": 34,
+      "pagina_libro": 33
+    },
+    {
+      "id": "astro_030",
+      "tema": "",
+      "titulo": "Espectro estelar",
+      "alias": [
+        "espectroscopia",
+        "composición"
+      ],
+      "preguntas": [
+        "¿Cómo sabemos de qué están hechas las estrellas?"
+      ],
+      "respuesta": "Al separar la luz de una estrella en colores aparecen líneas. Cada elemento deja un patrón que podemos reconocer, como una huella digital.",
+      "detalle": "",
+      "pagina_pdf": 35,
+      "pagina_libro": 34
+    },
+    {
+      "id": "astro_031",
+      "tema": "",
+      "titulo": "Estaciones astronómicas",
+      "alias": [
+        "estaciones del año",
+        "primavera",
+        "otoño",
+        "solsticio",
+        "equinoccio"
+      ],
+      "preguntas": [
+        "¿Por qué existen el verano y el invierno?"
+      ],
+      "respuesta": "El eje de la Tierra está inclinado. Durante la vuelta al Sol, cada hemisferio recibe más luz directa y días más largos en su verano. Cuando es verano en Perú, es invierno en el hemisferio norte.",
+      "detalle": "",
+      "pagina_pdf": 36,
+      "pagina_libro": 35
+    },
+    {
+      "id": "astro_032",
+      "tema": "",
+      "titulo": "Estallidos de rayos gamma",
+      "alias": [
+        "explosión gamma",
+        "grb"
+      ],
+      "preguntas": [
+        "¿Qué produce los destellos de rayos gamma?"
+      ],
+      "respuesta": "Son breves emisiones de luz de enorme energía. Algunas nacen cuando se derrumba una estrella muy masiva y otras cuando se unen dos estrellas de neutrones.",
+      "detalle": "",
+      "pagina_pdf": 36,
+      "pagina_libro": 35
+    },
+    {
+      "id": "astro_033",
+      "tema": "",
+      "titulo": "Estrella",
+      "alias": [
+        "estrellas",
+        "fusión nuclear"
+      ],
+      "preguntas": [
+        "¿Por qué brillan las estrellas?"
+      ],
+      "respuesta": "Son enormes bolas de gas muy caliente. Durante gran parte de su vida, sus núcleos unen hidrógeno para formar helio. Esa fusión libera energía que llega al espacio en forma de luz.",
+      "detalle": "",
+      "pagina_pdf": 37,
+      "pagina_libro": 36
+    },
+    {
+      "id": "astro_034",
+      "tema": "",
+      "titulo": "Estrella binaria",
+      "alias": [
+        "estrella doble",
+        "dos soles"
+      ],
+      "preguntas": [
+        "¿Puede haber dos soles en un cielo?"
+      ],
+      "respuesta": "Sí. Dos estrellas pueden girar alrededor de un centro común por su gravedad. Desde un planeta que orbite a ambas podrían verse dos soles.",
+      "detalle": "",
+      "pagina_pdf": 38,
+      "pagina_libro": 37
+    },
+    {
+      "id": "astro_038",
+      "tema": "",
+      "titulo": "Estrella de neutrones",
+      "alias": [
+        "densidad",
+        "neutrones"
+      ],
+      "preguntas": [
+        "¿Qué tan pequeña puede ser una estrella de neutrones?"
+      ],
+      "respuesta": "Puede medir apenas unos veinte kilómetros de diámetro y tener más masa que el Sol. Es el núcleo comprimido que queda tras el derrumbe de algunas estrellas masivas.",
+      "detalle": "",
+      "pagina_pdf": 41,
+      "pagina_libro": 40
+    },
+    {
+      "id": "astro_035",
+      "tema": "",
+      "titulo": "Estrella enana",
+      "alias": [
+        "enana amarilla",
+        "enana roja"
+      ],
+      "preguntas": [
+        "¿Es el Sol una estrella enana?"
+      ],
+      "respuesta": "Sí. Se llama enanas a muchas estrellas que transforman hidrógeno en helio en su centro. Incluso una enana como el Sol es muchísimo más grande que la Tierra.",
+      "detalle": "",
+      "pagina_pdf": 40,
+      "pagina_libro": 39
+    },
+    {
+      "id": "astro_036",
+      "tema": "",
+      "titulo": "Estrella fugaz",
+      "alias": [
+        "meteoro",
+        "lluvia de estrellas",
+        "estrella que cae"
+      ],
+      "preguntas": [
+        "¿Qué son las estrellas fugaces?"
+      ],
+      "respuesta": "Son destellos llamados meteoros. Aparecen cuando un fragmento de roca o polvo entra muy rápido en la atmósfera y hace brillar el aire y el material que desprende.",
+      "detalle": "",
+      "pagina_pdf": 40,
+      "pagina_libro": 39
+    },
+    {
+      "id": "astro_037",
+      "tema": "",
+      "titulo": "Estrella gigante",
+      "alias": [
+        "gigante roja"
+      ],
+      "preguntas": [
+        "¿Por qué una estrella se vuelve gigante roja?"
+      ],
+      "respuesta": "Cuando se agota el hidrógeno de su centro, una estrella como el Sol cambia por dentro. Sus capas externas se expanden y su superficie se enfría y se vuelve más rojiza.",
+      "detalle": "",
+      "pagina_pdf": 41,
+      "pagina_libro": 40
+    },
+    {
+      "id": "astro_039",
+      "tema": "",
+      "titulo": "Estrella Polar",
+      "alias": [
+        "polaris",
+        "norte"
+      ],
+      "preguntas": [
+        "¿Qué estrella señala el norte?"
+      ],
+      "respuesta": "Polaris está cerca de la dirección del eje norte de la Tierra. Por eso parece casi quieta. Desde Huánuco queda por debajo del horizonte.",
+      "detalle": "",
+      "pagina_pdf": 42,
+      "pagina_libro": 41
+    },
+    {
+      "id": "astro_040",
+      "tema": "",
+      "titulo": "Estrella supergigante",
+      "alias": [
+        "betelgeuse"
+      ],
+      "preguntas": [
+        "¿Qué es una supergigante?"
+      ],
+      "respuesta": "Es una estrella de enorme luminosidad que puede alcanzar un tamaño gigantesco. Betelgeuse, en Orión, es una supergigante roja.",
+      "detalle": "",
+      "pagina_pdf": 43,
+      "pagina_libro": 42
+    },
+    {
+      "id": "astro_041",
+      "tema": "",
+      "titulo": "Estrella variable",
+      "alias": [
+        "brillo variable"
+      ],
+      "preguntas": [
+        "¿Por qué algunas estrellas cambian de brillo?"
+      ],
+      "respuesta": "Algunas se expanden y se contraen. Otras parecen apagarse un poco cuando una estrella compañera pasa por delante y tapa parte de su luz.",
+      "detalle": "",
+      "pagina_pdf": 43,
+      "pagina_libro": 42
+    },
+    {
+      "id": "astro_042",
+      "tema": "",
+      "titulo": "Evolución estelar",
+      "alias": [
+        "vida de las estrellas",
+        "muerte estelar"
+      ],
+      "preguntas": [
+        "¿Cómo mueren las estrellas?"
+      ],
+      "respuesta": "Depende mucho de su masa. Una estrella como el Sol termina como enana blanca. Una mucho más masiva puede dejar una estrella de neutrones o un agujero negro.",
+      "detalle": "",
+      "pagina_pdf": 43,
+      "pagina_libro": 42
+    },
+    {
+      "id": "astro_043",
+      "tema": "",
+      "titulo": "Exoplaneta o planeta extrasolar",
+      "alias": [
+        "exoplaneta",
+        "planeta extrasolar",
+        "tránsito"
+      ],
+      "preguntas": [
+        "¿Hay planetas fuera del sistema solar?"
+      ],
+      "respuesta": "Sí. Se llaman exoplanetas. Podemos descubrir algunos cuando pasan delante de su estrella y bloquean una pequeña parte de su luz.",
+      "detalle": "",
+      "pagina_pdf": 46,
+      "pagina_libro": 45
+    },
+    {
+      "id": "astro_044",
+      "tema": "",
+      "titulo": "Expansión del universo",
+      "alias": [
+        "universo en expansión"
+      ],
+      "preguntas": [
+        "¿El universo está creciendo?"
+      ],
+      "respuesta": "Sí. A gran escala, el espacio entre galaxias lejanas se expande. Las galaxias cercanas que se mantienen unidas por gravedad pueden incluso acercarse.",
+      "detalle": "",
+      "pagina_pdf": 46,
+      "pagina_libro": 45
+    },
+    {
+      "id": "astro_045",
+      "tema": "",
+      "titulo": "Fases de la Luna",
+      "alias": [
+        "luna llena",
+        "luna nueva",
+        "creciente",
+        "menguante",
+        "fases lunares"
+      ],
+      "preguntas": [
+        "¿Por qué la Luna cambia de forma?"
+      ],
+      "respuesta": "El Sol ilumina aproximadamente media Luna. Mientras ella gira alrededor de la Tierra vemos distintas porciones de esa mitad iluminada. Así aparecen la luna nueva, los cuartos y la luna llena.",
+      "detalle": "",
+      "pagina_pdf": 47,
+      "pagina_libro": 46
+    },
+    {
+      "id": "astro_046",
+      "tema": "",
+      "titulo": "Formación estelar",
+      "alias": [
+        "nacimiento de estrellas",
+        "protoestrella"
+      ],
+      "preguntas": [
+        "¿Cómo nacen las estrellas?"
+      ],
+      "respuesta": "La gravedad reúne gas y polvo en una nube. Al comprimirse, su centro se calienta. Si alcanza la temperatura necesaria, comienza la fusión de hidrógeno y nace una estrella.",
+      "detalle": "",
+      "pagina_pdf": 48,
+      "pagina_libro": 47
+    },
+    {
+      "id": "astro_047",
+      "tema": "",
+      "titulo": "Galaxia",
+      "alias": [
+        "galaxias",
+        "andrómeda"
+      ],
+      "preguntas": [
+        "¿Qué contiene una galaxia?"
+      ],
+      "respuesta": "Es un enorme conjunto de estrellas, gas, polvo y materia oscura unidos por gravedad. Hay galaxias espirales, elípticas e irregulares.",
+      "detalle": "",
+      "pagina_pdf": 49,
+      "pagina_libro": 48
+    },
+    {
+      "id": "astro_049",
+      "tema": "",
+      "titulo": "Galaxia activa",
+      "alias": [
+        "núcleo activo"
+      ],
+      "preguntas": [
+        "¿Por qué brilla el centro de una galaxia activa?"
+      ],
+      "respuesta": "En su centro hay un agujero negro enorme. Antes de caer, la materia que lo rodea se calienta y emite mucha energía. Algunas galaxias activas también lanzan chorros de partículas.",
+      "detalle": "",
+      "pagina_pdf": 51,
+      "pagina_libro": 50
+    },
+    {
+      "id": "astro_050",
+      "tema": "",
+      "titulo": "Gran explosión (Big Bang)",
+      "alias": [
+        "big bang",
+        "gran explosión",
+        "edad del universo"
+      ],
+      "preguntas": [
+        "¿Cómo empezó el universo?"
+      ],
+      "respuesta": "El modelo del Big Bang explica que hace unos 13 800 millones de años el universo estaba muy caliente y era muy denso. A medida que el espacio se expandió, se enfrió y pudieron formarse átomos y después estrellas.",
+      "detalle": "",
+      "pagina_pdf": 51,
+      "pagina_libro": 50
+    },
+    {
+      "id": "astro_051",
+      "tema": "",
+      "titulo": "Interferometría",
+      "alias": [
+        "combinar telescopios"
+      ],
+      "preguntas": [
+        "¿Cómo trabajan juntos varios telescopios?"
+      ],
+      "respuesta": "La interferometría combina las ondas que reciben distintos telescopios. Así se distinguen detalles mucho más pequeños que con uno solo.",
+      "detalle": "",
+      "pagina_pdf": 52,
+      "pagina_libro": 51
+    },
+    {
+      "id": "astro_048",
+      "tema": "",
+      "titulo": "La Galaxia",
+      "alias": [
+        "nuestra galaxia",
+        "brazo de orión"
+      ],
+      "preguntas": [
+        "¿En qué galaxia vivimos?"
+      ],
+      "respuesta": "Vivimos en la Vía Láctea, una galaxia espiral con una barra central. El Sol está en una región llamada brazo de Orión, lejos del centro.",
+      "detalle": "",
+      "pagina_pdf": 49,
+      "pagina_libro": 48
+    },
+    {
+      "id": "astro_053",
+      "tema": "",
+      "titulo": "Lente gravitatoria",
+      "alias": [
+        "lente gravitacional",
+        "lupa cósmica"
+      ],
+      "preguntas": [
+        "¿Puede la gravedad doblar la luz?"
+      ],
+      "respuesta": "Sí. Una galaxia puede desviar la luz de otra que está detrás. Actúa como una lupa y puede producir arcos o varias imágenes del mismo objeto.",
+      "detalle": "",
+      "pagina_pdf": 54,
+      "pagina_libro": 53
+    },
+    {
+      "id": "astro_055",
+      "tema": "",
+      "titulo": "Ley de Hubble",
+      "alias": [
+        "hubble lemaitre"
+      ],
+      "preguntas": [
+        "¿Cómo se relacionan la distancia y la expansión?"
+      ],
+      "respuesta": "A gran escala, cuanto más lejos está una galaxia, más rápido suele aumentar su distancia a nosotros. Esta relación se conoce como ley de Hubble-Lemaître.",
+      "detalle": "",
+      "pagina_pdf": 55,
+      "pagina_libro": 54
+    },
+    {
+      "id": "astro_054",
+      "tema": "",
+      "titulo": "Ley de la gravitación universal",
+      "alias": [
+        "gravedad",
+        "newton",
+        "atracción"
+      ],
+      "preguntas": [
+        "¿Por qué caemos al suelo?"
+      ],
+      "respuesta": "La Tierra nos atrae por gravedad y nosotros también la atraemos. Según la ley de Newton, la atracción aumenta con la masa y disminuye con la distancia.",
+      "detalle": "",
+      "pagina_pdf": 55,
+      "pagina_libro": 54
+    },
+    {
+      "id": "astro_057",
+      "tema": "",
+      "titulo": "Luna",
+      "alias": [
+        "satélite de la tierra",
+        "cara oculta"
+      ],
+      "preguntas": [
+        "¿Por qué brilla la Luna?"
+      ],
+      "respuesta": "La Luna es el satélite natural de la Tierra. La vemos porque refleja la luz del Sol. Gira sobre sí misma al mismo ritmo que da vueltas a la Tierra, por eso vemos casi siempre la misma cara.",
+      "detalle": "",
+      "pagina_pdf": 56,
+      "pagina_libro": 55
+    },
+    {
+      "id": "astro_058",
+      "tema": "",
+      "titulo": "Luz",
+      "alias": [
+        "velocidad de la luz"
+      ],
+      "preguntas": [
+        "¿Cuánto tarda la luz del Sol en llegar a la Tierra?"
+      ],
+      "respuesta": "Tarda unos ocho minutos y veinte segundos. La luz transporta energía y en el vacío recorre casi 300 000 kilómetros por segundo.",
+      "detalle": "",
+      "pagina_pdf": 57,
+      "pagina_libro": 56
+    },
+    {
+      "id": "astro_059",
+      "tema": "",
+      "titulo": "Magnitud",
+      "alias": [
+        "magnitud aparente"
+      ],
+      "preguntas": [
+        "¿Cómo se mide el brillo de los astros?"
+      ],
+      "respuesta": "La magnitud aparente indica qué tan brillante vemos un astro. La escala va al revés de lo que quizá imaginas. Un número menor indica más brillo.",
+      "detalle": "",
+      "pagina_pdf": 57,
+      "pagina_libro": 56
+    },
+    {
+      "id": "astro_060",
+      "tema": "",
+      "titulo": "Mancha solar",
+      "alias": [
+        "manchas solares"
+      ],
+      "preguntas": [
+        "¿Por qué el Sol tiene manchas oscuras?"
+      ],
+      "respuesta": "Son zonas donde campos magnéticos intensos dificultan que suba el calor. Se ven oscuras porque están más frías que su entorno, aunque siguen brillando.",
+      "detalle": "",
+      "pagina_pdf": 57,
+      "pagina_libro": 56
+    },
+    {
+      "id": "astro_063",
+      "tema": "",
+      "titulo": "Medio interestelar",
+      "alias": [
+        "espacio interestelar"
+      ],
+      "preguntas": [
+        "¿Está vacío el espacio entre las estrellas?"
+      ],
+      "respuesta": "Entre las estrellas hay gas muy disperso y pequeños granos de polvo. En las regiones más densas de ese material pueden nacer estrellas.",
+      "detalle": "",
+      "pagina_pdf": 60,
+      "pagina_libro": 59
+    },
+    {
+      "id": "astro_065",
+      "tema": "",
+      "titulo": "Meteorito",
+      "alias": [
+        "meteoroide",
+        "piedra del espacio"
+      ],
+      "preguntas": [
+        "¿Qué diferencia hay entre meteoro y meteorito?"
+      ],
+      "respuesta": "Un fragmento pequeño en el espacio se llama meteoroide. El destello al entrar en la atmósfera es un meteoro. Si una parte llega al suelo, esa parte es un meteorito.",
+      "detalle": "",
+      "pagina_pdf": 61,
+      "pagina_libro": 60
+    },
+    {
+      "id": "astro_066",
+      "tema": "",
+      "titulo": "Nebulosa",
+      "alias": [
+        "nube de gas",
+        "nebulosa de orión"
+      ],
+      "preguntas": [
+        "¿Qué son las nubes del espacio?"
+      ],
+      "respuesta": "Las nebulosas son nubes de gas y polvo. Algunas brillan, otras reflejan la luz de estrellas cercanas y otras se ven oscuras porque ocultan la luz de detrás.",
+      "detalle": "",
+      "pagina_pdf": 62,
+      "pagina_libro": 61
+    },
+    {
+      "id": "astro_067",
+      "tema": "",
+      "titulo": "Nebulosa planetaria",
+      "alias": [
+        "capas expulsadas"
+      ],
+      "preguntas": [
+        "¿Una nebulosa planetaria forma planetas?"
+      ],
+      "respuesta": "Su nombre viene de su aspecto redondeado en antiguos telescopios. Es gas expulsado por una estrella envejecida que brilla al recibir energía del núcleo caliente que queda en el centro.",
+      "detalle": "",
+      "pagina_pdf": 62,
+      "pagina_libro": 61
+    },
+    {
+      "id": "astro_069",
+      "tema": "",
+      "titulo": "Nomenclatura astronómica",
+      "alias": [
+        "nombres de estrellas",
+        "catálogo"
+      ],
+      "preguntas": [
+        "¿Quién pone nombre a los astros?"
+      ],
+      "respuesta": "Los astrónomos usan nombres y códigos de catálogo para identificar los objetos sin confundirlos. La Unión Astronómica Internacional coordina muchos nombres oficiales.",
+      "detalle": "",
+      "pagina_pdf": 63,
+      "pagina_libro": 62
+    },
+    {
+      "id": "astro_070",
+      "tema": "",
+      "titulo": "Nova",
+      "alias": [
+        "estrella nueva"
+      ],
+      "preguntas": [
+        "¿Por qué aparece de repente una nova?"
+      ],
+      "respuesta": "Una enana blanca puede acumular gas de una estrella compañera. Al producirse una reacción muy intensa en su superficie, aumenta su brillo. Puede volver a ocurrir.",
+      "detalle": "",
+      "pagina_pdf": 64,
+      "pagina_libro": 63
+    },
+    {
+      "id": "astro_072",
+      "tema": "",
+      "titulo": "Objeto transneptuniano",
+      "alias": [
+        "cinturón de kuiper",
+        "transneptunianos"
+      ],
+      "preguntas": [
+        "¿Qué hay más allá de Neptuno?"
+      ],
+      "respuesta": "Hay muchos cuerpos que giran alrededor del Sol a distancias medias mayores que la de Neptuno. Plutón es uno de estos objetos transneptunianos.",
+      "detalle": "",
+      "pagina_pdf": 66,
+      "pagina_libro": 65
+    },
+    {
+      "id": "astro_073",
+      "tema": "",
+      "titulo": "Observatorios astronómicos en España",
+      "alias": [
+        "canarias",
+        "calar alto",
+        "teide"
+      ],
+      "preguntas": [
+        "¿Dónde se observa el cielo en España?"
+      ],
+      "respuesta": "En España hay observatorios como Calar Alto, el Teide y el Roque de los Muchachos. Los lugares altos y con cielos oscuros favorecen muchas observaciones.",
+      "detalle": "",
+      "pagina_pdf": 66,
+      "pagina_libro": 65
+    },
+    {
+      "id": "astro_074",
+      "tema": "",
+      "titulo": "Paralaje",
+      "alias": [
+        "distancia estelar",
+        "triangulación"
+      ],
+      "preguntas": [
+        "¿Cómo se mide la distancia a una estrella cercana?"
+      ],
+      "respuesta": "Mira tu dedo alternando un ojo y otro. Parece moverse frente al fondo. Los astrónomos miden un cambio parecido al observar una estrella desde dos puntos de la órbita terrestre.",
+      "detalle": "",
+      "pagina_pdf": 70,
+      "pagina_libro": 69
+    },
+    {
+      "id": "astro_075",
+      "tema": "",
+      "titulo": "Planeta",
+      "alias": [
+        "ocho planetas",
+        "orden de los planetas"
+      ],
+      "preguntas": [
+        "¿Cuántos planetas tiene el sistema solar?"
+      ],
+      "respuesta": "Hay ocho. En orden desde el Sol son Mercurio, Venus, Tierra, Marte, Júpiter, Saturno, Urano y Neptuno. Son casi redondos y dominan sus órbitas por gravedad.",
+      "detalle": "",
+      "pagina_pdf": 70,
+      "pagina_libro": 69
+    },
+    {
+      "id": "astro_076",
+      "tema": "",
+      "titulo": "Planeta enano",
+      "alias": [
+        "plutón",
+        "ceres",
+        "eris"
+      ],
+      "preguntas": [
+        "¿Por qué Plutón es un planeta enano?"
+      ],
+      "respuesta": "Plutón gira alrededor del Sol y es casi redondo, pero comparte su región orbital con muchos cuerpos sin dominarla por gravedad. Ceres también es un planeta enano.",
+      "detalle": "",
+      "pagina_pdf": 72,
+      "pagina_libro": 71
+    },
+    {
+      "id": "astro_077",
+      "tema": "",
+      "titulo": "Precesión",
+      "alias": [
+        "trompo",
+        "eje terrestre"
+      ],
+      "preguntas": [
+        "¿Siempre apuntará la Tierra a la misma estrella polar?"
+      ],
+      "respuesta": "El eje terrestre cambia lentamente de dirección como el de un trompo. Este movimiento se llama precesión y tarda unos 26 000 años en completar un ciclo.",
+      "detalle": "",
+      "pagina_pdf": 73,
+      "pagina_libro": 72
+    },
+    {
+      "id": "astro_078",
+      "tema": "",
+      "titulo": "Púlsar",
+      "alias": [
+        "faro espacial",
+        "pulsos"
+      ],
+      "preguntas": [
+        "¿Qué estrella funciona como un faro?"
+      ],
+      "respuesta": "Un púlsar es una estrella de neutrones que gira y emite haces de radiación. Cada vez que un haz apunta hacia nosotros detectamos un pulso.",
+      "detalle": "",
+      "pagina_pdf": 73,
+      "pagina_libro": 72
+    },
+    {
+      "id": "astro_079",
+      "tema": "",
+      "titulo": "Radiación de fondo de microondas",
+      "alias": [
+        "fondo cósmico",
+        "eco del big bang"
+      ],
+      "preguntas": [
+        "¿Podemos ver luz del universo bebé?"
+      ],
+      "respuesta": "Sí. Detectamos una señal muy antigua que viaja libremente desde que el universo tenía unos 380 000 años. La expansión ha estirado sus ondas hasta convertirlas en microondas.",
+      "detalle": "",
+      "pagina_pdf": 74,
+      "pagina_libro": 73
+    },
+    {
+      "id": "astro_080",
+      "tema": "",
+      "titulo": "Radioastronomía",
+      "alias": [
+        "radiotelescopio",
+        "ondas de radio"
+      ],
+      "preguntas": [
+        "¿Se puede estudiar el cielo con antenas?"
+      ],
+      "respuesta": "Sí. Los radiotelescopios captan ondas de radio del espacio. Permiten estudiar objetos y nubes de gas que nuestros ojos no ven.",
+      "detalle": "",
+      "pagina_pdf": 74,
+      "pagina_libro": 73
+    },
+    {
+      "id": "astro_081",
+      "tema": "",
+      "titulo": "Rayos cósmicos",
+      "alias": [
+        "partículas espaciales"
+      ],
+      "preguntas": [
+        "¿Qué son los rayos cósmicos?"
+      ],
+      "respuesta": "Son partículas muy rápidas que viajan por el espacio, sobre todo núcleos de átomos. Al chocar con la atmósfera pueden producir muchas otras partículas.",
+      "detalle": "",
+      "pagina_pdf": 75,
+      "pagina_libro": 74
+    },
+    {
+      "id": "astro_082",
+      "tema": "",
+      "titulo": "Satélite",
+      "alias": [
+        "satélite artificial",
+        "satélite natural"
+      ],
+      "preguntas": [
+        "¿Qué mantiene en órbita a un satélite?"
+      ],
+      "respuesta": "La gravedad desvía continuamente su movimiento y así puede dar vueltas alrededor de otro cuerpo. La Luna es natural y los satélites de comunicaciones son artificiales.",
+      "detalle": "",
+      "pagina_pdf": 76,
+      "pagina_libro": 75
+    },
+    {
+      "id": "astro_084",
+      "tema": "",
+      "titulo": "Sistema planetario",
+      "alias": [
+        "sistema solar"
+      ],
+      "preguntas": [
+        "¿Qué es el sistema solar?"
+      ],
+      "respuesta": "Es nuestro sistema planetario. Incluye el Sol y los cuerpos que giran a su alrededor, como ocho planetas con sus lunas, planetas enanos, asteroides y cometas. Otras estrellas también tienen sistemas planetarios.",
+      "detalle": "",
+      "pagina_pdf": 77,
+      "pagina_libro": 76
+    },
+    {
+      "id": "astro_085",
+      "tema": "",
+      "titulo": "Sol",
+      "alias": [
+        "nuestra estrella",
+        "estrella más cercana"
+      ],
+      "preguntas": [
+        "¿Qué es el Sol?"
+      ],
+      "respuesta": "Es la estrella más cercana a la Tierra. Su energía nos da luz y calor. En su centro se unen núcleos de hidrógeno y se forma helio.",
+      "detalle": "",
+      "pagina_pdf": 78,
+      "pagina_libro": 77
+    },
+    {
+      "id": "astro_086",
+      "tema": "",
+      "titulo": "Supernova",
+      "alias": [
+        "estrella que explota"
+      ],
+      "preguntas": [
+        "¿Qué pasa cuando explota una estrella?"
+      ],
+      "respuesta": "Una supernova es una explosión estelar muy brillante. Puede ocurrir al colapsar una estrella masiva o al explotar una enana blanca. Esparce elementos que pueden formar nuevos mundos.",
+      "detalle": "",
+      "pagina_pdf": 78,
+      "pagina_libro": 77
+    },
+    {
+      "id": "astro_087",
+      "tema": "",
+      "titulo": "Telescopio",
+      "alias": [
+        "observar el cielo"
+      ],
+      "preguntas": [
+        "¿Cómo funciona un telescopio?"
+      ],
+      "respuesta": "Un telescopio óptico reúne luz y la enfoca para formar una imagen. Cuanto mayor es su abertura, más luz puede captar y mejor podemos estudiar objetos débiles.",
+      "detalle": "",
+      "pagina_pdf": 79,
+      "pagina_libro": 78
+    },
+    {
+      "id": "astro_088",
+      "tema": "",
+      "titulo": "Teorías geocéntrica y heliocéntrica",
+      "alias": [
+        "heliocentrismo",
+        "geocentrismo",
+        "copérnico"
+      ],
+      "preguntas": [
+        "¿La Tierra gira alrededor del Sol o al revés?"
+      ],
+      "respuesta": "La Tierra gira alrededor del Sol, como explica el modelo heliocéntrico. El antiguo modelo geocéntrico situaba la Tierra en el centro. El Sol parece cruzar el cielo cada día porque la Tierra gira sobre sí misma.",
+      "detalle": "",
+      "pagina_pdf": 80,
+      "pagina_libro": 79
+    },
+    {
+      "id": "astro_089",
+      "tema": "",
+      "titulo": "Tiempo astronómico",
+      "alias": [
+        "día",
+        "mes",
+        "año"
+      ],
+      "preguntas": [
+        "¿Cómo se mide el tiempo con el cielo?"
+      ],
+      "respuesta": "La rotación de la Tierra nos da el día. Las fases de la Luna inspiraron el mes y la vuelta de la Tierra alrededor del Sol define el año.",
+      "detalle": "",
+      "pagina_pdf": 81,
+      "pagina_libro": 80
+    },
+    {
+      "id": "astro_090",
+      "tema": "",
+      "titulo": "Tierra",
+      "alias": [
+        "rotación",
+        "día y noche",
+        "planeta azul"
+      ],
+      "preguntas": [
+        "¿Por qué hay día y noche en la Tierra?"
+      ],
+      "respuesta": "La Tierra gira sobre su eje. En la parte que recibe luz solar es de día y en la que queda a oscuras es de noche. Nuestro planeta es el tercero desde el Sol.",
+      "detalle": "",
+      "pagina_pdf": 81,
+      "pagina_libro": 80
+    },
+    {
+      "id": "astro_091",
+      "tema": "",
+      "titulo": "Tipos de telescopio",
+      "alias": [
+        "refractor",
+        "reflector",
+        "espejos"
+      ],
+      "preguntas": [
+        "¿Todos los telescopios usan lentes?"
+      ],
+      "respuesta": "Un refractor usa lentes para enfocar la luz. Un reflector usa un espejo y otros diseños combinan ambos. También hay telescopios que captan ondas de radio.",
+      "detalle": "",
+      "pagina_pdf": 82,
+      "pagina_libro": 81
+    },
+    {
+      "id": "astro_092",
+      "tema": "",
+      "titulo": "Unidad astronómica",
+      "alias": [
+        "ua",
+        "distancia al sol"
+      ],
+      "preguntas": [
+        "¿A qué distancia está la Tierra del Sol?"
+      ],
+      "respuesta": "La distancia media es de unos 150 millones de kilómetros. Esa distancia sirve de referencia para una medida llamada unidad astronómica, abreviada ua.",
+      "detalle": "",
+      "pagina_pdf": 84,
+      "pagina_libro": 83
+    },
+    {
+      "id": "astro_093",
+      "tema": "",
+      "titulo": "Universo",
+      "alias": [
+        "cosmos",
+        "universo observable"
+      ],
+      "preguntas": [
+        "¿Qué hay en el universo?"
+      ],
+      "respuesta": "El universo incluye el espacio, el tiempo, la materia y la energía. Solo podemos observar la región desde la que han podido llegarnos señales durante la historia del universo.",
+      "detalle": "",
+      "pagina_pdf": 84,
+      "pagina_libro": 83
+    },
+    {
+      "id": "astro_095",
+      "tema": "",
+      "titulo": "Velocidad radial",
+      "alias": [
+        "efecto doppler",
+        "corrimiento al azul"
+      ],
+      "preguntas": [
+        "¿Cómo sabemos si una estrella se acerca o se aleja?"
+      ],
+      "respuesta": "La velocidad radial mide ese movimiento. Al acercarse, las líneas de su luz se desplazan hacia el azul y al alejarse, hacia el rojo. Es el efecto Doppler.",
+      "detalle": "",
+      "pagina_pdf": 86,
+      "pagina_libro": 85
+    },
+    {
+      "id": "astro_097",
+      "tema": "",
+      "titulo": "Vía Láctea",
+      "alias": [
+        "camino de leche",
+        "franja luminosa"
+      ],
+      "preguntas": [
+        "¿Qué es la franja blanca que cruza el cielo?"
+      ],
+      "respuesta": "Es la Vía Láctea vista desde dentro. Al mirar hacia el disco de nuestra galaxia vemos juntas tantas estrellas lejanas que su luz parece una banda lechosa.",
+      "detalle": "",
+      "pagina_pdf": 86,
+      "pagina_libro": 85
+    },
+    {
+      "id": "astro_098",
+      "tema": "",
+      "titulo": "Viento solar y viento estelar",
+      "alias": [
+        "viento solar",
+        "viento estelar"
+      ],
+      "preguntas": [
+        "¿Hay viento en el espacio?"
+      ],
+      "respuesta": "El Sol libera un flujo de partículas llamado viento solar. Al interactuar con el entorno magnético de la Tierra puede favorecer las auroras. Otras estrellas también producen vientos.",
+      "detalle": "",
+      "pagina_pdf": 87,
+      "pagina_libro": 86
+    },
+    {
+      "id": "astro_099",
+      "tema": "",
+      "titulo": "Zodíaco",
+      "alias": [
+        "zodiaco",
+        "eclíptica"
+      ],
+      "preguntas": [
+        "¿Qué tienen que ver las constelaciones con el zodíaco?"
+      ],
+      "respuesta": "El zodíaco es una franja del cielo por la que parecen moverse el Sol, la Luna y los planetas. Las constelaciones de esa zona dieron nombre a muchos signos tradicionales.",
+      "detalle": "",
+      "pagina_pdf": 88,
+      "pagina_libro": 87
+    },
+    {
+      "id": "astro_100",
+      "tema": "",
+      "titulo": "Zona de habitabilidad",
+      "alias": [
+        "zona habitable",
+        "agua líquida"
+      ],
+      "preguntas": [
+        "¿A qué distancia de una estrella podría haber agua líquida?"
+      ],
+      "respuesta": "La zona habitable es la región donde un planeta con una atmósfera adecuada podría tener agua líquida en su superficie. Estar allí no garantiza que haya vida.",
+      "detalle": "",
+      "pagina_pdf": 88,
+      "pagina_libro": 87
+    },
+    {
+      "id": "biofirmas_y_falsos_positivos",
+      "tema": "Astrobiología y condiciones para la vida",
+      "titulo": "Biofirmas y falsos positivos",
+      "alias": [
+        "biosfirmas",
+        "biofirmas",
+        "biosignaturas",
+        "huella de vida"
+      ],
+      "preguntas": [
+        "¿Qué señal podría indicar que hay vida en un planeta lejano?"
+      ],
+      "respuesta": "Una biofirma es una característica que podría deberse a seres vivos. Podría ser una combinación de gases en la atmósfera o un patrón químico en una roca.",
+      "detalle": "El oxígeno, por ejemplo, también puede acumularse mediante procesos sin vida. Para evaluar una posible biofirma hay que conocer la estrella, el planeta y explicaciones alternativas, y confirmar la señal con nuevas observaciones."
+    },
+    {
+      "id": "condiciones_para_la_vida",
+      "tema": "Astrobiología y condiciones para la vida",
+      "titulo": "Condiciones para la vida",
+      "alias": [
+        "astrobiología",
+        "agua líquida",
+        "energía",
+        "ingredientes de la vida"
+      ],
+      "preguntas": [
+        "¿Qué buscamos en un mundo donde podría haber vida?"
+      ],
+      "respuesta": "La vida terrestre utiliza agua líquida, elementos químicos como el carbono y una fuente de energía. Estos requisitos orientan la búsqueda en otros lugares.",
+      "detalle": "La energía puede provenir de la luz o de reacciones químicas. También cuentan la estabilidad del ambiente y el tiempo disponible. Encontrar ingredientes adecuados abre una pregunta que requiere otras pruebas."
+    },
+    {
+      "id": "la_busqueda_de_vida_fuera_de_la_tierra",
+      "tema": "Astrobiología y condiciones para la vida",
+      "titulo": "La búsqueda de vida fuera de la Tierra",
+      "alias": [
+        "extraterrestres",
+        "alienígenas",
+        "estamos solos"
+      ],
+      "preguntas": [
+        "¿Ya encontraron vida fuera de la Tierra?"
+      ],
+      "respuesta": "Hasta ahora no hay una detección confirmada de vida extraterrestre. Se estudian ambientes antiguos en Marte, océanos de lunas heladas y atmósferas de exoplanetas.",
+      "detalle": "Cada lugar plantea una medición diferente. Un vehículo en Marte puede examinar una roca concreta. En un exoplaneta lejano, en cambio, suele estudiarse la luz combinada de regiones enormes."
+    },
+    {
+      "id": "moleculas_organicas",
+      "tema": "Astrobiología y condiciones para la vida",
+      "titulo": "Moléculas orgánicas",
+      "alias": [
+        "orgánico",
+        "carbono",
+        "vida extraterrestre"
+      ],
+      "preguntas": [
+        "¿Encontrar moléculas orgánicas en un asteroide significa encontrar vida?"
+      ],
+      "respuesta": "Muchas moléculas basadas en carbono pueden formarse mediante procesos físicos y químicos sin seres vivos. Su presencia muestra que hay ingredientes interesantes.",
+      "detalle": "Comparar muestras con meteoritos y con material terrestre ayuda a distinguir su origen y a descartar contaminación. Una interpretación biológica requiere varias pruebas que se apoyen entre sí."
+    },
+    {
+      "id": "oceanos_bajo_el_hielo",
+      "tema": "Astrobiología y condiciones para la vida",
+      "titulo": "Océanos bajo el hielo",
+      "alias": [
+        "Europa",
+        "Encélado",
+        "lunas oceánicas",
+        "océano subterráneo"
+      ],
+      "preguntas": [
+        "¿Puede haber agua líquida lejos de la zona habitable del Sol?"
+      ],
+      "respuesta": "Sí. Una capa de hielo puede aislar un océano calentado desde el interior. Hay pruebas de océanos bajo el hielo de Europa, luna de Júpiter, y Encélado, luna de Saturno.",
+      "detalle": "En Encélado se observaron chorros que expulsan agua y granos de hielo. Analizar sus componentes da pistas sobre el interior sin atravesar la corteza. Que haya un océano no confirma que esté habitado."
+    },
+    {
+      "id": "zona_habitable_de_una_estrella",
+      "tema": "Astrobiología y condiciones para la vida",
+      "titulo": "Zona habitable de una estrella",
+      "alias": [
+        "zona de habitabilidad",
+        "distancia al sol",
+        "ricitos de oro"
+      ],
+      "preguntas": [
+        "¿Un planeta en la zona habitable tiene vida?"
+      ],
+      "respuesta": "La zona habitable es el intervalo de distancias donde un planeta rocoso con una atmósfera adecuada podría mantener agua líquida en su superficie. Saber su órbita solo nos da parte de la respuesta.",
+      "detalle": "La presión, los gases de la atmósfera y la luz que el planeta refleja modifican su temperatura. Alrededor de una estrella poco luminosa, la zona habitable se encuentra más cerca que alrededor de una muy luminosa."
+    },
+    {
+      "id": "asteroides_y_cinturon_principal",
+      "tema": "Ciencia planetaria y Sistema Solar",
+      "titulo": "Asteroides y cinturón principal",
+      "alias": [
+        "asteroide",
+        "cinturón de asteroides",
+        "Ceres"
+      ],
+      "preguntas": [
+        "¿Qué hay entre Marte y Júpiter?"
+      ],
+      "respuesta": "En esa región orbitan muchos asteroides, restos de las primeras etapas del Sistema Solar. Ceres, el cuerpo mayor del cinturón principal, está clasificado como planeta enano.",
+      "detalle": "Los asteroides tienen distintas mezclas de roca, metales y otros materiales. El espacio entre ellos suele ser tan grande que una nave puede cruzar el cinturón sin pasar cerca de ninguno."
+    },
+    {
+      "id": "cinturon_de_kuiper_y_pluton",
+      "tema": "Ciencia planetaria y Sistema Solar",
+      "titulo": "Cinturón de Kuiper y Plutón",
+      "alias": [
+        "planeta enano",
+        "objetos transneptunianos",
+        "Plutón"
+      ],
+      "preguntas": [
+        "¿Qué hay más allá de Neptuno?"
+      ],
+      "respuesta": "El cinturón de Kuiper es una región con numerosos cuerpos helados. Plutón es uno de sus miembros y comparte esa región orbital con muchos otros objetos.",
+      "detalle": "Un planeta enano orbita el Sol y su gravedad le ha dado una forma aproximadamente redonda, pero no domina su vecindad orbital ni es una luna. La sonda New Horizons reveló montañas y llanuras en Plutón."
+    },
+    {
+      "id": "cometas",
+      "tema": "Ciencia planetaria y Sistema Solar",
+      "titulo": "Cometas",
+      "alias": [
+        "cola de cometa",
+        "hielo sucio",
+        "coma"
+      ],
+      "preguntas": [
+        "¿Por qué le sale cola a un cometa?"
+      ],
+      "respuesta": "Cuando se acerca al Sol, parte de sus hielos pasa a gas y arrastra polvo. Se forma una nube alrededor del núcleo y pueden aparecer colas.",
+      "detalle": "El viento solar guía la cola de gas ionizado aproximadamente en dirección opuesta al Sol. La cola de polvo suele curvarse porque los granos también continúan su recorrido orbital."
+    },
+    {
+      "id": "eclipses",
+      "tema": "Ciencia planetaria y Sistema Solar",
+      "titulo": "Eclipses",
+      "alias": [
+        "eclipse solar",
+        "eclipse lunar",
+        "sombra"
+      ],
+      "preguntas": [
+        "¿Por qué no hay eclipse cada mes?"
+      ],
+      "respuesta": "Para que haya eclipse, Sol, Tierra y Luna deben alinearse con bastante precisión. La órbita lunar está inclinada respecto a la órbita terrestre.",
+      "detalle": "En un eclipse lunar la Luna pasa por la sombra de la Tierra. En uno solar, la Luna pasa por delante del Sol para algunos observadores terrestres. La inclinación suele hacer que la sombra pase por encima o por debajo."
+    },
+    {
+      "id": "exoplanetas",
+      "tema": "Ciencia planetaria y Sistema Solar",
+      "titulo": "Exoplanetas",
+      "alias": [
+        "planetas extrasolares",
+        "otros sistemas solares"
+      ],
+      "preguntas": [
+        "¿Hay planetas que giren alrededor de otras estrellas?"
+      ],
+      "respuesta": "Sí. Se han detectado mundos que orbitan otras estrellas, con tamaños, temperaturas y órbitas muy variados.",
+      "detalle": "Hay gigantes que completan una órbita en pocos días y planetas con tamaños intermedios entre la Tierra y Neptuno. El radio por sí solo no basta para saber si un mundo tiene una superficie como la nuestra."
+    },
+    {
+      "id": "familias_de_planetas",
+      "tema": "Ciencia planetaria y Sistema Solar",
+      "titulo": "Familias de planetas",
+      "alias": [
+        "rocosos",
+        "gaseosos",
+        "gigantes de hielo",
+        "orden de los planetas"
+      ],
+      "preguntas": [
+        "¿Cuáles son los ocho planetas y en qué se diferencian?"
+      ],
+      "respuesta": "Desde el Sol encontramos Mercurio, Venus, Tierra y Marte, con superficies rocosas. Después vienen Júpiter y Saturno, gigantes gaseosos, y Urano y Neptuno, gigantes de hielo.",
+      "detalle": "Júpiter y Saturno contienen sobre todo hidrógeno y helio. Los modelos de Urano y Neptuno indican una mayor proporción de sustancias como agua, amoníaco y metano. A gran profundidad, esas sustancias experimentan presiones enormes."
+    },
+    {
+      "id": "formacion_del_sistema_solar",
+      "tema": "Ciencia planetaria y Sistema Solar",
+      "titulo": "Formación del Sistema Solar",
+      "alias": [
+        "nebulosa solar",
+        "disco protoplanetario",
+        "acreción"
+      ],
+      "preguntas": [
+        "¿Cómo nacieron los planetas?"
+      ],
+      "respuesta": "Hace unos 4 600 millones de años, parte de una nube de gas y polvo se contrajo. El Sol creció en el centro y a su alrededor quedó un disco donde se formaron planetas.",
+      "detalle": "Los granos se agruparon y se formaron cuerpos mayores. La gravedad favoreció choques, uniones y expulsiones. Los meteoritos conservan minerales cuya edad permite fechar las primeras etapas."
+    },
+    {
+      "id": "jupiter",
+      "tema": "Ciencia planetaria y Sistema Solar",
+      "titulo": "Júpiter",
+      "alias": [
+        "gran mancha roja",
+        "gigante gaseoso",
+        "Ciencia planetaria y Sistema Solar"
+      ],
+      "preguntas": [
+        "¿Podríamos aterrizar sobre las rayas de Júpiter?",
+        "¿Cuál es el planeta más grande?"
+      ],
+      "respuesta": "Júpiter es el mayor del sistema solar. Es un gigante gaseoso. Su Gran Mancha Roja es una tormenta gigantesca.",
+      "detalle": "Júpiter es el planeta más masivo del Sistema Solar. Su Gran Mancha Roja es una tormenta. Midiendo cómo cambia la velocidad de una nave cerca de él se obtienen pistas sobre su interior.",
+      "pagina_pdf": 53,
+      "pagina_libro": 52
+    },
+    {
+      "id": "la_luna_y_sus_fases",
+      "tema": "Ciencia planetaria y Sistema Solar",
+      "titulo": "La Luna y sus fases",
+      "alias": [
+        "luna llena",
+        "cuarto creciente",
+        "luna nueva",
+        "fases lunares"
+      ],
+      "preguntas": [
+        "¿Por qué la Luna cambia de forma?"
+      ],
+      "respuesta": "El Sol ilumina aproximadamente la mitad de la Luna. Al girar alrededor de la Tierra, vemos distintas porciones de esa mitad iluminada.",
+      "detalle": "En luna llena vemos casi toda la cara iluminada y en luna nueva la cara iluminada apunta en buena medida lejos de nosotros. La sombra terrestre interviene en los eclipses lunares, no en el ciclo normal de fases."
+    },
+    {
+      "id": "lunas_de_otros_planetas",
+      "tema": "Ciencia planetaria y Sistema Solar",
+      "titulo": "Lunas de otros planetas",
+      "alias": [
+        "satélites naturales",
+        "Ío",
+        "Ganímedes",
+        "Titán"
+      ],
+      "preguntas": [
+        "¿Todas las lunas se parecen a la nuestra?"
+      ],
+      "respuesta": "Hay lunas rocosas, heladas y volcánicas. Ío tiene intensa actividad volcánica, Ganímedes posee un campo magnético propio y Titán tiene una atmósfera densa.",
+      "detalle": "En Titán se han observado lagos de hidrocarburos líquidos, como el metano y el etano. Comparar lunas muestra que procesos semejantes, como lluvia y evaporación, pueden ocurrir con líquidos distintos del agua."
+    },
+    {
+      "id": "marte",
+      "tema": "Ciencia planetaria y Sistema Solar",
+      "titulo": "Marte",
+      "alias": [
+        "planeta rojo",
+        "ríos antiguos",
+        "rover",
+        "Ciencia planetaria y Sistema Solar",
+        "fobos",
+        "deimos"
+      ],
+      "preguntas": [
+        "¿Cómo sabemos que por Marte corrió agua?",
+        "¿Por qué Marte es rojo?"
+      ],
+      "respuesta": "Su polvo contiene minerales de hierro oxidados que le dan un tono rojizo, parecido al de un clavo oxidado. Marte tiene dos lunas, Fobos y Deimos.",
+      "detalle": "Un delta se forma cuando un río deposita sedimentos al entrar en agua más tranquila. Encontrar un delta antiguo ayuda a reconstruir el ambiente que existió allí, aunque por sí solo no demuestra que hubiese seres vivos.",
+      "pagina_pdf": 58,
+      "pagina_libro": 57
+    },
+    {
+      "id": "mercurio",
+      "tema": "Ciencia planetaria y Sistema Solar",
+      "titulo": "Mercurio",
+      "alias": [
+        "planeta más cercano",
+        "cráteres",
+        "Ciencia planetaria y Sistema Solar",
+        "planeta más pequeño"
+      ],
+      "preguntas": [
+        "¿Es Mercurio el planeta más caliente por estar más cerca del Sol?",
+        "¿Cuál es el planeta más cercano al Sol?"
+      ],
+      "respuesta": "Mercurio es el más cercano y el más pequeño de los ocho planetas. Completa una vuelta al Sol en unos 88 días terrestres.",
+      "detalle": "Su superficie tiene numerosos cráteres. Aunque el suelo iluminado alcanza temperaturas muy altas, algunos cráteres cercanos a los polos permanecen en sombra y conservan hielo de agua.",
+      "pagina_pdf": 60,
+      "pagina_libro": 59
+    },
+    {
+      "id": "meteoroides_meteoros_y_meteoritos",
+      "tema": "Ciencia planetaria y Sistema Solar",
+      "titulo": "Meteoroides, meteoros y meteoritos",
+      "alias": [
+        "estrella fugaz",
+        "lluvia de estrellas",
+        "meteorito"
+      ],
+      "preguntas": [
+        "¿Una estrella fugaz es una estrella que se cae?"
+      ],
+      "respuesta": "El destello se llama meteoro. Se produce cuando un fragmento entra a gran velocidad en la atmósfera y se calientan tanto el material como el gas a su alrededor.",
+      "detalle": "En el espacio el fragmento pequeño recibe el nombre de meteoroide. Si queda una parte que alcanza el suelo, se llama meteorito. Muchas lluvias de meteoros se repiten cuando la Tierra cruza una corriente de restos."
+    },
+    {
+      "id": "neptuno",
+      "tema": "Ciencia planetaria y Sistema Solar",
+      "titulo": "Neptuno",
+      "alias": [
+        "vientos",
+        "octavo planeta",
+        "Ciencia planetaria y Sistema Solar",
+        "planeta más distante"
+      ],
+      "preguntas": [
+        "¿Cómo puede haber tormentas tan lejos del Sol?",
+        "¿Cuál es el planeta más lejano del Sol?"
+      ],
+      "respuesta": "Neptuno es el más lejano de los ocho planetas. Es un gigante helado con vientos muy rápidos y tarda unos 165 años terrestres en rodear el Sol.",
+      "detalle": "Las imágenes tomadas en momentos distintos permiten seguir rasgos de las nubes y medir su desplazamiento. Los detalles de cómo se alimentan esos vientos siguen en estudio.",
+      "pagina_pdf": 63,
+      "pagina_libro": 62
+    },
+    {
+      "id": "nube_de_oort",
+      "tema": "Ciencia planetaria y Sistema Solar",
+      "titulo": "Nube de Oort",
+      "alias": [
+        "cometas de periodo largo",
+        "borde del Sistema Solar",
+        "Ciencia planetaria y Sistema Solar",
+        "reserva de cometas"
+      ],
+      "preguntas": [
+        "¿De dónde llegan algunos cometas que tardan miles de años en volver?",
+        "¿De dónde vienen los cometas de período largo?"
+      ],
+      "respuesta": "Se cree que muchos vienen de la nube de Oort, una enorme región de cuerpos helados que rodearía el sistema solar a gran distancia.",
+      "detalle": "La distribución de las trayectorias de los cometas de periodo largo apoya esta idea. Todavía no se ha fotografiado directamente la nube como conjunto.",
+      "pagina_pdf": 65,
+      "pagina_libro": 64
+    },
+    {
+      "id": "saturno",
+      "tema": "Ciencia planetaria y Sistema Solar",
+      "titulo": "Saturno",
+      "alias": [
+        "anillos",
+        "planeta con anillos",
+        "Ciencia planetaria y Sistema Solar"
+      ],
+      "preguntas": [
+        "¿Los anillos de Saturno son discos sólidos?",
+        "¿De qué están hechos los anillos de Saturno?"
+      ],
+      "respuesta": "De muchísimos trozos de hielo con algo de roca y polvo. Cada fragmento gira alrededor de Saturno. Desde lejos parecen bandas continuas.",
+      "detalle": "Las lunas influyen por gravedad sobre las partículas y producen huecos, bordes y ondas. Júpiter, Urano y Neptuno también tienen anillos, aunque son menos llamativos.",
+      "pagina_pdf": 77,
+      "pagina_libro": 76
+    },
+    {
+      "id": "tierra_como_planeta",
+      "tema": "Ciencia planetaria y Sistema Solar",
+      "titulo": "Tierra como planeta",
+      "alias": [
+        "océanos",
+        "atmósfera",
+        "planeta azul"
+      ],
+      "preguntas": [
+        "¿Qué hace especial a la Tierra entre los mundos conocidos?"
+      ],
+      "respuesta": "Tiene océanos líquidos en la superficie y es el único mundo donde se ha confirmado vida. Su atmósfera y su distancia al Sol ayudan a mantener condiciones adecuadas.",
+      "detalle": "Estudiarla da pistas para interpretar otros planetas. Desde lejos se podrían medir rasgos como el vapor de agua atmosférico, pero una sola señal no contaría toda su historia."
+    },
+    {
+      "id": "urano",
+      "tema": "Ciencia planetaria y Sistema Solar",
+      "titulo": "Urano",
+      "alias": [
+        "gigante helado",
+        "planeta inclinado",
+        "Ciencia planetaria y Sistema Solar"
+      ],
+      "preguntas": [
+        "¿Qué planeta gira casi de costado?",
+        "¿Qué planeta gira acostado?"
+      ],
+      "respuesta": "Urano gira con su eje muy inclinado, casi de lado respecto a su órbita. Por eso sus polos pasan largas temporadas de luz y oscuridad.",
+      "detalle": "El metano de su atmósfera absorbe parte de la luz roja y contribuye a su color. Aún se investiga cómo adquirió una inclinación tan extrema.",
+      "pagina_pdf": 85,
+      "pagina_libro": 84
+    },
+    {
+      "id": "venus",
+      "tema": "Ciencia planetaria y Sistema Solar",
+      "titulo": "Venus",
+      "alias": [
+        "lucero",
+        "efecto invernadero",
+        "planeta más caliente",
+        "Ciencia planetaria y Sistema Solar",
+        "lucero del alba"
+      ],
+      "preguntas": [
+        "¿Por qué hace tanto calor en Venus?",
+        "¿Cuál es el planeta más caliente?"
+      ],
+      "respuesta": "Venus. Su atmósfera espesa y rica en dióxido de carbono retiene mucho calor. Por eso su superficie es incluso más caliente que la de Mercurio.",
+      "detalle": "Venus tiene un tamaño parecido al de la Tierra, pero sus condiciones son muy distintas. Las naves han usado radar para cartografiar el relieve a través de sus nubes.",
+      "pagina_pdf": 86,
+      "pagina_libro": 85
+    },
+    {
+      "id": "big_bang_y_universo_temprano",
+      "tema": "Cosmología",
+      "titulo": "Big Bang y universo temprano",
+      "alias": [
+        "origen del universo",
+        "gran explosión",
+        "edad del universo"
+      ],
+      "preguntas": [
+        "¿Dónde ocurrió el Big Bang?"
+      ],
+      "respuesta": "El modelo describe una etapa en la que el universo observable era mucho más caliente y denso y el espacio se expandía. Todas las regiones que hoy observamos participaron en esa historia.",
+      "detalle": "Las mediciones cosmológicas sitúan esa historia en unos 13 800 millones de años. La expansión, la radiación de fondo y la abundancia de elementos ligeros aportan pruebas diferentes. El modelo por sí solo no establece qué inició todo."
+    },
+    {
+      "id": "energia_oscura",
+      "tema": "Cosmología",
+      "titulo": "Energía oscura",
+      "alias": [
+        "expansión acelerada",
+        "constante cosmológica",
+        "Cosmología",
+        "aceleración cósmica"
+      ],
+      "preguntas": [
+        "¿Qué diferencia hay entre materia oscura y energía oscura?",
+        "¿Por qué se acelera la expansión del universo?"
+      ],
+      "respuesta": "Los científicos llaman energía oscura a lo que podría explicar esa aceleración. Todavía investigan qué es.",
+      "detalle": "Las distancias medidas con ciertas supernovas fueron una pista decisiva. Una posibilidad es una constante cosmológica. Se sigue investigando si esa descripción es suficiente y qué significado físico tiene.",
+      "pagina_pdf": 35,
+      "pagina_libro": 34
+    },
+    {
+      "id": "expansion_cosmica",
+      "tema": "Cosmología",
+      "titulo": "Expansión cósmica",
+      "alias": [
+        "expansión del universo",
+        "ley de Hubble",
+        "Lemaître"
+      ],
+      "preguntas": [
+        "¿Por qué las galaxias lejanas parecen alejarse de nosotros?"
+      ],
+      "respuesta": "A gran escala aumentan las distancias entre galaxias que siguen la expansión. Desde otra galaxia también se observaría un patrón parecido, sin necesidad de un centro privilegiado.",
+      "detalle": "Para distancias relativamente pequeñas en cosmología, la velocidad de alejamiento promedio crece aproximadamente con la distancia. Los movimientos locales también importan. La gravedad mantiene unidos sistemas como la Vía Láctea."
+    },
+    {
+      "id": "fondo_cosmico_de_microondas",
+      "tema": "Cosmología",
+      "titulo": "Fondo cósmico de microondas",
+      "alias": [
+        "radiación de fondo",
+        "CMB",
+        "eco del Big Bang"
+      ],
+      "preguntas": [
+        "¿Cuál es la luz más antigua que podemos observar directamente del universo temprano?"
+      ],
+      "respuesta": "La radiación de fondo nos llega desde la época en que el universo se volvió transparente. La expansión estiró sus longitudes de onda y hoy se detecta principalmente en microondas.",
+      "detalle": "Su temperatura media actual es de unos 2,7 kelvin. Diferencias diminutas de temperatura según la dirección ayudan a reconstruir cómo estaba distribuida la materia antes de que hubiera estrellas."
+    },
+    {
+      "id": "materia_oscura",
+      "tema": "Cosmología",
+      "titulo": "Materia oscura",
+      "alias": [
+        "masa invisible",
+        "curvas de rotación",
+        "halo oscuro",
+        "Cosmología"
+      ],
+      "preguntas": [
+        "¿Cómo saben que hay materia oscura si no la ven brillar?",
+        "¿Cómo sabemos que existe materia oscura?"
+      ],
+      "respuesta": "Detectamos su atracción gravitatoria por el movimiento de galaxias y por cómo se desvía la luz. Todavía investigamos de qué está hecha.",
+      "detalle": "En los modelos forma grandes halos alrededor de galaxias. Se ha cartografiado su distribución a partir de sus efectos, pero todavía no se ha identificado de qué partícula o partículas estaría hecha.",
+      "pagina_pdf": 58,
+      "pagina_libro": 57
+    },
+    {
+      "id": "primeros_nucleos_y_primeros_atomos",
+      "tema": "Cosmología",
+      "titulo": "Primeros núcleos y primeros átomos",
+      "alias": [
+        "nucleosíntesis primordial",
+        "recombinación"
+      ],
+      "preguntas": [
+        "¿Había átomos cuando el universo era muy joven?"
+      ],
+      "respuesta": "Durante los primeros minutos se formaron núcleos ligeros, especialmente de hidrógeno y helio. El universo siguió demasiado caliente para conservar muchos átomos completos.",
+      "detalle": "Unos 380 000 años después, electrones y núcleos pudieron formar átomos neutros de manera duradera. La luz dejó de dispersarse tan a menudo y comenzó a viajar con mucha mayor libertad."
+    },
+    {
+      "id": "red_cosmica",
+      "tema": "Cosmología",
+      "titulo": "Red cósmica",
+      "alias": [
+        "filamentos",
+        "vacíos",
+        "estructura a gran escala"
+      ],
+      "preguntas": [
+        "¿Cómo están repartidas las galaxias en el universo?"
+      ],
+      "respuesta": "Al trazar mapas enormes aparecen filamentos y paredes de galaxias, separados por regiones menos pobladas. Los cúmulos más densos suelen situarse donde confluyen filamentos.",
+      "detalle": "La gravedad fue amplificando pequeñas diferencias de densidad del universo temprano. Simulaciones y mapas de galaxias permiten comparar la estructura prevista con la observada."
+    },
+    {
+      "id": "universo_observable",
+      "tema": "Cosmología",
+      "titulo": "Universo observable",
+      "alias": [
+        "horizonte cosmológico",
+        "borde del universo"
+      ],
+      "preguntas": [
+        "¿Tiene el universo un borde que podamos ver?"
+      ],
+      "respuesta": "Hay un límite a la región desde la que pudo llegarnos una señal durante la historia cósmica. Ese límite define lo observable desde nuestra posición.",
+      "detalle": "Mientras la luz viajaba, el universo se expandió. Por eso la distancia actual a regiones muy lejanas puede superar la edad del universo multiplicada por la velocidad de la luz. Se desconoce el tamaño total del universo."
+    },
+    {
+      "id": "agujeros_negros_y_horizonte",
+      "tema": "Estrellas y agujeros negros",
+      "titulo": "Agujeros negros y horizonte",
+      "alias": [
+        "agujero negro",
+        "horizonte de sucesos",
+        "por qué no sale la luz"
+      ],
+      "preguntas": [
+        "¿Qué es un agujero negro y cómo sabemos que existe?"
+      ],
+      "respuesta": "Es una región del espacio de la que ninguna señal luminosa puede salir hacia el exterior una vez cruzado su horizonte. Podemos estudiar su efecto sobre el gas, la luz y las estrellas cercanas.",
+      "detalle": "Algunos se forman durante el colapso de estrellas masivas. Una órbita a gran distancia depende sobre todo de la masa central. Para caer dentro, un objeto debe seguir una trayectoria que cruce el horizonte."
+    },
+    {
+      "id": "colores_y_temperaturas_estelares",
+      "tema": "Estrellas y agujeros negros",
+      "titulo": "Colores y temperaturas estelares",
+      "alias": [
+        "estrellas azules",
+        "estrellas rojas",
+        "color"
+      ],
+      "preguntas": [
+        "¿Qué estrella tiene la superficie más caliente, una azul o una roja?"
+      ],
+      "respuesta": "Si comparamos la luz propia de sus superficies, la azul suele estar más caliente. Los objetos más calientes emiten una mayor fracción de su luz en longitudes de onda cortas.",
+      "detalle": "El polvo entre la estrella y nosotros puede enrojecer su aspecto. Por eso los astrónomos contrastan los colores con las líneas del espectro antes de deducir la temperatura."
+    },
+    {
+      "id": "diagrama_de_hertzsprung_y_russell",
+      "tema": "Estrellas y agujeros negros",
+      "titulo": "Diagrama de Hertzsprung y Russell",
+      "alias": [
+        "diagrama HR",
+        "luminosidad",
+        "secuencia principal"
+      ],
+      "preguntas": [
+        "¿Cómo se ordenan las estrellas para estudiar su vida?"
+      ],
+      "respuesta": "Se coloca cada estrella según su luminosidad y su temperatura superficial. La mayoría forma una franja llamada secuencia principal, donde fusiona hidrógeno en el núcleo.",
+      "detalle": "Una gigante roja puede ser fría en su superficie y muy luminosa porque es enorme. Una enana blanca puede estar caliente y emitir menos luz total porque tiene muy poca superficie."
+    },
+    {
+      "id": "discos_de_acrecion_y_chorros",
+      "tema": "Estrellas y agujeros negros",
+      "titulo": "Discos de acreción y chorros",
+      "alias": [
+        "disco caliente",
+        "jets",
+        "imagen de un agujero negro"
+      ],
+      "preguntas": [
+        "¿Qué brilla en la foto de un agujero negro?"
+      ],
+      "respuesta": "Brilla el material caliente de los alrededores. Su radiación y la curvatura de la luz hacen visible una región central oscura rodeada de emisión.",
+      "detalle": "Al caer, el gas puede formar un disco. Los campos magnéticos cerca del agujero negro pueden ayudar a lanzar chorros. El material de los chorros procede de las cercanías exteriores al horizonte."
+    },
+    {
+      "id": "enanas_blancas",
+      "tema": "Estrellas y agujeros negros",
+      "titulo": "Enanas blancas",
+      "alias": [
+        "resto estelar",
+        "enana blanca",
+        "estrella del tamaño de la Tierra"
+      ],
+      "preguntas": [
+        "¿Cómo puede quedar una estrella tan pequeña como la Tierra?"
+      ],
+      "respuesta": "Algunas estrellas dejan un núcleo muy compacto al perder sus capas externas. Una enana blanca concentra una masa comparable a una fracción importante de la solar en un tamaño parecido al terrestre.",
+      "detalle": "Normalmente ya no sostiene fusión en el núcleo y va perdiendo calor. Una propiedad cuántica de sus electrones produce presión incluso cuando se enfría y ayuda a sostenerla."
+    },
+    {
+      "id": "equilibrio_de_una_estrella",
+      "tema": "Estrellas y agujeros negros",
+      "titulo": "Equilibrio de una estrella",
+      "alias": [
+        "presión",
+        "gravedad",
+        "equilibrio hidrostático"
+      ],
+      "preguntas": [
+        "¿Por qué una estrella no se aplasta bajo su propio peso?"
+      ],
+      "respuesta": "La gravedad tira hacia dentro y la presión aumenta hacia el centro. Esa diferencia de presión sostiene las capas superiores.",
+      "detalle": "Una estrella puede mantenerse así durante muchísimo tiempo. Al cambiar el combustible y la temperatura centrales, sus capas vuelven a ajustarse y la estrella puede crecer o contraerse."
+    },
+    {
+      "id": "estrellas_de_neutrones_y_pulsares",
+      "tema": "Estrellas y agujeros negros",
+      "titulo": "Estrellas de neutrones y púlsares",
+      "alias": [
+        "pulsar",
+        "estrella de neutrones",
+        "faro cósmico"
+      ],
+      "preguntas": [
+        "¿Por qué algunas estrellas parecen enviar pulsos regulares?"
+      ],
+      "respuesta": "Una estrella de neutrones puede emitir haces de radiación mientras rota. Si un haz cruza nuestra línea de visión cada vuelta, detectamos un púlsar.",
+      "detalle": "Puede quedar tras el colapso de una estrella masiva. Comprime más masa que el Sol en una esfera de apenas unas decenas de kilómetros de diámetro. Aún se investiga qué estado alcanza la materia en su centro."
+    },
+    {
+      "id": "fusion_nuclear_y_luz_del_sol",
+      "tema": "Estrellas y agujeros negros",
+      "titulo": "Fusión nuclear y luz del Sol",
+      "alias": [
+        "energía solar",
+        "fusión de hidrógeno",
+        "helio"
+      ],
+      "preguntas": [
+        "¿Por qué brilla el Sol si en el espacio no hay aire para quemar leña?"
+      ],
+      "respuesta": "En el núcleo solar, núcleos de hidrógeno se combinan mediante una cadena de reacciones para formar helio. Una pequeña parte de la masa se transforma en energía.",
+      "detalle": "La energía avanza hacia las capas externas mediante radiación y movimiento de plasma. La luz visible que recibimos sale principalmente de la fotosfera. Los neutrinos producidos en el núcleo pueden escapar mucho más directamente."
+    },
+    {
+      "id": "gigantes_rojas_y_futuro_del_sol",
+      "tema": "Estrellas y agujeros negros",
+      "titulo": "Gigantes rojas y futuro del Sol",
+      "alias": [
+        "qué pasará con el Sol",
+        "gigante roja",
+        "nebulosa planetaria"
+      ],
+      "preguntas": [
+        "¿El Sol terminará como un agujero negro?"
+      ],
+      "respuesta": "El Sol tiene muy poca masa para ese desenlace. Tras agotar el hidrógeno central, se expandirá como gigante roja. Más adelante perderá sus capas exteriores y quedará una enana blanca.",
+      "detalle": "El gas expulsado puede brillar al ser iluminado por el núcleo caliente y formar una nebulosa planetaria. Su nombre viene de su aspecto en telescopios antiguos, aunque no está hecha de planetas."
+    },
+    {
+      "id": "masa_y_vida_estelar",
+      "tema": "Estrellas y agujeros negros",
+      "titulo": "Masa y vida estelar",
+      "alias": [
+        "evolución estelar",
+        "vida de las estrellas",
+        "secuencia principal"
+      ],
+      "preguntas": [
+        "¿Todas las estrellas viven el mismo tiempo?"
+      ],
+      "respuesta": "La masa inicial influye mucho en su historia. Una estrella masiva dispone de más combustible, pero lo consume tan rápidamente que suele vivir menos.",
+      "detalle": "Una estrella pequeña puede gastar hidrógeno muy despacio. Una masiva puede llegar a fabricar elementos cada vez más pesados en su interior. La pérdida de masa y la interacción con una compañera también afectan al desenlace."
+    },
+    {
+      "id": "nacimiento_estelar",
+      "tema": "Estrellas y agujeros negros",
+      "titulo": "Nacimiento estelar",
+      "alias": [
+        "nebulosa",
+        "protoestrella",
+        "nube molecular"
+      ],
+      "preguntas": [
+        "¿Cómo nace una estrella dentro de una nebulosa?"
+      ],
+      "respuesta": "En una zona fría y densa de una nube, la gravedad puede juntar gas y polvo. La región central se comprime, se calienta y forma una protoestrella.",
+      "detalle": "Parte del material cae desde un disco y parte puede salir por chorros. Si el centro alcanza condiciones suficientes para sostener la fusión del hidrógeno, comienza una etapa larga como estrella."
+    },
+    {
+      "id": "origen_de_los_elementos",
+      "tema": "Estrellas y agujeros negros",
+      "titulo": "Origen de los elementos",
+      "alias": [
+        "polvo de estrellas",
+        "carbono",
+        "hierro",
+        "oro"
+      ],
+      "preguntas": [
+        "¿De dónde vienen los átomos de mi cuerpo?"
+      ],
+      "respuesta": "Mucho hidrógeno se remonta al universo temprano. Elementos como el carbono y el oxígeno se forjaron en estrellas y pasaron a gas del que nacieron otros sistemas.",
+      "detalle": "Los vientos estelares y las explosiones dispersan elementos. Para fabricar parte de los más pesados, como el oro, son importantes entornos ricos en neutrones, entre ellos las fusiones de estrellas de neutrones."
+    },
+    {
+      "id": "supernovas",
+      "tema": "Estrellas y agujeros negros",
+      "titulo": "Supernovas",
+      "alias": [
+        "explosión de una estrella",
+        "supernova Ia",
+        "colapso del núcleo"
+      ],
+      "preguntas": [
+        "¿Por qué explotan algunas estrellas?"
+      ],
+      "respuesta": "En ciertas estrellas masivas, el núcleo pierde su capacidad de sostenerse y colapsa. Ese proceso puede desencadenar la expulsión violenta de capas externas.",
+      "detalle": "Otro camino ocurre en sistemas donde una enana blanca de carbono y oxígeno sufre una explosión termonuclear. Estos dos mecanismos producen supernovas distintas y no dejan necesariamente el mismo tipo de resto."
+    },
+    {
+      "id": "choques_de_galaxias",
+      "tema": "Galaxias y medio interestelar",
+      "titulo": "Choques de galaxias",
+      "alias": [
+        "interacción galáctica",
+        "fusión galáctica"
+      ],
+      "preguntas": [
+        "¿Chocan sus estrellas cuando dos galaxias se encuentran?"
+      ],
+      "respuesta": "Los choques directos entre estrellas son raros porque están muy separadas. Sin embargo, la gravedad de una galaxia puede deformar la otra y alterar muchas órbitas.",
+      "detalle": "Las nubes de gas sí pueden comprimirse y producir nuevas estrellas. Las largas colas de material que aparecen en algunas galaxias conservan huellas de estas interacciones."
+    },
+    {
+      "id": "cumulos_de_estrellas",
+      "tema": "Galaxias y medio interestelar",
+      "titulo": "Cúmulos de estrellas",
+      "alias": [
+        "cúmulo abierto",
+        "cúmulo globular",
+        "Pléyades"
+      ],
+      "preguntas": [
+        "¿Qué diferencia hay entre un cúmulo estelar y una galaxia?"
+      ],
+      "respuesta": "Un cúmulo estelar es un grupo de estrellas. Puede formar parte de una galaxia, que es un sistema mucho mayor y puede albergar numerosos cúmulos.",
+      "detalle": "Las Pléyades son un cúmulo abierto. Los cúmulos globulares suelen ser más densos, redondeados y antiguos. Comparar estrellas nacidas juntas ayuda a estudiar cómo influye la masa en su evolución."
+    },
+    {
+      "id": "cumulos_de_galaxias_y_grupo_local",
+      "tema": "Galaxias y medio interestelar",
+      "titulo": "Cúmulos de galaxias y Grupo Local",
+      "alias": [
+        "cúmulos galácticos",
+        "Andrómeda",
+        "Grupo Local"
+      ],
+      "preguntas": [
+        "¿Las galaxias también forman grupos?"
+      ],
+      "respuesta": "Sí. La Vía Láctea y Andrómeda pertenecen al Grupo Local. Las agrupaciones más ricas se llaman cúmulos de galaxias y pueden contener centenares o miles de ellas.",
+      "detalle": "Entre las galaxias de un cúmulo hay gas tan caliente que emite rayos X. Las velocidades de las galaxias y la desviación de la luz de fondo permiten estimar la masa total del cúmulo."
+    },
+    {
+      "id": "gas_y_polvo_entre_estrellas",
+      "tema": "Galaxias y medio interestelar",
+      "titulo": "Gas y polvo entre estrellas",
+      "alias": [
+        "medio interestelar",
+        "extinción",
+        "nube oscura"
+      ],
+      "preguntas": [
+        "¿Qué hay en los espacios oscuros entre las estrellas?"
+      ],
+      "respuesta": "Hay gas muy disperso y granos diminutos de polvo. Algunas manchas oscuras son nubes que tapan la luz visible de estrellas más lejanas.",
+      "detalle": "El hidrógeno puede encontrarse como átomos, moléculas o gas ionizado. Ondas de radio e infrarrojas revelan regiones que resultan difíciles de explorar con luz visible."
+    },
+    {
+      "id": "la_via_lactea",
+      "tema": "Galaxias y medio interestelar",
+      "titulo": "La Vía Láctea",
+      "alias": [
+        "nuestra galaxia",
+        "camino de leche",
+        "brazo de Orión"
+      ],
+      "preguntas": [
+        "¿Dónde está nuestro Sistema Solar dentro de la galaxia?"
+      ],
+      "respuesta": "Vivimos en el disco de la Vía Láctea, en una estructura llamada brazo local o de Orión, lejos del centro. Desde dentro vemos parte del disco como una franja de luz en el cielo.",
+      "detalle": "La Vía Láctea es una galaxia espiral barrada. Tiene una barra estelar en el centro, un disco con brazos y un halo extenso. Para reconstruir su forma se combinan distancias, movimientos y observaciones en distintas longitudes de onda."
+    },
+    {
+      "id": "nebulosas_de_emision_y_reflexion",
+      "tema": "Galaxias y medio interestelar",
+      "titulo": "Nebulosas de emisión y reflexión",
+      "alias": [
+        "nebulosa brillante",
+        "nebulosa de Orión"
+      ],
+      "preguntas": [
+        "¿Por qué brillan algunas nubes de gas y polvo?"
+      ],
+      "respuesta": "En una nebulosa de emisión, la radiación de estrellas cercanas aporta energía al gas y este emite luz. En una de reflexión vemos luz estelar dispersada por polvo.",
+      "detalle": "El espectro ayuda a distinguirlas. Un gas excitado puede producir líneas intensas de elementos concretos. La luz reflejada conserva muchas características del espectro de la estrella que ilumina la nube."
+    },
+    {
+      "id": "nucleos_galacticos_activos_y_cuasares",
+      "tema": "Galaxias y medio interestelar",
+      "titulo": "Núcleos galácticos activos y cuásares",
+      "alias": [
+        "AGN",
+        "quasar",
+        "cuásar",
+        "agujero negro supermasivo"
+      ],
+      "preguntas": [
+        "¿Cómo puede el centro de una galaxia brillar más que sus estrellas?"
+      ],
+      "respuesta": "El gas que cae hacia un agujero negro supermasivo puede liberar mucha energía antes de cruzar el horizonte. Si el núcleo es extraordinariamente luminoso, podemos observar un cuásar.",
+      "detalle": "Algunos núcleos activos producen chorros detectables a distancias enormes. Otros agujeros negros centrales capturan poco material y su entorno brilla débilmente."
+    },
+    {
+      "id": "tipos_de_galaxias",
+      "tema": "Galaxias y medio interestelar",
+      "titulo": "Tipos de galaxias",
+      "alias": [
+        "espirales",
+        "elípticas",
+        "irregulares"
+      ],
+      "preguntas": [
+        "¿Tienen todas las galaxias brazos en espiral?"
+      ],
+      "respuesta": "Hay galaxias con discos y brazos, otras de aspecto elíptico y otras con formas irregulares. Cada una reúne estrellas y puede contener gas, polvo y materia oscura.",
+      "detalle": "En los brazos espirales destacan estrellas jóvenes y regiones de formación estelar. Muchas galaxias elípticas contienen mayoritariamente estrellas antiguas, aunque las historias individuales varían."
+    },
+    {
+      "id": "atomos_y_elementos",
+      "tema": "Materia, movimiento y leyes físicas",
+      "titulo": "Átomos y elementos",
+      "alias": [
+        "átomo",
+        "protones",
+        "electrones",
+        "elementos químicos"
+      ],
+      "preguntas": [
+        "¿De qué están hechas las cosas que vemos en el espacio?"
+      ],
+      "respuesta": "Las rocas, el gas y tu cuerpo contienen átomos. El número de protones de su núcleo distingue un elemento de otro.",
+      "detalle": "El hidrógeno tiene un protón por núcleo y el carbono tiene seis. Cuando los electrones de un átomo cambian de energía, pueden absorber o emitir luz de determinados colores. Esas marcas ayudan a reconocer elementos en una estrella lejana."
+    },
+    {
+      "id": "conservacion_del_momento_angular",
+      "tema": "Materia, movimiento y leyes físicas",
+      "titulo": "Conservación del momento angular",
+      "alias": [
+        "giro",
+        "patinadora",
+        "disco en rotación"
+      ],
+      "preguntas": [
+        "¿Por qué gira más rápido una nube al encogerse?"
+      ],
+      "respuesta": "Si casi nada ejerce un giro desde fuera, una nube que ya gira puede dar vueltas más rápido cuando su materia se acerca al centro.",
+      "detalle": "Puedes reconocer un efecto parecido cuando una patinadora acerca los brazos al cuerpo. En una nube real, el gas también intercambia momento angular con otras regiones, lo que permite que parte del material caiga hacia el centro."
+    },
+    {
+      "id": "gravedad_y_masa",
+      "tema": "Materia, movimiento y leyes físicas",
+      "titulo": "Gravedad y masa",
+      "alias": [
+        "atracción",
+        "peso",
+        "fuerza gravitatoria"
+      ],
+      "preguntas": [
+        "¿Por qué las cosas pesan menos en la Luna?"
+      ],
+      "respuesta": "La masa de un objeto se conserva cuando lo llevas a la Luna. Lo que cambia es su peso, porque la gravedad cerca de la superficie lunar es más débil.",
+      "detalle": "La gravedad atrae entre sí a los cuerpos con masa. A igual distancia del centro, una masa mayor produce mayor atracción. Para una misma masa esférica, al duplicar la distancia al centro, la atracción baja a una cuarta parte."
+    },
+    {
+      "id": "inercia_y_orbitas",
+      "tema": "Materia, movimiento y leyes físicas",
+      "titulo": "Inercia y órbitas",
+      "alias": [
+        "órbita",
+        "orbita",
+        "caída libre",
+        "leyes de Newton"
+      ],
+      "preguntas": [
+        "¿Por qué la Luna no se cae sobre la Tierra?"
+      ],
+      "respuesta": "La Luna sí cae continuamente hacia la Tierra, pero al mismo tiempo avanza de lado. La gravedad curva su trayectoria y así sigue rodeándonos.",
+      "detalle": "Imagina lanzar una pelota cada vez más rápido en horizontal desde gran altura, sin aire que la frene. Si alcanza la velocidad adecuada, la superficie terrestre se curva bajo ella mientras cae."
+    },
+    {
+      "id": "leyes_de_kepler",
+      "tema": "Materia, movimiento y leyes físicas",
+      "titulo": "Leyes de Kepler",
+      "alias": [
+        "elipse",
+        "perihelio",
+        "afelio",
+        "periodo orbital",
+        "Materia, movimiento y leyes físicas",
+        "órbitas",
+        "elipses"
+      ],
+      "preguntas": [
+        "¿Un planeta da la vuelta al Sol siempre a la misma velocidad?",
+        "¿Cómo se mueven los planetas alrededor del Sol?"
+      ],
+      "respuesta": "Kepler descubrió que siguen órbitas ovaladas llamadas elipses. Se mueven más rápido al acercarse al Sol y los de órbita más grande tardan más en completar una vuelta.",
+      "detalle": "La línea que une al planeta con el Sol barre áreas iguales en tiempos iguales. Además, los planetas con órbitas más grandes tardan más en completarlas. La gravedad de Newton permite explicar estas reglas.",
+      "pagina_pdf": 56,
+      "pagina_libro": 55
+    },
+    {
+      "id": "luz_y_viaje_en_el_tiempo",
+      "tema": "Materia, movimiento y leyes físicas",
+      "titulo": "Luz y viaje en el tiempo",
+      "alias": [
+        "velocidad de la luz",
+        "año luz",
+        "año-luz",
+        "distancia"
+      ],
+      "preguntas": [
+        "¿Por qué mirar las estrellas es mirar el pasado?"
+      ],
+      "respuesta": "La luz tarda en viajar. Vemos cada astro como era cuando salió la luz que acaba de llegar.",
+      "detalle": "La luz del Sol tarda unos ocho minutos y veinte segundos en llegar a la Tierra. Un año luz es la distancia que recorre la luz en un año. Si una estrella cercana está a diez años luz, hoy recibimos la luz que emitió hace unos diez años."
+    },
+    {
+      "id": "mareas",
+      "tema": "Materia, movimiento y leyes físicas",
+      "titulo": "Mareas",
+      "alias": [
+        "marea alta",
+        "marea baja",
+        "fuerza de marea"
+      ],
+      "preguntas": [
+        "¿Cómo puede la Luna mover el mar?"
+      ],
+      "respuesta": "Su gravedad actúa con intensidad ligeramente distinta en lugares diferentes de la Tierra. Esa diferencia contribuye a las mareas. El Sol también participa.",
+      "detalle": "La forma de la costa, la profundidad y el movimiento del agua modifican la altura y los horarios de las mareas. El mismo principio de atracción desigual puede estirar lunas y calentar sus interiores."
+    },
+    {
+      "id": "moleculas_y_granos_de_polvo",
+      "tema": "Materia, movimiento y leyes físicas",
+      "titulo": "Moléculas y granos de polvo",
+      "alias": [
+        "molécula",
+        "agua",
+        "polvo cósmico"
+      ],
+      "preguntas": [
+        "¿Puede haber agua en el espacio?"
+      ],
+      "respuesta": "Sí. Los átomos pueden unirse y formar moléculas, incluso en el espacio. Se ha detectado agua como vapor y como hielo en distintos entornos.",
+      "detalle": "En nubes frías y densas, el polvo ayuda a proteger ciertas moléculas de la radiación. Sobre sus granos pueden acumularse hielos. Los telescopios identifican varias de estas sustancias por cómo absorben o emiten radiación."
+    },
+    {
+      "id": "plasma",
+      "tema": "Materia, movimiento y leyes físicas",
+      "titulo": "Plasma",
+      "alias": [
+        "gas ionizado",
+        "iones",
+        "partículas cargadas"
+      ],
+      "preguntas": [
+        "¿De qué está hecho el Sol?"
+      ],
+      "respuesta": "El Sol está formado principalmente por hidrógeno y helio. En gran parte de su interior hace tanto calor que muchos electrones se separan de los núcleos. Ese estado se llama plasma.",
+      "detalle": "Como contiene cargas libres, el plasma responde a campos eléctricos y magnéticos. Los arcos brillantes que se ven en imágenes solares dibujan regiones de plasma guiado por el campo magnético."
+    },
+    {
+      "id": "relatividad_y_espacio_tiempo",
+      "tema": "Materia, movimiento y leyes físicas",
+      "titulo": "Relatividad y espacio-tiempo",
+      "alias": [
+        "Einstein",
+        "curvatura",
+        "dilatación del tiempo"
+      ],
+      "preguntas": [
+        "¿Puede la gravedad desviar la luz?"
+      ],
+      "respuesta": "Sí. En la relatividad general, la materia y la energía cambian la geometría del espacio y del tiempo. La luz sigue trayectorias condicionadas por esa geometría.",
+      "detalle": "Una galaxia masiva entre nosotros y una galaxia lejana puede desviar su luz y producir imágenes múltiples. También se ha medido que relojes situados a alturas distintas en la Tierra avanzan a ritmos ligeramente diferentes."
+    },
+    {
+      "id": "rotacion_traslacion_y_estaciones",
+      "tema": "Materia, movimiento y leyes físicas",
+      "titulo": "Rotación, traslación y estaciones",
+      "alias": [
+        "día",
+        "año",
+        "verano",
+        "invierno"
+      ],
+      "preguntas": [
+        "¿Por qué es verano en Perú cuando en otros países es invierno?"
+      ],
+      "respuesta": "La Tierra gira sobre su eje y a la vez recorre su órbita. Su eje inclinado hace que cada hemisferio reciba distinta iluminación a lo largo del año.",
+      "detalle": "Cuando el hemisferio sur se inclina hacia el Sol, recibe luz más directa y los días suelen ser más largos. Cerca del ecuador la duración del día cambia menos. La distancia al Sol por sí sola no explica las estaciones opuestas."
+    },
+    {
+      "id": "atmosferas_de_exoplanetas",
+      "tema": "Observación e instrumentación",
+      "titulo": "Atmósferas de exoplanetas",
+      "alias": [
+        "espectro de transmisión",
+        "aire de otro mundo"
+      ],
+      "preguntas": [
+        "¿Cómo estudian el aire de un planeta tan lejano?"
+      ],
+      "respuesta": "Durante ciertos tránsitos, una pequeña parte de la luz estelar atraviesa el borde de la atmósfera planetaria. Algunos gases absorben unas longitudes de onda más que otras.",
+      "detalle": "Comparar la luz antes y durante el paso permite buscar esas diferencias. Las nubes, la actividad estelar y el ruido del instrumento complican la interpretación."
+    },
+    {
+      "id": "cefeidas_y_escala_de_distancias",
+      "tema": "Observación e instrumentación",
+      "titulo": "Cefeidas y escala de distancias",
+      "alias": [
+        "candela estándar",
+        "cefeida",
+        "distancias galácticas"
+      ],
+      "preguntas": [
+        "¿Cómo medimos distancias más allá del alcance del paralaje?"
+      ],
+      "respuesta": "En las estrellas variables llamadas cefeidas, el tiempo que tarda en repetirse la pulsación se relaciona con su luminosidad. Eso permite estimar su distancia al comparar luminosidad y brillo recibido.",
+      "detalle": "La relación se calibra con cefeidas cercanas de distancia conocida. Para llegar más lejos se enlazan varios métodos, entre ellos supernovas de tipo Ia, teniendo en cuenta polvo e incertidumbres."
+    },
+    {
+      "id": "como_se_comprueba_una_senal",
+      "tema": "Observación e instrumentación",
+      "titulo": "Cómo se comprueba una señal",
+      "alias": [
+        "incertidumbre",
+        "ruido",
+        "medición",
+        "confirmación"
+      ],
+      "preguntas": [
+        "¿Cómo distinguen un descubrimiento de un error del telescopio?"
+      ],
+      "respuesta": "Se calibra el instrumento, se estima el ruido y se compara la señal con otras explicaciones posibles. Repetir la observación de forma independiente aumenta la confianza.",
+      "detalle": "Una caída diminuta de brillo podría ser un tránsito o un efecto instrumental. Si reaparece en la fecha prevista y otro método detecta el movimiento esperado de la estrella, ambas pruebas se refuerzan."
+    },
+    {
+      "id": "espectro_electromagnetico",
+      "tema": "Observación e instrumentación",
+      "titulo": "Espectro electromagnético",
+      "alias": [
+        "radio",
+        "infrarrojo",
+        "ultravioleta",
+        "rayos X",
+        "rayos gamma"
+      ],
+      "preguntas": [
+        "¿Cómo vemos cosas del espacio que nuestros ojos no pueden ver?"
+      ],
+      "respuesta": "La luz visible es una franja pequeña de la radiación electromagnética. Distintos detectores registran ondas de radio, infrarrojo, ultravioleta, rayos X y otras bandas.",
+      "detalle": "El polvo frío suele estudiarse por su emisión en infrarrojo lejano y longitudes de onda mayores. El gas extremadamente caliente puede emitir rayos X. Combinar bandas permite reconocer componentes distintos en el mismo lugar."
+    },
+    {
+      "id": "espectroscopia",
+      "tema": "Observación e instrumentación",
+      "titulo": "Espectroscopía",
+      "alias": [
+        "espectro",
+        "espectroscopia",
+        "líneas de absorción",
+        "composición estelar"
+      ],
+      "preguntas": [
+        "¿Cómo saben de qué está hecha una estrella sin tocarla?"
+      ],
+      "respuesta": "Un espectrógrafo separa su luz por longitudes de onda. Los átomos y los iones dejan patrones de líneas que se comparan con mediciones de laboratorio.",
+      "detalle": "Por ejemplo, varias líneas que coinciden con el patrón del hidrógeno indican su presencia. La intensidad de una línea también depende de la temperatura y de otras condiciones, por lo que se usan modelos para calcular abundancias."
+    },
+    {
+      "id": "fotometria_y_curvas_de_luz",
+      "tema": "Observación e instrumentación",
+      "titulo": "Fotometría y curvas de luz",
+      "alias": [
+        "fotometria",
+        "brillo",
+        "curva de luz"
+      ],
+      "preguntas": [
+        "¿Cómo se mide si una estrella cambia de brillo?"
+      ],
+      "respuesta": "La fotometría mide cuánta luz llega de una fuente, a menudo a través de un filtro. Repetir la medición permite dibujar una curva de luz a lo largo del tiempo.",
+      "detalle": "Una bajada periódica podría ser un planeta que pasa por delante, una estrella compañera o actividad de la propia estrella. Se compara con estrellas de referencia y se buscan otras pistas antes de decidir."
+    },
+    {
+      "id": "lentes_gravitacionales",
+      "tema": "Observación e instrumentación",
+      "titulo": "Lentes gravitacionales",
+      "alias": [
+        "lente gravitatoria",
+        "arco de luz",
+        "anillo de Einstein"
+      ],
+      "preguntas": [
+        "¿Por qué una misma galaxia puede aparecer varias veces en una imagen?"
+      ],
+      "respuesta": "Una masa situada delante desvía luz que llega desde una galaxia más lejana. Según la alineación, aparecen arcos, imágenes múltiples o un anillo.",
+      "detalle": "Las formas y posiciones de las imágenes ayudan a calcular la distribución de masa entre nosotros y la fuente. Esa medición incluye materia que no emite luz detectable."
+    },
+    {
+      "id": "observatorios_espaciales",
+      "tema": "Observación e instrumentación",
+      "titulo": "Observatorios espaciales",
+      "alias": [
+        "Hubble",
+        "James Webb",
+        "observatorio espacial"
+      ],
+      "preguntas": [
+        "¿Por qué enviar un telescopio al espacio?"
+      ],
+      "respuesta": "Desde fuera de la atmósfera se evitan turbulencias y se detectan bandas que el aire bloquea. La elección del lugar depende de la señal que se quiere medir.",
+      "detalle": "Hubble observa, entre otras bandas, luz visible y ultravioleta. Webb está diseñado sobre todo para el infrarrojo, útil para estudiar objetos fríos y luz de galaxias lejanas estirada por la expansión."
+    },
+    {
+      "id": "ondas_gravitacionales",
+      "tema": "Observación e instrumentación",
+      "titulo": "Ondas gravitacionales",
+      "alias": [
+        "LIGO",
+        "ondas en el espacio tiempo",
+        "fusión de agujeros negros"
+      ],
+      "preguntas": [
+        "¿Podemos detectar un choque de agujeros negros aunque no veamos luz?"
+      ],
+      "respuesta": "Cuando dos objetos compactos giran muy cerca y se fusionan, pueden producir ondas gravitacionales. Al pasar, cambian de manera diminuta las distancias entre objetos en caída libre.",
+      "detalle": "Detectores con láser comparan la longitud de dos brazos. La evolución de la señal ayuda a deducir las masas del sistema. En algunas fusiones de estrellas de neutrones también se observa luz."
+    },
+    {
+      "id": "paralaje_y_distancias",
+      "tema": "Observación e instrumentación",
+      "titulo": "Paralaje y distancias",
+      "alias": [
+        "paralaje",
+        "distancia a las estrellas",
+        "Gaia"
+      ],
+      "preguntas": [
+        "¿Cómo miden la distancia a una estrella cercana?"
+      ],
+      "respuesta": "Se observa la estrella desde posiciones diferentes de la órbita terrestre y se mide cuánto parece desplazarse respecto al fondo. Cuanto menor es el desplazamiento, más lejana está.",
+      "detalle": "Puedes ver el mismo efecto alternando los ojos mientras miras un dedo delante de una pared distante. Para las estrellas los ángulos son diminutos y hacen falta instrumentos muy precisos."
+    },
+    {
+      "id": "radiotelescopios_e_interferometria",
+      "tema": "Observación e instrumentación",
+      "titulo": "Radiotelescopios e interferometría",
+      "alias": [
+        "antenas",
+        "ALMA",
+        "interferómetro"
+      ],
+      "preguntas": [
+        "¿Por qué se conectan antenas separadas por kilómetros?"
+      ],
+      "respuesta": "Al combinar sus señales con tiempos muy precisos se pueden distinguir detalles más pequeños que con una antena individual. La separación entre las antenas determina parte de esa capacidad.",
+      "detalle": "ALMA, en Chile, usa varias antenas para estudiar, entre otros objetos, gas y polvo de discos donde nacen planetas. Las separaciones cortas y largas dan información sobre distintos tamaños aparentes."
+    },
+    {
+      "id": "telescopios_y_apertura",
+      "tema": "Observación e instrumentación",
+      "titulo": "Telescopios y apertura",
+      "alias": [
+        "telescopio",
+        "espejo",
+        "lente",
+        "aumentos"
+      ],
+      "preguntas": [
+        "¿Por qué los telescopios grandes pueden ver objetos débiles?"
+      ],
+      "respuesta": "Un espejo o lente de mayor diámetro recoge más luz. Si duplicas el diámetro de una abertura circular, su área se multiplica por cuatro.",
+      "detalle": "La abertura también influye en la capacidad de separar detalles cercanos en el cielo. La atmósfera, la longitud de onda y la calidad del instrumento limitan el detalle que finalmente se alcanza."
+    },
+    {
+      "id": "transitos_de_exoplanetas",
+      "tema": "Observación e instrumentación",
+      "titulo": "Tránsitos de exoplanetas",
+      "alias": [
+        "tránsito",
+        "planeta delante de una estrella",
+        "método de tránsito"
+      ],
+      "preguntas": [
+        "¿Cómo descubren un planeta que no aparece en la foto?"
+      ],
+      "respuesta": "Si la órbita está bien orientada, el planeta pasa por delante de la estrella y bloquea una pequeña parte de su luz. El patrón repetido permite medir cuánto dura su año.",
+      "detalle": "La profundidad de la caída ayuda a calcular el radio del planeta si se conoce el de la estrella. Un planeta del doble de radio tapa aproximadamente cuatro veces más área en condiciones equivalentes."
+    },
+    {
+      "id": "velocidad_radial_y_efecto_doppler",
+      "tema": "Observación e instrumentación",
+      "titulo": "Velocidad radial y efecto Doppler",
+      "alias": [
+        "bamboleo estelar",
+        "espectro desplazado",
+        "velocidad radial"
+      ],
+      "preguntas": [
+        "¿Un planeta también puede mover a su estrella?"
+      ],
+      "respuesta": "Ambos giran alrededor de un centro de masa común. Cuando la estrella se acerca o se aleja un poco, sus líneas espectrales cambian de longitud de onda por el efecto Doppler.",
+      "detalle": "Midiendo ese cambio periódico se obtiene información sobre la órbita y un límite inferior para la masa del planeta. Si además hay tránsitos, la inclinación está mejor determinada y se puede estimar su densidad media."
+    }
+  ]
+}
