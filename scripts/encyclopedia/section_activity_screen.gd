@@ -14,6 +14,15 @@ const ASTRONOMY_CONTENT_PATH := "res://data/astronomy/enciclopedia.json"
 const HISTORY_CONTENT_PATH := "res://data/history/enciclopedia.json"
 const BIOLOGY_CONTENT_PATH := "res://data/biology/enciclopedia.json"
 const BIOLOGY_QUESTIONS_BACKGROUND = preload("res://assets/ui/encyclopedia/biology_questions_screen.png")
+const ASTRONOMY_GAME_COVER := "res://assets/ui/encyclopedia/astronomy_game_cover.jpg"
+const ASTRONOMY_GAME_MENU := "res://assets/ui/encyclopedia/astronomy_game_menu.jpg"
+const GAME_BACKGROUNDS := {
+	"Anatomía": "res://assets/ui/encyclopedia/anatomy_games_screen.jpg",
+	"Astronomía": "res://assets/ui/encyclopedia/astronomy_games_screen.jpg",
+	"Historia Universal": "res://assets/ui/encyclopedia/history_games_screen.jpg",
+	"Zoología": "res://assets/ui/encyclopedia/zoology_games_screen.jpg",
+	"Biología": "res://assets/ui/encyclopedia/biology_games_screen.jpg",
+}
 const ANATOMY_TERMS := [
 	{"term": "corazón", "category": "Órgano", "definition": "El corazón impulsa la sangre por todo el cuerpo. Sus latidos ayudan a llevar oxígeno y nutrientes."},
 	{"term": "cerebro", "category": "Órgano", "definition": "El cerebro coordina pensamientos, memoria, sentidos y muchos movimientos del cuerpo."},
@@ -161,6 +170,12 @@ var meaning_buttons: Dictionary = {}
 var status_label: Label
 var continue_button: Button
 var choices: HFlowContainer
+var topic_choices: VBoxContainer
+var astronomy_menu_button: Button
+var astronomy_dialog_layer: Control
+var astronomy_active_quiz: Array = []
+var astronomy_quiz_mode := "clásico"
+var astronomy_voice_enabled := true
 var search_input: LineEdit
 var curiosity_title: Label
 var curiosity_text: Label
@@ -193,32 +208,234 @@ func _ready() -> void:
 		else:
 			_build_questions_screen()
 		return
-	add_child(Backdrop.new())
-	var margin := MarginContainer.new()
-	margin.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	for side in ["top", "bottom", "left", "right"]:
-		margin.add_theme_constant_override("margin_" + side, 24)
-	add_child(margin)
-	var layout := VBoxContainer.new()
-	layout.add_theme_constant_override("separation", 12)
-	margin.add_child(layout)
-	var header := HBoxContainer.new()
-	layout.add_child(header)
-	var back := UI.button("← Biblioteca", Color("#087d80"), 20)
-	back.pressed.connect(back_requested)
-	header.add_child(back)
-	var game_title := "Juego de " + activity_subject if activity_subject != "Anatomía" else "Juegos didácticos"
-	title_label = UI.text(game_title, 29, Color.WHITE)
-	title_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	header.add_child(title_label)
-	content = VBoxContainer.new()
-	content.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	content.add_theme_constant_override("separation", 14)
-	layout.add_child(content)
+	if activity_subject == "Astronomía":
+		_show_astronomy_game_lobby()
+		return
+	_build_games_screen()
 	if activity_subject != "Anatomía":
 		_show_topic_game()
 	else:
 		_show_game()
+
+func _build_games_screen() -> void:
+	var background := TextureRect.new()
+	var background_path: String = GAME_BACKGROUNDS.get(activity_subject, "")
+	if not background_path.is_empty() and ResourceLoader.exists(background_path):
+		background.texture = load(background_path)
+	background.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	background.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	background.stretch_mode = TextureRect.STRETCH_SCALE
+	background.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	add_child(background)
+
+	# The supplied artwork already contains a library button. This transparent
+	# hotspot makes that illustrated control work without covering the design.
+	var back_hotspot := Button.new()
+	back_hotspot.tooltip_text = "Volver a la biblioteca"
+	back_hotspot.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
+	back_hotspot.focus_mode = Control.FOCUS_ALL
+	back_hotspot.add_theme_stylebox_override("normal", StyleBoxEmpty.new())
+	back_hotspot.add_theme_stylebox_override("pressed", StyleBoxEmpty.new())
+	var hover_style := StyleBoxFlat.new()
+	hover_style.bg_color = Color(1, 1, 1, 0.08)
+	hover_style.set_corner_radius_all(18)
+	back_hotspot.add_theme_stylebox_override("hover", hover_style)
+	back_hotspot.add_theme_stylebox_override("focus", StyleBoxEmpty.new())
+	back_hotspot.pressed.connect(back_requested)
+	_place(back_hotspot, 0.025, 0.035, 0.265, 0.145)
+	add_child(back_hotspot)
+
+	var game_panel := PanelContainer.new()
+	_place(game_panel, 0.025, 0.17, 0.465, 0.97)
+	var panel_style := StyleBoxFlat.new()
+	panel_style.bg_color = Color(0.025, 0.055, 0.075, 0.91)
+	panel_style.border_color = Color("#d9b66f")
+	panel_style.set_border_width_all(2)
+	panel_style.set_corner_radius_all(20)
+	panel_style.set_content_margin_all(16)
+	panel_style.shadow_color = Color(0, 0, 0, 0.45)
+	panel_style.shadow_size = 10
+	panel_style.shadow_offset = Vector2(0, 4)
+	game_panel.add_theme_stylebox_override("panel", panel_style)
+	add_child(game_panel)
+
+	var layout := VBoxContainer.new()
+	layout.add_theme_constant_override("separation", 8)
+	game_panel.add_child(layout)
+	title_label = UI.text("RETO DE " + activity_subject.to_upper(), 21, Color("#ffe5a1"))
+	title_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	layout.add_child(title_label)
+	content = VBoxContainer.new()
+	content.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	content.add_theme_constant_override("separation", 10)
+	layout.add_child(content)
+	if activity_subject == "Astronomía":
+		astronomy_menu_button = UI.button("← Menú del test", Color("#56647b"), 17)
+		astronomy_menu_button.pressed.connect(_show_astronomy_game_lobby)
+		layout.add_child(astronomy_menu_button)
+
+func _clear_game_screen() -> void:
+	_clear_astronomy_dialog()
+	for child in get_children():
+		remove_child(child)
+		child.queue_free()
+	content = null
+	title_label = null
+	astronomy_menu_button = null
+
+func _show_astronomy_game_lobby() -> void:
+	_clear_game_screen()
+	_build_games_screen()
+	title_label.text = "JUEGOS DE ASTRONOMÍA"
+	astronomy_menu_button.hide()
+	var page := _clear_content()
+	var cover := TextureButton.new()
+	cover.texture_normal = load(ASTRONOMY_GAME_COVER)
+	cover.ignore_texture_size = true
+	cover.stretch_mode = TextureButton.STRETCH_KEEP_ASPECT_CENTERED
+	cover.custom_minimum_size = Vector2(0, 445)
+	cover.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	cover.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	cover.tooltip_text = "Abrir el Test de inteligencia de Astronomía"
+	cover.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
+	cover.focus_mode = Control.FOCUS_ALL
+	cover.mouse_entered.connect(func(): cover.modulate = Color(1.12, 1.12, 1.12))
+	cover.mouse_exited.connect(func(): cover.modulate = Color.WHITE)
+	cover.pressed.connect(_show_astronomy_title_screen)
+	page.add_child(cover)
+	var hint := UI.text("Pulsa la portada para abrir el test", 17, Color("#fff0c5"))
+	hint.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	page.add_child(hint)
+	cover.grab_focus()
+
+func _show_astronomy_title_screen() -> void:
+	_clear_game_screen()
+	var background := TextureRect.new()
+	background.texture = load(ASTRONOMY_GAME_MENU)
+	background.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	background.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	background.stretch_mode = TextureRect.STRETCH_SCALE
+	background.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	add_child(background)
+	_add_art_button("Jugar", 0.405, 0.685, 0.595, 0.762, _start_classic_astronomy_quiz)
+	_add_art_button("Modos de juego", 0.405, 0.761, 0.595, 0.825, _show_astronomy_modes)
+	_add_art_button("Opciones", 0.335, 0.835, 0.505, 0.905, _show_astronomy_options)
+	_add_art_button("Salir", 0.505, 0.835, 0.665, 0.905, _show_astronomy_game_lobby)
+
+func _add_art_button(_label: String, left: float, top: float, right: float, bottom: float, action: Callable) -> Button:
+	var button := Button.new()
+	button.text = ""
+	button.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
+	button.focus_mode = Control.FOCUS_ALL
+	button.add_theme_stylebox_override("normal", StyleBoxEmpty.new())
+	button.add_theme_stylebox_override("focus", StyleBoxEmpty.new())
+	button.add_theme_stylebox_override("hover", _rounded_style(Color(0.35, 0.72, 0.95, 0.12), 14, Color(0.78, 0.88, 1.0, 0.32), 2))
+	button.add_theme_stylebox_override("pressed", _rounded_style(Color(0.35, 0.72, 0.95, 0.22), 14, Color("#ffe5a1"), 2))
+	_place(button, left, top, right, bottom)
+	button.pressed.connect(action)
+	add_child(button)
+	return button
+
+func _show_astronomy_modes() -> void:
+	var panel := _open_astronomy_dialog("MODOS DE JUEGO", "Elige cómo quieres explorar el universo.")
+	var stack := _dialog_stack(panel)
+	var classic := UI.button("Reto clásico · 8 preguntas", Color("#078577"), 19)
+	classic.pressed.connect(_start_astronomy_classic_mode)
+	stack.add_child(classic)
+	var quick := UI.button("Reto relámpago · 5 preguntas", Color("#2878b8"), 19)
+	quick.pressed.connect(_start_astronomy_quick_mode)
+	stack.add_child(quick)
+	var back := UI.button("Volver al menú", Color("#56647b"), 17)
+	back.pressed.connect(_clear_astronomy_dialog)
+	stack.add_child(back)
+
+func _show_astronomy_options() -> void:
+	var panel := _open_astronomy_dialog("OPCIONES", "Personaliza la ayuda durante el test.")
+	var stack := _dialog_stack(panel)
+	var voice := UI.button("Voz de apoyo: " + ("activada" if astronomy_voice_enabled else "desactivada"), Color("#2878b8"), 19)
+	voice.pressed.connect(func():
+		astronomy_voice_enabled = not astronomy_voice_enabled
+		_show_astronomy_options()
+	)
+	stack.add_child(voice)
+	var repeat := UI.button("Escuchar una indicación", Color("#8547b5"), 18)
+	repeat.pressed.connect(_speak_astronomy_instruction)
+	stack.add_child(repeat)
+	var back := UI.button("Volver al menú", Color("#56647b"), 17)
+	back.pressed.connect(_clear_astronomy_dialog)
+	stack.add_child(back)
+
+func _open_astronomy_dialog(heading: String, description: String) -> PanelContainer:
+	_clear_astronomy_dialog()
+	var layer := Control.new()
+	layer.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	layer.mouse_filter = Control.MOUSE_FILTER_STOP
+	add_child(layer)
+	astronomy_dialog_layer = layer
+	var shade := ColorRect.new()
+	shade.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	shade.color = Color(0.005, 0.015, 0.04, 0.72)
+	shade.mouse_filter = Control.MOUSE_FILTER_STOP
+	layer.add_child(shade)
+	var panel := PanelContainer.new()
+	_place(panel, 0.25, 0.24, 0.75, 0.76)
+	var style := StyleBoxFlat.new()
+	style.bg_color = Color(0.025, 0.07, 0.12, 0.98)
+	style.border_color = Color("#d9b66f")
+	style.set_border_width_all(3)
+	style.set_corner_radius_all(24)
+	style.set_content_margin_all(22)
+	style.shadow_color = Color(0, 0, 0, 0.55)
+	style.shadow_size = 12
+	style.shadow_offset = Vector2(0, 5)
+	panel.add_theme_stylebox_override("panel", style)
+	layer.add_child(panel)
+	var stack := VBoxContainer.new()
+	stack.add_theme_constant_override("separation", 12)
+	panel.add_child(stack)
+	var title := UI.text(heading, 26, Color("#ffe5a1"))
+	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	stack.add_child(title)
+	var detail := UI.text(description, 18, Color.WHITE)
+	detail.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	stack.add_child(detail)
+	return panel
+
+func _dialog_stack(panel: PanelContainer) -> VBoxContainer:
+	return panel.get_child(0) as VBoxContainer
+
+func _clear_astronomy_dialog() -> void:
+	if is_instance_valid(astronomy_dialog_layer):
+		astronomy_dialog_layer.queue_free()
+	astronomy_dialog_layer = null
+
+func _start_classic_astronomy_quiz() -> void:
+	_start_astronomy_quiz("clásico")
+
+func _start_astronomy_classic_mode() -> void:
+	_start_astronomy_quiz("clásico")
+
+func _start_astronomy_quick_mode() -> void:
+	_start_astronomy_quiz("relámpago")
+
+func _start_astronomy_quiz(mode: String) -> void:
+	astronomy_quiz_mode = mode
+	astronomy_active_quiz = ASTRONOMY_QUIZ.duplicate(true)
+	if mode == "relámpago":
+		astronomy_active_quiz.shuffle()
+		astronomy_active_quiz.resize(5)
+	_clear_game_screen()
+	_build_games_screen()
+	title_label.text = "RETO " + mode.to_upper() + " · ASTRONOMÍA"
+	topic_question_index = 0
+	topic_question_score = 0
+	_show_topic_game()
+	if is_instance_valid(astronomy_menu_button):
+		astronomy_menu_button.show()
+
+func _speak_astronomy_instruction() -> void:
+	if astronomy_voice_enabled:
+		Narration.speak("astronomy_test_instruction", "Lee cada pregunta, elige una respuesta y aprende un dato nuevo del universo.")
 
 func _build_topic_questions_screen() -> void:
 	if activity_subject == "Historia Universal":
@@ -1255,17 +1472,17 @@ func _show_topic_game() -> void:
 	question.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	question.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	page.add_child(question)
-	choices = HFlowContainer.new()
-	choices.alignment = FlowContainer.ALIGNMENT_CENTER
-	choices.add_theme_constant_override("h_separation", 16)
-	choices.add_theme_constant_override("v_separation", 14)
-	page.add_child(choices)
+	topic_choices = VBoxContainer.new()
+	topic_choices.add_theme_constant_override("separation", 8)
+	topic_choices.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	page.add_child(topic_choices)
 	for index in item["a"].size():
 		var answer: String = item["a"][index]
-		var button := UI.button(answer, COLORS[index % COLORS.size()], 21)
-		button.custom_minimum_size = Vector2(260, 68)
+		var button := UI.button(answer, COLORS[index % COLORS.size()], 18)
+		button.custom_minimum_size = Vector2(0, 52)
+		button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		button.pressed.connect(_answer_topic.bind(answer))
-		choices.add_child(button)
+		topic_choices.add_child(button)
 	status_label = UI.text("Elige la respuesta correcta.", 20, Color.WHITE)
 	status_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	page.add_child(status_label)
@@ -1286,17 +1503,20 @@ func _answer_topic(answer: String) -> void:
 	var is_right := answer == String(item["right"])
 	if is_right:
 		topic_question_score += 1
-	for child in choices.get_children():
+	for child in topic_choices.get_children():
 		(child as Button).disabled = true
 	status_label.text = ("¡Muy bien! " if is_right else "La respuesta correcta es %s. " % item["right"]) + String(item["fact"])
 	status_label.add_theme_color_override("font_color", Color("#baf5ce") if is_right else Color("#ffe18e"))
+	if activity_subject == "Astronomía" and astronomy_voice_enabled:
+		var spoken_feedback := ("¡Muy bien! " if is_right else "Inténtalo de nuevo. La respuesta correcta es %s. " % item["right"]) + String(item["fact"])
+		Narration.speak("astronomy_test_feedback", spoken_feedback)
 	continue_button.text = "Ver resultado" if topic_question_index == quiz.size() - 1 else "Siguiente pregunta"
 	continue_button.show()
 
 func _restart_topic_game() -> void:
 	topic_question_index = 0
 	topic_question_score = 0
-	title_label.text = "Juego de " + activity_subject
+	title_label.text = "RETO %s · ASTRONOMÍA" % astronomy_quiz_mode.to_upper() if activity_subject == "Astronomía" else "Juego de " + activity_subject
 	_show_topic_game()
 
 func _quiz_for_topic() -> Array:
@@ -1306,6 +1526,8 @@ func _quiz_for_topic() -> Array:
 		return ZOOLOGY_QUIZ
 	if activity_subject == "Biología":
 		return BIOLOGY_QUIZ
+	if activity_subject == "Astronomía" and not astronomy_active_quiz.is_empty():
+		return astronomy_active_quiz
 	return ASTRONOMY_QUIZ
 
 func _show_game() -> void:
@@ -1341,7 +1563,8 @@ func _show_game() -> void:
 	for pair in shuffled:
 		var term: String = pair["term"]
 		var button := UI.button(pair["meaning"], Color("#2878b8"), 18)
-		button.custom_minimum_size = Vector2(500, 58)
+		button.custom_minimum_size = Vector2(0, 58)
+		button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		button.pressed.connect(_select_meaning.bind(term))
 		meaning_column.add_child(button)
 		meaning_buttons[term] = button

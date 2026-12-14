@@ -55,6 +55,8 @@ var condor_frame_index := 0
 var condor_frame_clock := 0.0
 var recording := false
 var recording_started_msec := 0
+var pronunciation_check_pending := false
+var pronunciation_thread: Thread
 var record_bus_name := "RepeatCapture"
 var created_record_bus := false
 var last_praise_index := -1
@@ -71,6 +73,7 @@ var progress_detail: Label
 var progress_fill: Panel
 var global_stars: Array[Label] = []
 var reward_button: Button
+var reset_button: Button
 var previous_button: Button
 var next_button: Button
 var listen_button: Button
@@ -233,7 +236,7 @@ func _build_screen() -> void:
 	condor_avatar.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_place(condor_avatar, 0.10, 0.04, 0.80, 0.45)
 	guide.add_child(condor_avatar)
-	var guide_text := _label("¡Vamos a escuchar y repetir!\n\nPulsa una letra, escucha la palabra y graba tu voz.", 16, Color("#20364f"))
+	var guide_text := _label("¡Vamos a escuchar y repetir!\n\nPulsa una letra, escucha la palabra y graba tu voz. Si la pronuncias bien, se guardará tu avance.", 16, Color("#20364f"))
 	guide_text.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	guide_text.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	guide_text.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
@@ -360,21 +363,27 @@ func _build_screen() -> void:
 	var rewards := HBoxContainer.new()
 	rewards.alignment = BoxContainer.ALIGNMENT_CENTER
 	rewards.add_theme_constant_override("separation", 2)
-	_place(rewards, 0.035, 0.78, 0.93, 0.19)
+	_place(rewards, 0.035, 0.78, 0.93, 0.115)
 	progress.add_child(rewards)
 	for _star_index in range(3):
 		var star := _label("★", 28, Color("#e3dba8"))
 		star.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		star.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-		star.custom_minimum_size = Vector2(32, 42)
+		star.custom_minimum_size = Vector2(30, 38)
 		global_stars.append(star)
 		rewards.add_child(star)
 	reward_button = _button("🎁 Premio por\ncompletar todo", Color("#f5a00a"), 11, Color("#493000"))
-	reward_button.custom_minimum_size = Vector2(132, 46)
+	reward_button.custom_minimum_size = Vector2(112, 40)
 	reward_button.tooltip_text = "Abrir el juego sorpresa al completar las 270 palabras"
 	reward_button.visible = false
 	reward_button.pressed.connect(_open_completion_game)
 	rewards.add_child(reward_button)
+	reset_button = _button("↻ Reiniciar para otro niño", Color("#e55454"), 12)
+	reset_button.tooltip_text = "Borrar el progreso y las grabaciones para comenzar de nuevo"
+	reset_button.visible = false
+	reset_button.pressed.connect(_reset_for_next_child)
+	_place(reset_button, 0.06, 0.90, 0.88, 0.08)
+	progress.add_child(reset_button)
 
 	var alphabet_panel := _panel(Color("#e9f8ff"), Color.WHITE, 3, 28)
 	alphabet_panel.name = "Abecedario"
@@ -439,15 +448,16 @@ func _render_current_word() -> void:
 	picture_display.add_theme_color_override("font_color", Color.BLACK if String(entry.picture) == "1" else Color.WHITE)
 	item_counter.text = "Palabra %d de 10" % (int(entry.example_index) + 1)
 	var celebration_locked := _celebration_locked()
-	previous_button.disabled = recording or celebration_locked or current_index == 0
-	next_button.disabled = recording or celebration_locked or current_index >= words.size() - 1
-	listen_button.disabled = recording or celebration_locked
-	record_button.disabled = celebration_locked
-	repeat_instructions_button.disabled = recording or celebration_locked
+	previous_button.disabled = recording or pronunciation_check_pending or celebration_locked or current_index == 0
+	next_button.disabled = recording or pronunciation_check_pending or celebration_locked or current_index >= words.size() - 1
+	listen_button.disabled = recording or pronunciation_check_pending or celebration_locked
+	record_button.disabled = pronunciation_check_pending or celebration_locked
+	record_button.text = "🔎 Comprobando..." if pronunciation_check_pending else ("⏹ Detener" if recording else "🎙  Grabar voz")
+	repeat_instructions_button.disabled = recording or pronunciation_check_pending or celebration_locked
 	for letter in LETTERS:
 		var key: Button = alphabet_buttons.get(letter)
 		if key != null:
-			key.disabled = recording or celebration_locked
+			key.disabled = recording or pronunciation_check_pending or celebration_locked
 			key.modulate = Color.WHITE if letter == entry.letter else Color(0.79, 0.83, 0.89, 1.0)
 	_update_progress()
 
@@ -474,7 +484,7 @@ func _toggle_recording() -> void:
 		_begin_recording()
 
 func _begin_recording() -> void:
-	if _celebration_locked():
+	if _celebration_locked() or pronunciation_check_pending:
 		return
 	if OS.has_feature("android") and not OS.get_granted_permissions().has("android.permission.RECORD_AUDIO"):
 		# En Android el micrófono necesita permiso en tiempo de ejecución.
@@ -527,23 +537,26 @@ func _finish_recording() -> void:
 		status_display.text = "No se oyó tu voz. Revisa el micrófono y vuelve a grabar."
 		_render_current_word()
 		return
-	var error := _save_recording()
+	var entry: Dictionary = words[current_index]
+	var temporary_path := "%s/%s_comprobacion.wav" % [RECORDINGS_PATH, _word_id(entry)]
+	var error := _save_recording(temporary_path)
 	if error != OK:
 		status_display.text = "No se pudo guardar el audio. Revisa el espacio disponible."
 		push_warning("No se pudo guardar la repetición: %s" % error_string(error))
 		_render_current_word()
 		return
-	var entry: Dictionary = words[current_index]
-	var completed_all_before := completed.size() >= TOTAL_WORDS
-	completed[_word_id(entry)] = true
-	if not completed_all_before and completed.size() >= TOTAL_WORDS and not final_audio_played:
-		final_audio_pending = true
-	_save_progress()
-	status_display.text = "¡Completaste las 270 palabras!" if final_audio_pending else "¡Muy bien! Tu voz quedó grabada."
+	pronunciation_check_pending = true
+	status_display.text = "Estoy revisando cómo pronunciaste la palabra…"
 	_render_current_word()
-	_play_random_praise()
+	pronunciation_thread = Thread.new()
+	var start_error := pronunciation_thread.start(_run_pronunciation_check.bind(ProjectSettings.globalize_path(temporary_path)))
+	if start_error != OK:
+		pronunciation_check_pending = false
+		_delete_recording_file(temporary_path)
+		status_display.text = "No se pudo iniciar la revisión de voz. Intenta otra vez."
+		_render_current_word()
 
-func _save_recording() -> Error:
+func _save_recording(target_path: String = "") -> Error:
 	var directory := DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(RECORDINGS_PATH))
 	if directory != OK:
 		return directory
@@ -558,9 +571,118 @@ func _save_recording() -> Error:
 		data.encode_s16(frame_index * 4, int(round(clampf(frame.x, -1.0, 1.0) * 32767.0)))
 		data.encode_s16(frame_index * 4 + 2, int(round(clampf(frame.y, -1.0, 1.0) * 32767.0)))
 	wav.data = data
-	var entry: Dictionary = words[current_index]
-	var file_path := "%s/%s.wav" % [RECORDINGS_PATH, _word_id(entry)]
+	var file_path := target_path
+	if file_path.is_empty():
+		var entry: Dictionary = words[current_index]
+		file_path = "%s/%s.wav" % [RECORDINGS_PATH, _word_id(entry)]
 	return wav.save_to_wav(file_path)
+
+func _run_pronunciation_check(audio_path: String) -> void:
+	if OS.get_name() != "Windows":
+		call_deferred("_finish_pronunciation_check", "UNSUPPORTED_PLATFORM", audio_path, ERR_UNAVAILABLE)
+		return
+	var escaped_audio_path := audio_path.replace("'", "''")
+	var command := """
+$ErrorActionPreference = 'Stop'
+try {
+  Add-Type -AssemblyName System.Speech
+  $recognizerInfo = [System.Speech.Recognition.SpeechRecognitionEngine]::InstalledRecognizers() | Where-Object { $_.Culture.Name -like 'es-*' } | Select-Object -First 1
+  if ($null -eq $recognizerInfo) { [Console]::Write('NO_SPANISH_RECOGNIZER'); exit 0 }
+  $engine = [System.Speech.Recognition.SpeechRecognitionEngine]::new($recognizerInfo)
+  $engine.LoadGrammar([System.Speech.Recognition.DictationGrammar]::new())
+  $engine.InitialSilenceTimeout = [TimeSpan]::FromSeconds(2)
+  $engine.BabbleTimeout = [TimeSpan]::FromSeconds(6)
+  $engine.EndSilenceTimeout = [TimeSpan]::FromSeconds(1)
+  $engine.MaxAlternates = 3
+  $engine.SetInputToWaveFile('%s')
+  $result = $engine.Recognize([TimeSpan]::FromSeconds(8))
+  $engine.Dispose()
+  if ($null -eq $result) { [Console]::Write('NO_WORD_RECOGNIZED'); exit 0 }
+  $candidates = @($result.Text)
+  foreach ($alternate in $result.Alternates) { $candidates += $alternate.Text }
+  $payload = @{ texts = $candidates; confidence = [Math]::Round($result.Confidence, 4) } | ConvertTo-Json -Compress
+  [Console]::Write([Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($payload)))
+} catch { [Console]::Write('RECOGNITION_ERROR') }
+""" % escaped_audio_path
+	var output: Array = []
+	var exit_code := OS.execute("powershell.exe", PackedStringArray(["-NoProfile", "-NonInteractive", "-ExecutionPolicy", "Bypass", "-Command", command]), output, false, false)
+	call_deferred("_finish_pronunciation_check", "\n".join(PackedStringArray(output)).strip_edges(), audio_path, exit_code)
+
+func _finish_pronunciation_check(result_payload: String, audio_path: String, exit_code: int) -> void:
+	if pronunciation_thread != null and pronunciation_thread.is_started():
+		pronunciation_thread.wait_to_finish()
+	pronunciation_check_pending = false
+	var temporary_path := ProjectSettings.localize_path(audio_path)
+	if exit_code != 0 or result_payload == "RECOGNITION_ERROR":
+		_delete_recording_file(temporary_path)
+		status_display.text = "No se pudo revisar la voz. Comprueba que Windows tenga reconocimiento de voz en español."
+		_render_current_word()
+		return
+	if result_payload == "NO_SPANISH_RECOGNIZER":
+		_delete_recording_file(temporary_path)
+		status_display.text = "Windows no tiene instalado un reconocedor de voz en español. Instálalo para revisar la pronunciación."
+		_render_current_word()
+		return
+	if result_payload == "UNSUPPORTED_PLATFORM":
+		_delete_recording_file(temporary_path)
+		status_display.text = "La revisión automática de pronunciación está disponible en Windows."
+		_render_current_word()
+		return
+	if result_payload == "NO_WORD_RECOGNIZED" or result_payload.is_empty():
+		_reject_pronunciation(temporary_path)
+		return
+	var parsed: Variant = JSON.parse_string(Marshalls.base64_to_utf8(result_payload))
+	if not parsed is Dictionary:
+		_reject_pronunciation(temporary_path)
+		return
+	var expected_text := _normalize_spoken_text(String(words[current_index].word))
+	var confidence := float(parsed.get("confidence", 0.0))
+	var recognized_correctly := false
+	var candidates: Variant = parsed.get("texts", [parsed.get("text", "")])
+	if candidates is Array:
+		for candidate in candidates:
+			if _normalize_spoken_text(String(candidate)).contains(expected_text):
+				recognized_correctly = true
+				break
+	if confidence < 0.35 or not recognized_correctly:
+		_reject_pronunciation(temporary_path)
+		return
+	var entry: Dictionary = words[current_index]
+	var destination := "%s/%s.wav" % [RECORDINGS_PATH, _word_id(entry)]
+	var save_error := _save_recording(destination)
+	_delete_recording_file(temporary_path)
+	if save_error != OK:
+		status_display.text = "Se reconoció la palabra, pero no se pudo guardar la grabación."
+		push_warning("No se pudo guardar la repetición: %s" % error_string(save_error))
+		_render_current_word()
+		return
+	var completed_all_before := completed.size() >= TOTAL_WORDS
+	completed[_word_id(entry)] = true
+	if not completed_all_before and completed.size() >= TOTAL_WORDS and not final_audio_played:
+		final_audio_pending = true
+	_save_progress()
+	status_display.text = "¡Muy bien! Pronunciaste %s correctamente." % entry.word
+	_render_current_word()
+	_play_random_praise()
+
+func _reject_pronunciation(temporary_path: String) -> void:
+	_delete_recording_file(temporary_path)
+	status_display.text = "Vuelve a intentarlo. Lo pronunciaste mal. Escucha la palabra y prueba de nuevo."
+	_render_current_word()
+	Narration.speak("pronunciacion_incorrecta", status_display.text)
+
+func _normalize_spoken_text(value: String) -> String:
+	var normalized := value.strip_edges().to_lower()
+	for pair in [["á", "a"], ["é", "e"], ["í", "i"], ["ó", "o"], ["ú", "u"], ["ü", "u"], ["ñ", "n"]]:
+		normalized = normalized.replace(pair[0], pair[1])
+	for punctuation in [".", ",", "¿", "?", "¡", "!", ":", ";", "-", "_", "'", "\"", "(", ")"]:
+		normalized = normalized.replace(punctuation, " ")
+	return " ".join(normalized.split(" ", false))
+
+func _delete_recording_file(resource_path: String) -> void:
+	var absolute_path := ProjectSettings.globalize_path(resource_path)
+	if FileAccess.file_exists(absolute_path):
+		DirAccess.remove_absolute(absolute_path)
 
 func _word_id(entry: Dictionary) -> String:
 	return "%02d_%02d" % [int(entry.letter_index), int(entry.example_index)]
@@ -662,6 +784,23 @@ func _open_completion_game() -> void:
 	else:
 		status_display.text = "¡Felicidades! Se abrió el juego sorpresa del cóndor."
 
+func _reset_for_next_child() -> void:
+	if recording or pronunciation_check_pending or completed.size() < TOTAL_WORDS or not final_audio_played:
+		return
+	_stop_guidance_audio()
+	Narration.stop()
+	for entry in words:
+		_delete_recording_file("%s/%s.wav" % [RECORDINGS_PATH, _word_id(entry)])
+		_delete_recording_file("%s/%s_comprobacion.wav" % [RECORDINGS_PATH, _word_id(entry)])
+	completed.clear()
+	final_audio_pending = false
+	final_audio_played = false
+	current_index = 0
+	_save_progress()
+	status_display.text = "¡Listo! Empezamos de nuevo. Escucha y repite la primera palabra."
+	_render_current_word()
+	Narration.speak("escucha_repite_reinicio", "¡Listo! Empezamos de nuevo.")
+
 func _resolve_completion_game_path(game_resource_path: String) -> String:
 	if OS.has_feature("editor"):
 		return ProjectSettings.globalize_path(game_resource_path)
@@ -704,13 +843,15 @@ func _update_progress() -> void:
 	var completed_count := completed.size()
 	if is_instance_valid(reward_button):
 		reward_button.visible = completed_count >= TOTAL_WORDS and final_audio_played
+	if is_instance_valid(reset_button):
+		reset_button.visible = completed_count >= TOTAL_WORDS and final_audio_played
 	progress_display.text = "Letras completas: %d / %d" % [completed_count, TOTAL_WORDS]
 	var current_entry: Dictionary = words[current_index]
 	var letter_count := 0
 	for entry in words:
 		if entry.letter == current_entry.letter and completed.has(_word_id(entry)):
 			letter_count += 1
-	progress_detail.text = "Letra %s: %d de 10 palabras grabadas" % [current_entry.letter, letter_count]
+	progress_detail.text = "Letra %s: %d de 10 pronunciadas bien" % [current_entry.letter, letter_count]
 	var ratio := clampf(float(completed_count) / float(TOTAL_WORDS), 0.0, 1.0)
 	progress_fill.visible = ratio > 0.0
 	progress_fill.anchor_right = 0.02 + 0.96 * ratio
@@ -736,6 +877,10 @@ func _update_progress() -> void:
 		for star in global_stars:
 			completion_tween.parallel().tween_property(star, "scale", Vector2(1.18, 1.18), 0.45).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
 			completion_tween.parallel().tween_property(star, "scale", Vector2.ONE, 0.45).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT).set_delay(0.45)
+	elif not all_done and completion_tween != null and completion_tween.is_running():
+		completion_tween.kill()
+		for star in global_stars:
+			star.scale = Vector2.ONE
 
 func _button(text: String, color: Color, font_size: int, font_color: Color = Color.WHITE) -> Button:
 	var result := Button.new()
@@ -792,6 +937,8 @@ func _style(fill: Color, border: Color, border_width: int, radius: int) -> Style
 func _exit_tree() -> void:
 	if recording:
 		recording = false
+	if pronunciation_thread != null and pronunciation_thread.is_started():
+		pronunciation_thread.wait_to_finish()
 	if is_instance_valid(microphone_player):
 		microphone_player.stop()
 	if is_instance_valid(instructions_player):
